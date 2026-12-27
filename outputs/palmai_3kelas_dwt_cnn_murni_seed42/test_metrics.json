@@ -1,0 +1,69 @@
+{
+  "metrics": {
+    "accuracy": 0.9033816425120773,
+    "balanced_accuracy": 0.9033816425120772,
+    "precision_macro": 0.9032035349351007,
+    "precision_weighted": 0.9032035349351007,
+    "recall_macro": 0.9033816425120772,
+    "recall_weighted": 0.9033816425120773,
+    "f1_macro": 0.9031977754605492,
+    "f1_weighted": 0.9031977754605492,
+    "roc_auc_macro": 0.9766155569558216,
+    "roc_auc_weighted": 0.9766155569558216
+  },
+  "report": {
+    "Belum_Masak": {
+      "precision": 0.9117647058823529,
+      "recall": 0.8985507246376812,
+      "f1-score": 0.9051094890510949,
+      "support": 69.0
+    },
+    "Masak": {
+      "precision": 0.8823529411764706,
+      "recall": 0.8695652173913043,
+      "f1-score": 0.8759124087591241,
+      "support": 69.0
+    },
+    "Terlalu_Masak": {
+      "precision": 0.9154929577464789,
+      "recall": 0.9420289855072463,
+      "f1-score": 0.9285714285714286,
+      "support": 69.0
+    },
+    "accuracy": 0.9033816425120773,
+    "macro avg": {
+      "precision": 0.9032035349351007,
+      "recall": 0.9033816425120772,
+      "f1-score": 0.9031977754605492,
+      "support": 207.0
+    },
+    "weighted avg": {
+      "precision": 0.9032035349351007,
+      "recall": 0.9033816425120773,
+      "f1-score": 0.9031977754605492,
+      "support": 207.0
+    }
+  },
+  "confusion_matrix": [
+    [
+      62,
+      6,
+      1
+    ],
+    [
+      4,
+      60,
+      5
+    ],
+    [
+      2,
+      2,
+      65
+    ]
+  ],
+  "classes": [
+    "Belum_Masak",
+    "Masak",
+    "Terlalu_Masak"
+  ]
+}

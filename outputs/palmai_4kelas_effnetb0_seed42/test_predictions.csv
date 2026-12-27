@@ -1,0 +1,277 @@
+file,sumber,benar,prediksi,p_Belum_Masak,p_Masak,p_Terlalu_Masak,p_bukan_sawit
+Belum Masak (414).jpg,PalmAI,Belum_Masak,Belum_Masak,0.9484,0.0133,0.0108,0.0276
+Terlalu Masak (455).jpg,PalmAI,Terlalu_Masak,Terlalu_Masak,0.2476,0.0441,0.6699,0.0384
+Belum Masak (117).jpg,PalmAI,Belum_Masak,Belum_Masak,0.7617,0.0956,0.0695,0.0733
+nat_car_033.jpg,PalmAI,bukan_sawit,bukan_sawit,0.0364,0.0224,0.0115,0.9296
+Belum Masak (66).jpg,PalmAI,Belum_Masak,Belum_Masak,0.5624,0.3908,0.0213,0.0255
+nat_car_056.jpg,PalmAI,bukan_sawit,bukan_sawit,0.0456,0.0657,0.0105,0.8783
+Terlalu Masak (433).jpg,PalmAI,Terlalu_Masak,Terlalu_Masak,0.0039,0.0057,0.9818,0.0086
+nat_motorbike_001.jpg,PalmAI,bukan_sawit,bukan_sawit,0.0247,0.0404,0.0282,0.9066
+Masak (101).jpg,PalmAI,Masak,Masak,0.0054,0.9879,0.0027,0.0040
+Masak (143).jpg,PalmAI,Masak,Masak,0.0101,0.9850,0.0020,0.0029
+Masak (76).jpg,PalmAI,Masak,Masak,0.0098,0.8686,0.0512,0.0704
+nat_car_030.jpg,PalmAI,bukan_sawit,bukan_sawit,0.0310,0.0377,0.0182,0.9131
+Masak (295).jpg,PalmAI,Masak,Masak,0.0056,0.9463,0.0138,0.0343
+Masak (19).jpg,PalmAI,Masak,Masak,0.0405,0.8983,0.0462,0.0150
+nat_cat_011.jpg,PalmAI,bukan_sawit,bukan_sawit,0.0238,0.0155,0.0185,0.9422
+Masak (373).jpg,PalmAI,Masak,Masak,0.0127,0.8344,0.1436,0.0094
+Masak (94).jpg,PalmAI,Masak,Masak,0.1647,0.7798,0.0370,0.0185
+fruit_carrot_002.jpg,PalmAI,bukan_sawit,bukan_sawit,0.0054,0.0569,0.1089,0.8288
+Masak (397).jpg,PalmAI,Masak,Masak,0.0433,0.9214,0.0123,0.0230
+fruit_banana_002.jpg,PalmAI,bukan_sawit,bukan_sawit,0.0788,0.0466,0.1644,0.7101
+nat_cat_026.jpg,PalmAI,bukan_sawit,bukan_sawit,0.0366,0.1004,0.0099,0.8531
+Masak (336).jpg,PalmAI,Masak,Masak,0.0035,0.9807,0.0030,0.0128
+Masak (79).jpg,PalmAI,Masak,Masak,0.0271,0.6050,0.3532,0.0146
+nat_airplane_050.jpg,PalmAI,bukan_sawit,bukan_sawit,0.0364,0.0434,0.0619,0.8583
+Terlalu Masak (351).jpg,PalmAI,Terlalu_Masak,Terlalu_Masak,0.0393,0.3481,0.5343,0.0783
+Masak (151).jpg,PalmAI,Masak,Masak,0.0488,0.9331,0.0076,0.0105
+Belum Masak (147).JPG,PalmAI,Belum_Masak,Belum_Masak,0.6989,0.1362,0.0828,0.0821
+Terlalu Masak (66).jpg,PalmAI,Terlalu_Masak,Terlalu_Masak,0.0267,0.0237,0.9258,0.0239
+Terlalu Masak (108).jpg,PalmAI,Terlalu_Masak,Terlalu_Masak,0.0163,0.0888,0.8677,0.0271
+Masak (16).jpg,PalmAI,Masak,Masak,0.0560,0.9226,0.0170,0.0044
+Belum Masak (342).jpg,PalmAI,Belum_Masak,Belum_Masak,0.9626,0.0129,0.0072,0.0173
+Belum Masak (163).jpg,PalmAI,Belum_Masak,Belum_Masak,0.8574,0.0323,0.0401,0.0702
+Belum Masak (57).jpg,PalmAI,Belum_Masak,Belum_Masak,0.7831,0.1738,0.0146,0.0285
+Belum Masak (284).jpg,PalmAI,Belum_Masak,Belum_Masak,0.8256,0.1259,0.0066,0.0419
+Terlalu Masak (192).jpg,PalmAI,Terlalu_Masak,Terlalu_Masak,0.0048,0.0214,0.9620,0.0118
+Terlalu Masak (92).jpg,PalmAI,Terlalu_Masak,Terlalu_Masak,0.0046,0.0033,0.9750,0.0171
+nat_motorbike_030.jpg,PalmAI,bukan_sawit,bukan_sawit,0.0452,0.0535,0.0121,0.8893
+Masak (329).jpg,PalmAI,Masak,Masak,0.0161,0.9063,0.0583,0.0193
+nat_person_017.jpg,PalmAI,bukan_sawit,bukan_sawit,0.0132,0.0104,0.0558,0.9207
+Terlalu Masak (481).jpg,PalmAI,Terlalu_Masak,Terlalu_Masak,0.0056,0.0200,0.9638,0.0106
+Masak (215).jpg,PalmAI,Masak,Masak,0.0752,0.8433,0.0558,0.0257
+Terlalu Masak (465).jpg,PalmAI,Terlalu_Masak,Terlalu_Masak,0.0090,0.0185,0.9300,0.0425
+nat_airplane_023.jpg,PalmAI,bukan_sawit,bukan_sawit,0.0236,0.0373,0.0464,0.8927
+Masak (41).jpg,PalmAI,Masak,Masak,0.0270,0.8432,0.0961,0.0337
+nat_airplane_015.jpg,PalmAI,bukan_sawit,bukan_sawit,0.0113,0.0223,0.0124,0.9540
+Masak (140).jpg,PalmAI,Masak,Terlalu_Masak,0.0671,0.1723,0.7310,0.0296
+Terlalu Masak (339).jpg,PalmAI,Terlalu_Masak,Terlalu_Masak,0.0092,0.0709,0.9100,0.0100
+Terlalu Masak (7).JPG,PalmAI,Terlalu_Masak,Terlalu_Masak,0.0279,0.0411,0.9156,0.0154
+Belum Masak (256).jpg,PalmAI,Belum_Masak,Belum_Masak,0.9103,0.0634,0.0075,0.0187
+Terlalu Masak (430).jpg,PalmAI,Terlalu_Masak,Terlalu_Masak,0.0286,0.0080,0.9296,0.0338
+Belum Masak (46).jpg,PalmAI,Belum_Masak,Belum_Masak,0.8418,0.1167,0.0110,0.0306
+Terlalu Masak (128).jpg,PalmAI,Terlalu_Masak,Terlalu_Masak,0.0651,0.0029,0.9256,0.0065
+Terlalu Masak (51).jpg,PalmAI,Terlalu_Masak,Terlalu_Masak,0.0301,0.2189,0.7286,0.0224
+Masak (229).jpg,PalmAI,Masak,Masak,0.2273,0.6151,0.0801,0.0775
+Terlalu Masak (210).jpg,PalmAI,Terlalu_Masak,Terlalu_Masak,0.0227,0.0436,0.8892,0.0444
+fruit_bell_pepper_001.jpg,PalmAI,bukan_sawit,bukan_sawit,0.0081,0.0170,0.0087,0.9663
+Terlalu Masak (453).jpg,PalmAI,Terlalu_Masak,Terlalu_Masak,0.0272,0.2213,0.6801,0.0714
+nat_dog_036.jpg,PalmAI,bukan_sawit,bukan_sawit,0.0781,0.0805,0.0542,0.7872
+Terlalu Masak (240).jpg,PalmAI,Terlalu_Masak,Terlalu_Masak,0.0090,0.0141,0.9688,0.0081
+Terlalu Masak (412).jpg,PalmAI,Terlalu_Masak,Terlalu_Masak,0.0214,0.1071,0.8533,0.0182
+Terlalu Masak (420).jpg,PalmAI,Terlalu_Masak,Terlalu_Masak,0.0108,0.0806,0.8680,0.0405
+Masak (86).jpg,PalmAI,Masak,Masak,0.0020,0.9700,0.0171,0.0109
+Terlalu Masak (179).jpg,PalmAI,Terlalu_Masak,Terlalu_Masak,0.0120,0.0132,0.9698,0.0051
+Masak (30).jpg,PalmAI,Masak,Masak,0.0106,0.8366,0.1434,0.0094
+Masak (264).jpg,PalmAI,Masak,Masak,0.1456,0.6730,0.1323,0.0491
+Masak (119).jpg,PalmAI,Masak,Masak,0.0091,0.9272,0.0554,0.0083
+Terlalu Masak (4).JPG,PalmAI,Terlalu_Masak,Terlalu_Masak,0.0872,0.2280,0.6389,0.0459
+Belum Masak (412).jpg,PalmAI,Belum_Masak,Belum_Masak,0.9524,0.0146,0.0154,0.0176
+Masak (460).jpg,PalmAI,Masak,Belum_Masak,0.6067,0.2998,0.0465,0.0470
+Masak (112).jpg,PalmAI,Masak,Masak,0.0556,0.8143,0.1217,0.0084
+Masak (98).jpg,PalmAI,Masak,Masak,0.0166,0.9682,0.0083,0.0069
+Masak (393).jpg,PalmAI,Masak,Masak,0.0013,0.9861,0.0042,0.0085
+Masak (56).jpg,PalmAI,Masak,Masak,0.0410,0.9368,0.0178,0.0044
+nat_person_019.jpg,PalmAI,bukan_sawit,bukan_sawit,0.0161,0.0303,0.0397,0.9139
+Terlalu Masak (366).jpg,PalmAI,Terlalu_Masak,Terlalu_Masak,0.0038,0.0629,0.9227,0.0106
+nat_motorbike_038.jpg,PalmAI,bukan_sawit,bukan_sawit,0.0666,0.0231,0.0255,0.8848
+nat_dog_056.jpg,PalmAI,bukan_sawit,bukan_sawit,0.0640,0.0164,0.0441,0.8756
+Masak (36).jpg,PalmAI,Masak,Masak,0.3658,0.6058,0.0068,0.0215
+Masak (364).jpg,PalmAI,Masak,Masak,0.0131,0.9022,0.0713,0.0134
+nat_flower_013.jpg,PalmAI,bukan_sawit,bukan_sawit,0.0114,0.0107,0.0168,0.9611
+Terlalu Masak (448).jpg,PalmAI,Terlalu_Masak,Terlalu_Masak,0.1254,0.0042,0.8562,0.0142
+nat_person_031.jpg,PalmAI,bukan_sawit,bukan_sawit,0.0465,0.0284,0.0331,0.8920
+nat_person_007.jpg,PalmAI,bukan_sawit,bukan_sawit,0.0698,0.0191,0.0287,0.8823
+Terlalu Masak (285).jpg,PalmAI,Terlalu_Masak,Terlalu_Masak,0.0097,0.0194,0.9602,0.0107
+Belum Masak (51).jpg,PalmAI,Belum_Masak,Belum_Masak,0.9131,0.0190,0.0059,0.0620
+Masak (273).jpg,PalmAI,Masak,Masak,0.0023,0.9632,0.0210,0.0135
+Belum Masak (311).jpg,PalmAI,Belum_Masak,Belum_Masak,0.8622,0.1064,0.0167,0.0146
+Belum Masak (318).jpg,PalmAI,Belum_Masak,Belum_Masak,0.9293,0.0418,0.0111,0.0177
+Belum Masak (245).jpg,PalmAI,Belum_Masak,Belum_Masak,0.9554,0.0087,0.0249,0.0110
+nat_flower_014.jpg,PalmAI,bukan_sawit,bukan_sawit,0.0013,0.0375,0.0156,0.9456
+Belum Masak (7).jpg,PalmAI,Belum_Masak,Masak,0.4522,0.4824,0.0187,0.0467
+Terlalu Masak (259).jpg,PalmAI,Terlalu_Masak,Terlalu_Masak,0.0060,0.0191,0.9633,0.0116
+Terlalu Masak (488).jpg,PalmAI,Terlalu_Masak,Terlalu_Masak,0.0218,0.0087,0.9568,0.0128
+Belum Masak (243).jpg,PalmAI,Belum_Masak,Belum_Masak,0.9759,0.0073,0.0063,0.0104
+Terlalu Masak (86).jpg,PalmAI,Terlalu_Masak,Terlalu_Masak,0.1795,0.0453,0.7401,0.0351
+nat_cat_019.jpg,PalmAI,bukan_sawit,bukan_sawit,0.0113,0.0169,0.0205,0.9513
+nat_car_054.jpg,PalmAI,bukan_sawit,bukan_sawit,0.0200,0.0348,0.0210,0.9242
+Belum Masak (268).jpg,PalmAI,Belum_Masak,Belum_Masak,0.8179,0.1320,0.0274,0.0227
+Masak (83).jpg,PalmAI,Masak,Masak,0.0019,0.5506,0.4093,0.0382
+Masak (357).jpg,PalmAI,Masak,Masak,0.0031,0.9591,0.0152,0.0226
+Terlalu Masak (461).jpg,PalmAI,Terlalu_Masak,Terlalu_Masak,0.0029,0.0154,0.9675,0.0142
+Terlalu Masak (181).jpg,PalmAI,Terlalu_Masak,Terlalu_Masak,0.0084,0.0202,0.9591,0.0123
+Belum Masak (110).jpg,PalmAI,Belum_Masak,Belum_Masak,0.9462,0.0408,0.0047,0.0084
+nat_dog_042.jpg,PalmAI,bukan_sawit,bukan_sawit,0.0745,0.0201,0.0476,0.8578
+Masak (173).jpg,PalmAI,Masak,Masak,0.0323,0.9556,0.0061,0.0060
+Belum Masak (310).jpg,PalmAI,Belum_Masak,Belum_Masak,0.9487,0.0300,0.0139,0.0073
+fruit_cauliflower_002.jpg,PalmAI,bukan_sawit,bukan_sawit,0.0559,0.0531,0.0662,0.8248
+Belum Masak (270).jpg,PalmAI,Belum_Masak,Belum_Masak,0.9758,0.0094,0.0062,0.0086
+Belum Masak (429).jpg,PalmAI,Belum_Masak,Belum_Masak,0.9408,0.0243,0.0157,0.0193
+nat_dog_018.jpg,PalmAI,bukan_sawit,bukan_sawit,0.0364,0.0339,0.0669,0.8628
+Terlalu Masak (424).jpg,PalmAI,Terlalu_Masak,Terlalu_Masak,0.0078,0.0183,0.9692,0.0047
+Terlalu Masak (110).jpg,PalmAI,Terlalu_Masak,Terlalu_Masak,0.0425,0.0931,0.8455,0.0190
+Terlalu Masak (50).jpg,PalmAI,Terlalu_Masak,Terlalu_Masak,0.0092,0.1545,0.7951,0.0411
+Masak (505).jpg,PalmAI,Masak,Masak,0.0456,0.9364,0.0029,0.0151
+Masak (282).jpg,PalmAI,Masak,Masak,0.0013,0.9818,0.0052,0.0117
+Belum Masak (118).jpg,PalmAI,Belum_Masak,Belum_Masak,0.7832,0.1194,0.0259,0.0714
+Belum Masak (422).jpg,PalmAI,Belum_Masak,Belum_Masak,0.9655,0.0085,0.0169,0.0091
+Terlalu Masak (426).jpg,PalmAI,Terlalu_Masak,Terlalu_Masak,0.0111,0.0055,0.9772,0.0062
+Terlalu Masak (273).jpg,PalmAI,Terlalu_Masak,Terlalu_Masak,0.0061,0.0950,0.8876,0.0113
+nat_person_049.jpg,PalmAI,bukan_sawit,bukan_sawit,0.0279,0.0137,0.0299,0.9285
+nat_flower_026.jpg,PalmAI,bukan_sawit,bukan_sawit,0.0530,0.0091,0.0211,0.9168
+nat_person_023.jpg,PalmAI,bukan_sawit,bukan_sawit,0.0326,0.0492,0.0405,0.8778
+nat_person_033.jpg,PalmAI,bukan_sawit,bukan_sawit,0.0496,0.0519,0.0223,0.8762
+nat_dog_037.jpg,PalmAI,bukan_sawit,bukan_sawit,0.0584,0.0746,0.0342,0.8328
+fruit_turnip_001.jpg,PalmAI,bukan_sawit,bukan_sawit,0.0550,0.0107,0.0231,0.9113
+Belum Masak (99).jpg,PalmAI,Belum_Masak,Masak,0.3919,0.5495,0.0295,0.0292
+Masak (494).jpg,PalmAI,Masak,Masak,0.0199,0.9526,0.0074,0.0200
+Masak (223).jpg,PalmAI,Masak,Masak,0.1096,0.7040,0.1689,0.0176
+Belum Masak (13).jpg,PalmAI,Belum_Masak,Belum_Masak,0.9726,0.0077,0.0069,0.0128
+nat_airplane_001.jpg,PalmAI,bukan_sawit,bukan_sawit,0.0476,0.0313,0.0604,0.8607
+Terlalu Masak (432).jpg,PalmAI,Terlalu_Masak,Terlalu_Masak,0.0470,0.1294,0.7844,0.0392
+Terlalu Masak (265).jpg,PalmAI,Terlalu_Masak,Terlalu_Masak,0.0150,0.0758,0.8950,0.0142
+Terlalu Masak (220).jpg,PalmAI,Terlalu_Masak,Terlalu_Masak,0.0507,0.0822,0.8456,0.0215
+Terlalu Masak (180).jpg,PalmAI,Terlalu_Masak,Terlalu_Masak,0.0244,0.0360,0.8630,0.0766
+Terlalu Masak (346).jpg,PalmAI,Terlalu_Masak,Terlalu_Masak,0.0062,0.0299,0.9458,0.0181
+nat_airplane_040.jpg,PalmAI,bukan_sawit,bukan_sawit,0.0353,0.0154,0.0592,0.8901
+Terlalu Masak (322).jpg,PalmAI,Terlalu_Masak,Terlalu_Masak,0.0020,0.0052,0.9885,0.0042
+Terlalu Masak (335).jpg,PalmAI,Terlalu_Masak,Terlalu_Masak,0.0071,0.1575,0.8188,0.0167
+Masak (331).jpg,PalmAI,Masak,Masak,0.0696,0.8991,0.0148,0.0165
+Masak (320).jpg,PalmAI,Masak,Masak,0.0207,0.9324,0.0232,0.0238
+Masak (337).jpg,PalmAI,Masak,Masak,0.0087,0.9685,0.0110,0.0118
+Terlalu Masak (486).jpg,PalmAI,Terlalu_Masak,Terlalu_Masak,0.0033,0.0180,0.9707,0.0080
+nat_motorbike_019.jpg,PalmAI,bukan_sawit,bukan_sawit,0.0031,0.0090,0.0038,0.9841
+Belum Masak (286).jpg,PalmAI,Belum_Masak,Belum_Masak,0.9751,0.0186,0.0036,0.0027
+Terlalu Masak (102).jpg,PalmAI,Terlalu_Masak,Terlalu_Masak,0.0192,0.0199,0.9421,0.0188
+nat_airplane_045.jpg,PalmAI,bukan_sawit,bukan_sawit,0.0835,0.0394,0.0467,0.8304
+Belum Masak (64).jpg,PalmAI,Belum_Masak,Belum_Masak,0.7156,0.2372,0.0109,0.0362
+Belum Masak (96).jpg,PalmAI,Belum_Masak,Belum_Masak,0.5995,0.2670,0.0621,0.0714
+Masak (358).jpg,PalmAI,Masak,Masak,0.0033,0.9762,0.0097,0.0108
+Masak (367).jpg,PalmAI,Masak,Masak,0.0195,0.7936,0.1718,0.0151
+Belum Masak (77).jpg,PalmAI,Belum_Masak,Belum_Masak,0.9182,0.0261,0.0275,0.0282
+nat_dog_043.jpg,PalmAI,bukan_sawit,bukan_sawit,0.0374,0.0710,0.0398,0.8519
+Terlalu Masak (149).jpg,PalmAI,Terlalu_Masak,Terlalu_Masak,0.0275,0.2130,0.6908,0.0687
+Belum Masak (330).jpg,PalmAI,Belum_Masak,Belum_Masak,0.8960,0.0897,0.0104,0.0040
+Masak (514).jpg,PalmAI,Masak,Masak,0.0820,0.8468,0.0612,0.0099
+nat_cat_049.jpg,PalmAI,bukan_sawit,bukan_sawit,0.0150,0.0180,0.0177,0.9493
+Belum Masak (146).JPG,PalmAI,Belum_Masak,Belum_Masak,0.7998,0.1043,0.0576,0.0383
+Masak (503).jpg,PalmAI,Masak,Masak,0.0078,0.9516,0.0125,0.0282
+nat_person_040.jpg,PalmAI,bukan_sawit,bukan_sawit,0.0344,0.0489,0.0385,0.8783
+Belum Masak (189).jpg,PalmAI,Belum_Masak,Belum_Masak,0.8908,0.0504,0.0289,0.0299
+Terlalu Masak (254).jpg,PalmAI,Terlalu_Masak,Terlalu_Masak,0.0157,0.0287,0.9248,0.0308
+Belum Masak (345).jpg,PalmAI,Belum_Masak,Belum_Masak,0.9457,0.0057,0.0316,0.0170
+nat_person_043.jpg,PalmAI,bukan_sawit,bukan_sawit,0.0208,0.0171,0.0413,0.9208
+Terlalu Masak (416).jpg,PalmAI,Terlalu_Masak,Terlalu_Masak,0.0100,0.0201,0.9610,0.0088
+Belum Masak (337).jpg,PalmAI,Belum_Masak,Masak,0.3752,0.5287,0.0782,0.0179
+Belum Masak (220).jpg,PalmAI,Belum_Masak,Belum_Masak,0.8953,0.0863,0.0119,0.0064
+nat_airplane_038.jpg,PalmAI,bukan_sawit,bukan_sawit,0.0312,0.0240,0.0327,0.9121
+Belum Masak (269).jpg,PalmAI,Belum_Masak,Belum_Masak,0.9754,0.0141,0.0064,0.0041
+Masak (192).jpg,PalmAI,Masak,Masak,0.0358,0.8162,0.1189,0.0291
+Terlalu Masak (280).jpg,PalmAI,Terlalu_Masak,Terlalu_Masak,0.0268,0.0123,0.9406,0.0203
+Belum Masak (293).jpg,PalmAI,Belum_Masak,Belum_Masak,0.9550,0.0119,0.0216,0.0115
+Masak (297).jpg,PalmAI,Masak,Masak,0.1505,0.7035,0.0954,0.0505
+nat_dog_015.jpg,PalmAI,bukan_sawit,bukan_sawit,0.0850,0.0431,0.0136,0.8583
+Terlalu Masak (313).jpg,PalmAI,Terlalu_Masak,Terlalu_Masak,0.0075,0.0182,0.9654,0.0089
+fruit_capsicum_001.jpg,PalmAI,bukan_sawit,bukan_sawit,0.0047,0.0137,0.0151,0.9664
+Terlalu Masak (305).jpg,PalmAI,Terlalu_Masak,Terlalu_Masak,0.0038,0.0629,0.9227,0.0106
+nat_airplane_043.jpg,PalmAI,bukan_sawit,bukan_sawit,0.0313,0.0174,0.0166,0.9347
+Terlalu Masak (62).jpg,PalmAI,Terlalu_Masak,Terlalu_Masak,0.0087,0.4450,0.5348,0.0115
+Terlalu Masak (101).jpg,PalmAI,Terlalu_Masak,Terlalu_Masak,0.0578,0.0387,0.8742,0.0294
+Terlalu Masak (291).jpg,PalmAI,Terlalu_Masak,Terlalu_Masak,0.0268,0.0123,0.9406,0.0203
+nat_cat_025.jpg,PalmAI,bukan_sawit,bukan_sawit,0.0562,0.0358,0.0412,0.8667
+Belum Masak (138).JPG,PalmAI,Belum_Masak,Belum_Masak,0.9541,0.0185,0.0184,0.0090
+Masak (345).jpg,PalmAI,Masak,Masak,0.0140,0.9141,0.0560,0.0158
+Belum Masak (157).JPG,PalmAI,Belum_Masak,Belum_Masak,0.8020,0.0932,0.0234,0.0813
+Terlalu Masak (150).jpg,PalmAI,Terlalu_Masak,Terlalu_Masak,0.0694,0.1264,0.7821,0.0222
+Belum Masak (350).jpg,PalmAI,Belum_Masak,Belum_Masak,0.9791,0.0090,0.0026,0.0093
+Terlalu Masak (447).jpg,PalmAI,Terlalu_Masak,Terlalu_Masak,0.0179,0.0288,0.9358,0.0175
+Belum Masak (295).jpg,PalmAI,Belum_Masak,Belum_Masak,0.9079,0.0727,0.0104,0.0090
+Belum Masak (443).jpg,PalmAI,Belum_Masak,Belum_Masak,0.9572,0.0351,0.0031,0.0047
+Masak (306).JPG,PalmAI,Masak,Masak,0.0116,0.9606,0.0216,0.0062
+Masak (11).jpg,PalmAI,Masak,Masak,0.0070,0.9648,0.0173,0.0110
+Belum Masak (188).jpg,PalmAI,Belum_Masak,Belum_Masak,0.8572,0.0746,0.0300,0.0382
+Terlalu Masak (155).jpg,PalmAI,Terlalu_Masak,Terlalu_Masak,0.0223,0.0351,0.9118,0.0307
+Belum Masak (408).jpg,PalmAI,Belum_Masak,Belum_Masak,0.9446,0.0324,0.0151,0.0078
+nat_person_032.jpg,PalmAI,bukan_sawit,bukan_sawit,0.0674,0.0312,0.0095,0.8918
+Masak (521).jpg,PalmAI,Masak,Masak,0.0626,0.8726,0.0197,0.0452
+Terlalu Masak (429).jpg,PalmAI,Terlalu_Masak,Terlalu_Masak,0.0564,0.0172,0.9114,0.0150
+Belum Masak (426).jpg,PalmAI,Belum_Masak,Belum_Masak,0.9079,0.0727,0.0104,0.0090
+nat_flower_050.jpg,PalmAI,bukan_sawit,bukan_sawit,0.0339,0.0173,0.0173,0.9315
+Belum Masak (244).jpg,PalmAI,Belum_Masak,Belum_Masak,0.8919,0.0942,0.0036,0.0103
+Belum Masak (326).jpg,PalmAI,Belum_Masak,Belum_Masak,0.8338,0.0473,0.0726,0.0463
+nat_flower_039.jpg,PalmAI,bukan_sawit,bukan_sawit,0.0064,0.4510,0.0709,0.4716
+nat_motorbike_049.jpg,PalmAI,bukan_sawit,bukan_sawit,0.0147,0.0463,0.0354,0.9037
+nat_airplane_014.jpg,PalmAI,bukan_sawit,bukan_sawit,0.0596,0.0165,0.0102,0.9137
+Belum Masak (381).jpg,PalmAI,Belum_Masak,Belum_Masak,0.9453,0.0299,0.0051,0.0197
+Belum Masak (372).jpg,PalmAI,Belum_Masak,Belum_Masak,0.9536,0.0095,0.0188,0.0181
+Masak (476).jpg,PalmAI,Masak,Belum_Masak,0.6367,0.2449,0.0215,0.0969
+nat_flower_030.jpg,PalmAI,bukan_sawit,bukan_sawit,0.0099,0.0098,0.0153,0.9650
+Terlalu Masak (111).jpg,PalmAI,Terlalu_Masak,Terlalu_Masak,0.0120,0.0470,0.9266,0.0145
+nat_person_042.jpg,PalmAI,bukan_sawit,bukan_sawit,0.1182,0.0508,0.0798,0.7512
+Terlalu Masak (490).jpg,PalmAI,Terlalu_Masak,Terlalu_Masak,0.0333,0.0917,0.8503,0.0247
+Masak (487).jpg,PalmAI,Masak,Masak,0.0424,0.8767,0.0350,0.0459
+Masak (504).jpg,PalmAI,Masak,Masak,0.1506,0.8016,0.0158,0.0319
+nat_flower_016.jpg,PalmAI,bukan_sawit,bukan_sawit,0.0237,0.0243,0.0334,0.9186
+Belum Masak (10).jpg,PalmAI,Belum_Masak,Belum_Masak,0.8799,0.1050,0.0017,0.0134
+Belum Masak (332).jpg,PalmAI,Belum_Masak,Belum_Masak,0.9520,0.0336,0.0080,0.0063
+fruit_soy_beans_001.jpg,PalmAI,bukan_sawit,bukan_sawit,0.0996,0.1692,0.0437,0.6875
+nat_car_032.jpg,PalmAI,bukan_sawit,bukan_sawit,0.0325,0.0688,0.1190,0.7797
+Masak (225).jpg,PalmAI,Masak,Masak,0.2420,0.7222,0.0249,0.0108
+nat_cat_024.jpg,PalmAI,bukan_sawit,bukan_sawit,0.1130,0.0346,0.0165,0.8358
+Terlalu Masak (56).jpg,PalmAI,Terlalu_Masak,Terlalu_Masak,0.0198,0.1688,0.7978,0.0136
+Terlalu Masak (373).jpg,PalmAI,Terlalu_Masak,Terlalu_Masak,0.0102,0.0451,0.9279,0.0168
+Masak (109).jpg,PalmAI,Masak,Masak,0.0164,0.5714,0.4032,0.0090
+Masak (385).jpg,PalmAI,Masak,Masak,0.2098,0.7229,0.0275,0.0397
+nat_motorbike_015.jpg,PalmAI,bukan_sawit,bukan_sawit,0.0240,0.0243,0.0646,0.8871
+nat_person_025.jpg,PalmAI,bukan_sawit,bukan_sawit,0.0161,0.0882,0.0393,0.8565
+Belum Masak (195).jpg,PalmAI,Belum_Masak,Belum_Masak,0.8729,0.0318,0.0312,0.0641
+fruit_chilli_pepper_001.jpg,PalmAI,bukan_sawit,bukan_sawit,0.0154,0.0337,0.0285,0.9224
+Masak (311).jpg,PalmAI,Masak,Masak,0.0014,0.9890,0.0030,0.0066
+nat_cat_053.jpg,PalmAI,bukan_sawit,bukan_sawit,0.0251,0.0226,0.0530,0.8994
+Belum Masak (325).jpg,PalmAI,Belum_Masak,Belum_Masak,0.8199,0.0396,0.1275,0.0130
+Belum Masak (83).jpg,PalmAI,Belum_Masak,Belum_Masak,0.9674,0.0132,0.0018,0.0176
+Masak (319).jpg,PalmAI,Masak,Masak,0.0194,0.9332,0.0241,0.0233
+Masak (511).jpg,PalmAI,Masak,Masak,0.0210,0.9606,0.0123,0.0061
+Belum Masak (216).jpg,PalmAI,Belum_Masak,Belum_Masak,0.9156,0.0457,0.0136,0.0251
+nat_car_055.jpg,PalmAI,bukan_sawit,bukan_sawit,0.0375,0.0208,0.0128,0.9289
+Masak (144).jpg,PalmAI,Masak,Masak,0.0177,0.9713,0.0032,0.0078
+Belum Masak (135).JPG,PalmAI,Belum_Masak,Belum_Masak,0.9344,0.0351,0.0236,0.0069
+Belum Masak (456).jpg,PalmAI,Belum_Masak,Belum_Masak,0.8199,0.0396,0.1275,0.0130
+Masak (85).jpg,PalmAI,Masak,Masak,0.0186,0.5511,0.4078,0.0224
+nat_flower_046.jpg,PalmAI,bukan_sawit,bukan_sawit,0.0065,0.0534,0.0601,0.8799
+Belum Masak (37).jpg,PalmAI,Belum_Masak,Belum_Masak,0.7642,0.2183,0.0074,0.0101
+nat_airplane_024.jpg,PalmAI,bukan_sawit,bukan_sawit,0.0040,0.0319,0.0241,0.9400
+Masak (374).jpg,PalmAI,Masak,Masak,0.0035,0.9574,0.0353,0.0038
+Terlalu Masak (188).jpg,PalmAI,Terlalu_Masak,Terlalu_Masak,0.0025,0.0148,0.9692,0.0136
+Belum Masak (9).jpg,PalmAI,Belum_Masak,Belum_Masak,0.9129,0.0669,0.0056,0.0146
+Belum Masak (452).jpg,PalmAI,Belum_Masak,Belum_Masak,0.9421,0.0346,0.0063,0.0171
+Masak (458).jpg,PalmAI,Masak,Masak,0.3616,0.5521,0.0397,0.0466
+Belum Masak (395).jpg,PalmAI,Belum_Masak,Belum_Masak,0.7188,0.2403,0.0214,0.0194
+nat_dog_007.jpg,PalmAI,bukan_sawit,bukan_sawit,0.0312,0.0141,0.0033,0.9514
+Masak (392).jpg,PalmAI,Masak,Masak,0.0476,0.7672,0.1241,0.0611
+Belum Masak (375).jpg,PalmAI,Belum_Masak,Belum_Masak,0.9554,0.0087,0.0249,0.0110
+Masak (46).jpg,PalmAI,Masak,Masak,0.1199,0.8608,0.0048,0.0146
+Terlalu Masak (336).jpg,PalmAI,Terlalu_Masak,Terlalu_Masak,0.0013,0.0790,0.9154,0.0043
+Belum Masak (142).JPG,PalmAI,Belum_Masak,Belum_Masak,0.8326,0.0626,0.0554,0.0495
+nat_cat_041.jpg,PalmAI,bukan_sawit,bukan_sawit,0.0181,0.0611,0.1212,0.7997
+Terlalu Masak (438).jpg,PalmAI,Terlalu_Masak,Terlalu_Masak,0.0535,0.0252,0.8879,0.0334
+Masak (219).jpg,PalmAI,Masak,Masak,0.0114,0.9594,0.0149,0.0143
+Belum Masak (434).jpg,PalmAI,Belum_Masak,Belum_Masak,0.9321,0.0302,0.0108,0.0270
+Belum Masak (251).jpg,PalmAI,Belum_Masak,Belum_Masak,0.9453,0.0299,0.0051,0.0197
+Masak (381).jpg,PalmAI,Masak,Masak,0.0181,0.7920,0.1436,0.0463
+Belum Masak (143).JPG,PalmAI,Belum_Masak,Belum_Masak,0.5967,0.0776,0.2992,0.0265
+Terlalu Masak (395).jpg,PalmAI,Terlalu_Masak,Terlalu_Masak,0.0073,0.0345,0.9485,0.0097
+Masak (77).jpg,PalmAI,Masak,Terlalu_Masak,0.0030,0.1084,0.8813,0.0074
+Terlalu Masak (450).jpg,PalmAI,Terlalu_Masak,Terlalu_Masak,0.0224,0.0207,0.9247,0.0322
+nat_cat_003.jpg,PalmAI,bukan_sawit,bukan_sawit,0.0178,0.0128,0.0534,0.9160
+Terlalu Masak (266).jpg,PalmAI,Terlalu_Masak,Terlalu_Masak,0.0101,0.0890,0.8711,0.0298
+Terlalu Masak (379).jpg,PalmAI,Terlalu_Masak,Terlalu_Masak,0.0027,0.0354,0.9483,0.0137
+Belum Masak (24).jpg,PalmAI,Belum_Masak,Belum_Masak,0.6104,0.3391,0.0070,0.0436
+Masak (488).jpg,PalmAI,Masak,Masak,0.0448,0.9074,0.0236,0.0242
+Terlalu Masak (419).jpg,PalmAI,Terlalu_Masak,Terlalu_Masak,0.0690,0.0114,0.9117,0.0079
+Terlalu Masak (217).jpg,PalmAI,Terlalu_Masak,Terlalu_Masak,0.0373,0.0239,0.9112,0.0275
+nat_car_036.jpg,PalmAI,bukan_sawit,bukan_sawit,0.0442,0.0279,0.0302,0.8976
+Masak (301).JPG,PalmAI,Masak,Belum_Masak,0.7808,0.1189,0.0554,0.0449
+nat_airplane_003.jpg,PalmAI,bukan_sawit,bukan_sawit,0.0443,0.0580,0.0871,0.8107
+Belum Masak (144).JPG,PalmAI,Belum_Masak,Belum_Masak,0.9518,0.0129,0.0166,0.0187

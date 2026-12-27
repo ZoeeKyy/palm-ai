@@ -1,0 +1,43 @@
+import random
+import shutil
+from pathlib import Path
+
+NATURAL_DIR = Path(r"D:\Project Taju\TugasAkhir\PalmAI\training\temp_natural_images")
+FRUIT_DIR   = Path(r"D:\Project Taju\TugasAkhir\PalmAI\training\temp_fruit_dataset")
+DST_DIR     = Path(r"D:\Project Taju\TugasAkhir\PalmAI\training\dataset\Bukan_Sawit")
+
+TARGET_NATURAL = 402   # 7 folder -> ~57-58 gambar/folder
+TARGET_FRUIT   = 58    # 36 folder -> 1-2 gambar/folder (total 402 + 58 = 460)
+SEED = 42
+
+random.seed(SEED)
+DST_DIR.mkdir(parents=True, exist_ok=True)
+exts = {".jpg", ".jpeg", ".png", ".webp"}
+
+def sample_evenly(base_dir, target_total, prefix):
+    subfolders = sorted([p for p in base_dir.iterdir() if p.is_dir()])
+    per_folder = target_total // len(subfolders)
+    sisa = target_total % len(subfolders)
+    count = 0
+
+    for i, folder in enumerate(subfolders):
+        imgs = [f for f in folder.rglob("*") if f.is_file() and f.suffix.lower() in exts]
+        if not imgs:
+            continue
+        n_take = min(per_folder + (1 if i < sisa else 0), len(imgs))
+        chosen = random.sample(imgs, n_take)
+
+        for j, img_path in enumerate(chosen, 1):
+            clean_cat = folder.name.lower().replace(" ", "_")
+            new_name = f"{prefix}_{clean_cat}_{j:03d}{img_path.suffix.lower()}"
+            shutil.copy2(img_path, DST_DIR / new_name)
+            count += 1
+    return count
+
+n_nat = sample_evenly(NATURAL_DIR, TARGET_NATURAL, prefix="nat")
+n_frt = sample_evenly(FRUIT_DIR, TARGET_FRUIT, prefix="fruit")
+
+total_dst = len([f for f in DST_DIR.iterdir() if f.is_file() and f.suffix.lower() in exts])
+print(f"Natural Images : {n_nat} gambar")
+print(f"Fruit Dataset  : {n_frt} gambar")
+print(f"Total akhir    : {total_dst} gambar -> {DST_DIR}")

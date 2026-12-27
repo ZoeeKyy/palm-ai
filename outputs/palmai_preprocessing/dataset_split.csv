@@ -1,0 +1,1841 @@
+file,class,split
+training\dataset\bukan_sawit\nat_flower_003.jpg,bukan_sawit,train
+training\dataset\Terlalu_Masak\Terlalu Masak (378).jpg,Terlalu_Masak,train
+training\dataset\Belum_Masak\Belum Masak (139).JPG,Belum_Masak,train
+training\dataset\Belum_Masak\Belum Masak (75).jpg,Belum_Masak,train
+training\dataset\Terlalu_Masak\Terlalu Masak (286).jpg,Terlalu_Masak,train
+training\dataset\Belum_Masak\Belum Masak (322).jpg,Belum_Masak,train
+training\dataset\bukan_sawit\nat_motorbike_032.jpg,bukan_sawit,train
+training\dataset\Terlalu_Masak\Terlalu Masak (59).jpg,Terlalu_Masak,train
+training\dataset\bukan_sawit\nat_airplane_002.jpg,bukan_sawit,train
+training\dataset\bukan_sawit\nat_dog_022.jpg,bukan_sawit,train
+training\dataset\Belum_Masak\Belum Masak (175).jpg,Belum_Masak,train
+training\dataset\Belum_Masak\Belum Masak (442).jpg,Belum_Masak,train
+training\dataset\Masak\Masak (493).jpg,Masak,train
+training\dataset\Belum_Masak\Belum Masak (415).jpg,Belum_Masak,train
+training\dataset\Belum_Masak\Belum Masak (224).jpg,Belum_Masak,train
+training\dataset\Belum_Masak\Belum Masak (26).jpg,Belum_Masak,train
+training\dataset\Belum_Masak\Belum Masak (303).jpg,Belum_Masak,train
+training\dataset\bukan_sawit\nat_motorbike_029.jpg,bukan_sawit,train
+training\dataset\Belum_Masak\Belum Masak (440).jpg,Belum_Masak,train
+training\dataset\Belum_Masak\Belum Masak (172).jpg,Belum_Masak,train
+training\dataset\Masak\Masak (327).jpg,Masak,train
+training\dataset\Terlalu_Masak\Terlalu Masak (194).jpg,Terlalu_Masak,train
+training\dataset\Belum_Masak\Belum Masak (263).jpg,Belum_Masak,train
+training\dataset\bukan_sawit\nat_person_035.jpg,bukan_sawit,train
+training\dataset\Terlalu_Masak\Terlalu Masak (496).jpg,Terlalu_Masak,train
+training\dataset\bukan_sawit\nat_dog_011.jpg,bukan_sawit,train
+training\dataset\bukan_sawit\nat_car_044.jpg,bukan_sawit,train
+training\dataset\Masak\Masak (27).jpg,Masak,train
+training\dataset\Belum_Masak\Belum Masak (301).jpg,Belum_Masak,train
+training\dataset\Terlalu_Masak\Terlalu Masak (408).jpg,Terlalu_Masak,train
+training\dataset\Belum_Masak\Belum Masak (297).jpg,Belum_Masak,train
+training\dataset\bukan_sawit\nat_flower_028.jpg,bukan_sawit,train
+training\dataset\Belum_Masak\Belum Masak (282).jpg,Belum_Masak,train
+training\dataset\Terlalu_Masak\Terlalu Masak (347).jpg,Terlalu_Masak,train
+training\dataset\Terlalu_Masak\Terlalu Masak (446).jpg,Terlalu_Masak,train
+training\dataset\bukan_sawit\fruit_cabbage_001.jpg,bukan_sawit,train
+training\dataset\Belum_Masak\Belum Masak (419).jpg,Belum_Masak,train
+training\dataset\Belum_Masak\Belum Masak (82).jpg,Belum_Masak,train
+training\dataset\bukan_sawit\nat_cat_027.jpg,bukan_sawit,train
+training\dataset\Masak\Masak (283).jpg,Masak,train
+training\dataset\Belum_Masak\Belum Masak (69).jpg,Belum_Masak,train
+training\dataset\Masak\Masak (402).jpg,Masak,train
+training\dataset\bukan_sawit\nat_flower_036.jpg,bukan_sawit,train
+training\dataset\Terlalu_Masak\Terlalu Masak (105).jpg,Terlalu_Masak,train
+training\dataset\Belum_Masak\Belum Masak (309).jpg,Belum_Masak,train
+training\dataset\bukan_sawit\fruit_sweetcorn_001.jpg,bukan_sawit,train
+training\dataset\Terlalu_Masak\Terlalu Masak (352).jpg,Terlalu_Masak,train
+training\dataset\Masak\Masak (15).jpg,Masak,train
+training\dataset\bukan_sawit\nat_car_014.jpg,bukan_sawit,train
+training\dataset\Masak\Masak (325).jpg,Masak,train
+training\dataset\Belum_Masak\Belum Masak (45).jpg,Belum_Masak,train
+training\dataset\Belum_Masak\Belum Masak (260).jpg,Belum_Masak,train
+training\dataset\Belum_Masak\Belum Masak (427).jpg,Belum_Masak,train
+training\dataset\Belum_Masak\Belum Masak (53).jpg,Belum_Masak,train
+training\dataset\bukan_sawit\nat_airplane_047.jpg,bukan_sawit,train
+training\dataset\bukan_sawit\nat_motorbike_052.jpg,bukan_sawit,train
+training\dataset\Terlalu_Masak\Terlalu Masak (58).jpg,Terlalu_Masak,train
+training\dataset\Terlalu_Masak\Terlalu Masak (499).jpg,Terlalu_Masak,train
+training\dataset\Belum_Masak\Belum Masak (44).jpg,Belum_Masak,train
+training\dataset\Terlalu_Masak\Terlalu Masak (207).jpg,Terlalu_Masak,train
+training\dataset\bukan_sawit\nat_motorbike_057.jpg,bukan_sawit,train
+training\dataset\Belum_Masak\Belum Masak (91).jpg,Belum_Masak,train
+training\dataset\Terlalu_Masak\Terlalu Masak (274).jpg,Terlalu_Masak,train
+training\dataset\Belum_Masak\Belum Masak (18).jpg,Belum_Masak,train
+training\dataset\Masak\Masak (459).jpg,Masak,train
+training\dataset\Terlalu_Masak\Terlalu Masak (260).jpg,Terlalu_Masak,train
+training\dataset\Masak\Masak (255).jpg,Masak,train
+training\dataset\Terlalu_Masak\Terlalu Masak (250).jpg,Terlalu_Masak,train
+training\dataset\Belum_Masak\Belum Masak (304).jpg,Belum_Masak,train
+training\dataset\Belum_Masak\Belum Masak (360).jpg,Belum_Masak,train
+training\dataset\bukan_sawit\nat_flower_024.jpg,bukan_sawit,train
+training\dataset\Masak\Masak (259).jpg,Masak,train
+training\dataset\Masak\Masak (323).jpg,Masak,train
+training\dataset\Belum_Masak\Belum Masak (300).jpg,Belum_Masak,train
+training\dataset\Terlalu_Masak\Terlalu Masak (394).jpg,Terlalu_Masak,train
+training\dataset\Terlalu_Masak\Terlalu Masak (513).jpg,Terlalu_Masak,train
+training\dataset\Terlalu_Masak\Terlalu Masak (55).jpg,Terlalu_Masak,train
+training\dataset\bukan_sawit\nat_airplane_021.jpg,bukan_sawit,train
+training\dataset\Masak\Masak (90).jpg,Masak,train
+training\dataset\Belum_Masak\Belum Masak (183).jpg,Belum_Masak,train
+training\dataset\Terlalu_Masak\Terlalu Masak (325).jpg,Terlalu_Masak,train
+training\dataset\Belum_Masak\Belum Masak (349).jpg,Belum_Masak,train
+training\dataset\Masak\Masak (33).jpg,Masak,train
+training\dataset\Belum_Masak\Belum Masak (25).jpg,Belum_Masak,train
+training\dataset\Belum_Masak\Belum Masak (328).jpg,Belum_Masak,train
+training\dataset\Terlalu_Masak\Terlalu Masak (246).jpg,Terlalu_Masak,train
+training\dataset\Masak\Masak (248).jpg,Masak,train
+training\dataset\Masak\Masak (246).jpg,Masak,train
+training\dataset\Belum_Masak\Belum Masak (76).jpg,Belum_Masak,train
+training\dataset\Masak\Masak (139).jpg,Masak,train
+training\dataset\bukan_sawit\nat_motorbike_013.jpg,bukan_sawit,train
+training\dataset\bukan_sawit\nat_motorbike_011.jpg,bukan_sawit,train
+training\dataset\Belum_Masak\Belum Masak (231).jpg,Belum_Masak,train
+training\dataset\Masak\Masak (516).jpg,Masak,train
+training\dataset\Masak\Masak (500).jpg,Masak,train
+training\dataset\Terlalu_Masak\Terlalu Masak (442).jpg,Terlalu_Masak,train
+training\dataset\bukan_sawit\nat_dog_025.jpg,bukan_sawit,train
+training\dataset\Belum_Masak\Belum Masak (346).jpg,Belum_Masak,train
+training\dataset\Belum_Masak\Belum Masak (405).jpg,Belum_Masak,train
+training\dataset\bukan_sawit\nat_flower_007.jpg,bukan_sawit,train
+training\dataset\Terlalu_Masak\Terlalu Masak (300).jpg,Terlalu_Masak,train
+training\dataset\Belum_Masak\Belum Masak (38).jpg,Belum_Masak,train
+training\dataset\Belum_Masak\Belum Masak (52).jpg,Belum_Masak,train
+training\dataset\Terlalu_Masak\Terlalu Masak (166).jpg,Terlalu_Masak,train
+training\dataset\Belum_Masak\Belum Masak (314).jpg,Belum_Masak,train
+training\dataset\Terlalu_Masak\Terlalu Masak (275).jpg,Terlalu_Masak,train
+training\dataset\Belum_Masak\Belum Masak (312).jpg,Belum_Masak,train
+training\dataset\Belum_Masak\Belum Masak (124).jpg,Belum_Masak,train
+training\dataset\Belum_Masak\Belum Masak (232).jpg,Belum_Masak,train
+training\dataset\bukan_sawit\nat_flower_037.jpg,bukan_sawit,train
+training\dataset\Terlalu_Masak\Terlalu Masak (184).jpg,Terlalu_Masak,train
+training\dataset\Terlalu_Masak\Terlalu Masak (159).jpg,Terlalu_Masak,train
+training\dataset\Masak\Masak (452).jpg,Masak,train
+training\dataset\Terlalu_Masak\Terlalu Masak (173).jpg,Terlalu_Masak,train
+training\dataset\Belum_Masak\Belum Masak (406).jpg,Belum_Masak,train
+training\dataset\Masak\Masak (66).jpg,Masak,train
+training\dataset\Masak\Masak (62).jpg,Masak,train
+training\dataset\Masak\Masak (421).jpg,Masak,train
+training\dataset\Terlalu_Masak\Terlalu Masak (191).jpg,Terlalu_Masak,train
+training\dataset\Masak\Masak (247).jpg,Masak,train
+training\dataset\Terlalu_Masak\Terlalu Masak (503).jpg,Terlalu_Masak,train
+training\dataset\Belum_Masak\Belum Masak (112).jpg,Belum_Masak,train
+training\dataset\Terlalu_Masak\Terlalu Masak (306).jpg,Terlalu_Masak,train
+training\dataset\Terlalu_Masak\Terlalu Masak (480).jpg,Terlalu_Masak,train
+training\dataset\Masak\Masak (440).jpg,Masak,train
+training\dataset\Masak\Masak (60).jpg,Masak,train
+training\dataset\Belum_Masak\Belum Masak (70).jpg,Belum_Masak,train
+training\dataset\Masak\Masak (370).jpg,Masak,train
+training\dataset\Masak\Masak (104).jpg,Masak,train
+training\dataset\Masak\Masak (100).jpg,Masak,train
+training\dataset\Belum_Masak\Belum Masak (226).jpg,Belum_Masak,train
+training\dataset\Belum_Masak\Belum Masak (410).jpg,Belum_Masak,train
+training\dataset\bukan_sawit\nat_person_003.jpg,bukan_sawit,train
+training\dataset\Masak\Masak (466).jpg,Masak,train
+training\dataset\bukan_sawit\nat_motorbike_048.jpg,bukan_sawit,train
+training\dataset\Masak\Masak (69).jpg,Masak,train
+training\dataset\Terlalu_Masak\Terlalu Masak (15).jpg,Terlalu_Masak,train
+training\dataset\bukan_sawit\nat_airplane_035.jpg,bukan_sawit,train
+training\dataset\Belum_Masak\Belum Masak (305).jpg,Belum_Masak,train
+training\dataset\bukan_sawit\nat_flower_011.jpg,bukan_sawit,train
+training\dataset\Belum_Masak\Belum Masak (2).jpg,Belum_Masak,train
+training\dataset\bukan_sawit\nat_cat_017.jpg,bukan_sawit,train
+training\dataset\Terlalu_Masak\Terlalu Masak (40).jpg,Terlalu_Masak,train
+training\dataset\Belum_Masak\Belum Masak (166).jpg,Belum_Masak,train
+training\dataset\Masak\Masak (338).jpg,Masak,train
+training\dataset\Belum_Masak\Belum Masak (210).jpg,Belum_Masak,train
+training\dataset\Belum_Masak\Belum Masak (21).jpg,Belum_Masak,train
+training\dataset\Terlalu_Masak\Terlalu Masak (16).jpg,Terlalu_Masak,train
+training\dataset\Belum_Masak\Belum Masak (371).jpg,Belum_Masak,train
+training\dataset\bukan_sawit\nat_car_005.jpg,bukan_sawit,train
+training\dataset\Belum_Masak\Belum Masak (176).jpg,Belum_Masak,train
+training\dataset\Belum_Masak\Belum Masak (94).jpg,Belum_Masak,train
+training\dataset\Belum_Masak\Belum Masak (59).jpg,Belum_Masak,train
+training\dataset\Belum_Masak\Belum Masak (32).jpg,Belum_Masak,train
+training\dataset\Belum_Masak\Belum Masak (150).JPG,Belum_Masak,train
+training\dataset\Belum_Masak\Belum Masak (266).jpg,Belum_Masak,train
+training\dataset\Terlalu_Masak\Terlalu Masak (208).jpg,Terlalu_Masak,train
+training\dataset\Masak\Masak (375).jpg,Masak,train
+training\dataset\Terlalu_Masak\Terlalu Masak (413).jpg,Terlalu_Masak,train
+training\dataset\Belum_Masak\Belum Masak (258).jpg,Belum_Masak,train
+training\dataset\bukan_sawit\nat_cat_047.jpg,bukan_sawit,train
+training\dataset\bukan_sawit\nat_flower_001.jpg,bukan_sawit,train
+training\dataset\bukan_sawit\nat_car_020.jpg,bukan_sawit,train
+training\dataset\Belum_Masak\Belum Masak (89).jpg,Belum_Masak,train
+training\dataset\bukan_sawit\nat_person_016.jpg,bukan_sawit,train
+training\dataset\Masak\Masak (37).jpg,Masak,train
+training\dataset\Belum_Masak\Belum Masak (71).jpg,Belum_Masak,train
+training\dataset\Belum_Masak\Belum Masak (364).jpg,Belum_Masak,train
+training\dataset\Masak\Masak (228).jpg,Masak,train
+training\dataset\Masak\Masak (365).jpg,Masak,train
+training\dataset\Belum_Masak\Belum Masak (108).jpg,Belum_Masak,train
+training\dataset\Terlalu_Masak\Terlalu Masak (400).jpg,Terlalu_Masak,train
+training\dataset\Terlalu_Masak\Terlalu Masak (411).jpg,Terlalu_Masak,train
+training\dataset\Masak\Masak (161).jpg,Masak,train
+training\dataset\Belum_Masak\Belum Masak (104).jpg,Belum_Masak,train
+training\dataset\Masak\Masak (275).jpg,Masak,train
+training\dataset\Masak\Masak (484).jpg,Masak,train
+training\dataset\Belum_Masak\Belum Masak (391).jpg,Belum_Masak,train
+training\dataset\Terlalu_Masak\Terlalu Masak (14).jpg,Terlalu_Masak,train
+training\dataset\Belum_Masak\Belum Masak (36).jpg,Belum_Masak,train
+training\dataset\Masak\Masak (1).jpg,Masak,train
+training\dataset\Terlalu_Masak\Terlalu Masak (57).jpg,Terlalu_Masak,train
+training\dataset\bukan_sawit\nat_person_046.jpg,bukan_sawit,train
+training\dataset\Belum_Masak\Belum Masak (418).jpg,Belum_Masak,train
+training\dataset\Masak\Masak (510).jpg,Masak,train
+training\dataset\Belum_Masak\Belum Masak (3).jpg,Belum_Masak,train
+training\dataset\bukan_sawit\nat_dog_003.jpg,bukan_sawit,train
+training\dataset\Terlalu_Masak\Terlalu Masak (138).jpg,Terlalu_Masak,train
+training\dataset\Terlalu_Masak\Terlalu Masak (456).jpg,Terlalu_Masak,train
+training\dataset\Masak\Masak (6).jpg,Masak,train
+training\dataset\bukan_sawit\nat_cat_043.jpg,bukan_sawit,train
+training\dataset\Belum_Masak\Belum Masak (398).jpg,Belum_Masak,train
+training\dataset\Belum_Masak\Belum Masak (20).jpg,Belum_Masak,train
+training\dataset\Terlalu_Masak\Terlalu Masak (367).jpg,Terlalu_Masak,train
+training\dataset\Terlalu_Masak\Terlalu Masak (301).jpg,Terlalu_Masak,train
+training\dataset\Masak\Masak (300).JPG,Masak,train
+training\dataset\Masak\Masak (491).jpg,Masak,train
+training\dataset\Terlalu_Masak\Terlalu Masak (124).jpg,Terlalu_Masak,train
+training\dataset\bukan_sawit\fruit_lettuce_002.jpg,bukan_sawit,train
+training\dataset\bukan_sawit\nat_person_044.jpg,bukan_sawit,train
+training\dataset\Terlalu_Masak\Terlalu Masak (476).jpg,Terlalu_Masak,train
+training\dataset\Terlalu_Masak\Terlalu Masak (337).jpg,Terlalu_Masak,train
+training\dataset\Terlalu_Masak\Terlalu Masak (267).jpg,Terlalu_Masak,train
+training\dataset\Masak\Masak (276).jpg,Masak,train
+training\dataset\Masak\Masak (236).jpg,Masak,train
+training\dataset\bukan_sawit\nat_person_006.jpg,bukan_sawit,train
+training\dataset\Masak\Masak (188).jpg,Masak,train
+training\dataset\Masak\Masak (53).jpg,Masak,train
+training\dataset\Terlalu_Masak\Terlalu Masak (401).jpg,Terlalu_Masak,train
+training\dataset\bukan_sawit\nat_flower_009.jpg,bukan_sawit,train
+training\dataset\Belum_Masak\Belum Masak (60).jpg,Belum_Masak,train
+training\dataset\Masak\Masak (103).jpg,Masak,train
+training\dataset\Belum_Masak\Belum Masak (79).jpg,Belum_Masak,train
+training\dataset\Belum_Masak\Belum Masak (197).jpg,Belum_Masak,train
+training\dataset\bukan_sawit\nat_person_010.jpg,bukan_sawit,train
+training\dataset\bukan_sawit\nat_airplane_030.jpg,bukan_sawit,train
+training\dataset\Masak\Masak (20).jpg,Masak,train
+training\dataset\bukan_sawit\fruit_onion_002.jpg,bukan_sawit,train
+training\dataset\Terlalu_Masak\Terlalu Masak (119).jpg,Terlalu_Masak,train
+training\dataset\bukan_sawit\nat_airplane_017.jpg,bukan_sawit,train
+training\dataset\Terlalu_Masak\Terlalu Masak (444).jpg,Terlalu_Masak,train
+training\dataset\Terlalu_Masak\Terlalu Masak (270).jpg,Terlalu_Masak,train
+training\dataset\bukan_sawit\nat_cat_035.jpg,bukan_sawit,train
+training\dataset\Terlalu_Masak\Terlalu Masak (310).jpg,Terlalu_Masak,train
+training\dataset\Masak\Masak (328).jpg,Masak,train
+training\dataset\Masak\Masak (249).jpg,Masak,train
+training\dataset\Terlalu_Masak\Terlalu Masak (348).jpg,Terlalu_Masak,train
+training\dataset\bukan_sawit\nat_dog_012.jpg,bukan_sawit,train
+training\dataset\bukan_sawit\nat_dog_057.jpg,bukan_sawit,train
+training\dataset\Masak\Masak (198).jpg,Masak,train
+training\dataset\bukan_sawit\nat_cat_016.jpg,bukan_sawit,train
+training\dataset\bukan_sawit\nat_cat_032.jpg,bukan_sawit,train
+training\dataset\Belum_Masak\Belum Masak (390).jpg,Belum_Masak,train
+training\dataset\Masak\Masak (61).jpg,Masak,train
+training\dataset\Terlalu_Masak\Terlalu Masak (457).jpg,Terlalu_Masak,train
+training\dataset\Belum_Masak\Belum Masak (164).jpg,Belum_Masak,train
+training\dataset\bukan_sawit\fruit_eggplant_001.jpg,bukan_sawit,train
+training\dataset\Terlalu_Masak\Terlalu Masak (218).jpg,Terlalu_Masak,train
+training\dataset\Masak\Masak (305).JPG,Masak,train
+training\dataset\Terlalu_Masak\Terlalu Masak (48).jpg,Terlalu_Masak,train
+training\dataset\Masak\Masak (184).jpg,Masak,train
+training\dataset\Terlalu_Masak\Terlalu Masak (374).jpg,Terlalu_Masak,train
+training\dataset\Masak\Masak (208).jpg,Masak,train
+training\dataset\bukan_sawit\nat_flower_033.jpg,bukan_sawit,train
+training\dataset\Belum_Masak\Belum Masak (296).jpg,Belum_Masak,train
+training\dataset\Masak\Masak (2).jpg,Masak,train
+training\dataset\Belum_Masak\Belum Masak (380).jpg,Belum_Masak,train
+training\dataset\Belum_Masak\Belum Masak (278).jpg,Belum_Masak,train
+training\dataset\Terlalu_Masak\Terlalu Masak (2).jpg,Terlalu_Masak,train
+training\dataset\bukan_sawit\nat_person_057.jpg,bukan_sawit,train
+training\dataset\Belum_Masak\Belum Masak (344).jpg,Belum_Masak,train
+training\dataset\Terlalu_Masak\Terlalu Masak (303).jpg,Terlalu_Masak,train
+training\dataset\Masak\Masak (386).jpg,Masak,train
+training\dataset\bukan_sawit\nat_flower_010.jpg,bukan_sawit,train
+training\dataset\Masak\Masak (304).JPG,Masak,train
+training\dataset\Belum_Masak\Belum Masak (438).jpg,Belum_Masak,train
+training\dataset\bukan_sawit\fruit_eggplant_002.jpg,bukan_sawit,train
+training\dataset\Terlalu_Masak\Terlalu Masak (146).jpg,Terlalu_Masak,train
+training\dataset\bukan_sawit\nat_car_017.jpg,bukan_sawit,train
+training\dataset\Masak\Masak (509).jpg,Masak,train
+training\dataset\Belum_Masak\Belum Masak (241).jpg,Belum_Masak,train
+training\dataset\Masak\Masak (44).jpg,Masak,train
+training\dataset\Belum_Masak\Belum Masak (140).JPG,Belum_Masak,train
+training\dataset\Belum_Masak\Belum Masak (354).jpg,Belum_Masak,train
+training\dataset\Terlalu_Masak\Terlalu Masak (415).jpg,Terlalu_Masak,train
+training\dataset\Masak\Masak (52).jpg,Masak,train
+training\dataset\Terlalu_Masak\Terlalu Masak (80).jpg,Terlalu_Masak,train
+training\dataset\Terlalu_Masak\Terlalu Masak (514).jpg,Terlalu_Masak,train
+training\dataset\Terlalu_Masak\Terlalu Masak (226).jpg,Terlalu_Masak,train
+training\dataset\Terlalu_Masak\Terlalu Masak (221).jpg,Terlalu_Masak,train
+training\dataset\Masak\Masak (91).jpg,Masak,train
+training\dataset\bukan_sawit\nat_car_057.jpg,bukan_sawit,train
+training\dataset\Belum_Masak\Belum Masak (374).jpg,Belum_Masak,train
+training\dataset\Terlalu_Masak\Terlalu Masak (307).jpg,Terlalu_Masak,train
+training\dataset\Belum_Masak\Belum Masak (61).jpg,Belum_Masak,train
+training\dataset\Masak\Masak (12).jpg,Masak,train
+training\dataset\Terlalu_Masak\Terlalu Masak (302).jpg,Terlalu_Masak,train
+training\dataset\Masak\Masak (13).jpg,Masak,train
+training\dataset\bukan_sawit\nat_dog_044.jpg,bukan_sawit,train
+training\dataset\Terlalu_Masak\Terlalu Masak (163).jpg,Terlalu_Masak,train
+training\dataset\Masak\Masak (233).jpg,Masak,train
+training\dataset\Terlalu_Masak\Terlalu Masak (350).jpg,Terlalu_Masak,train
+training\dataset\bukan_sawit\nat_dog_051.jpg,bukan_sawit,train
+training\dataset\Belum_Masak\Belum Masak (274).jpg,Belum_Masak,train
+training\dataset\Belum_Masak\Belum Masak (373).jpg,Belum_Masak,train
+training\dataset\Masak\Masak (525).jpg,Masak,train
+training\dataset\bukan_sawit\nat_airplane_026.jpg,bukan_sawit,train
+training\dataset\Terlalu_Masak\Terlalu Masak (272).jpg,Terlalu_Masak,train
+training\dataset\Belum_Masak\Belum Masak (307).jpg,Belum_Masak,train
+training\dataset\Masak\Masak (25).jpg,Masak,train
+training\dataset\Belum_Masak\Belum Masak (319).jpg,Belum_Masak,train
+training\dataset\Masak\Masak (314).jpg,Masak,train
+training\dataset\Terlalu_Masak\Terlalu Masak (381).jpg,Terlalu_Masak,train
+training\dataset\Terlalu_Masak\Terlalu Masak (182).jpg,Terlalu_Masak,train
+training\dataset\Belum_Masak\Belum Masak (222).jpg,Belum_Masak,train
+training\dataset\Belum_Masak\Belum Masak (219).jpg,Belum_Masak,train
+training\dataset\Masak\Masak (166).jpg,Masak,train
+training\dataset\Belum_Masak\Belum Masak (416).jpg,Belum_Masak,train
+training\dataset\bukan_sawit\nat_airplane_029.jpg,bukan_sawit,train
+training\dataset\Belum_Masak\Belum Masak (54).jpg,Belum_Masak,train
+training\dataset\Belum_Masak\Belum Masak (237).jpg,Belum_Masak,train
+training\dataset\Terlalu_Masak\Terlalu Masak (292).jpg,Terlalu_Masak,train
+training\dataset\Masak\Masak (326).jpg,Masak,train
+training\dataset\bukan_sawit\nat_motorbike_014.jpg,bukan_sawit,train
+training\dataset\Terlalu_Masak\Terlalu Masak (357).jpg,Terlalu_Masak,train
+training\dataset\Belum_Masak\Belum Masak (335).jpg,Belum_Masak,train
+training\dataset\bukan_sawit\nat_cat_051.jpg,bukan_sawit,train
+training\dataset\Belum_Masak\Belum Masak (238).jpg,Belum_Masak,train
+training\dataset\Terlalu_Masak\Terlalu Masak (502).jpg,Terlalu_Masak,train
+training\dataset\bukan_sawit\nat_dog_054.jpg,bukan_sawit,train
+training\dataset\Masak\Masak (268).jpg,Masak,train
+training\dataset\Belum_Masak\Belum Masak (114).JPG,Belum_Masak,train
+training\dataset\Terlalu_Masak\Terlalu Masak (222).jpg,Terlalu_Masak,train
+training\dataset\Belum_Masak\Belum Masak (29).jpg,Belum_Masak,train
+training\dataset\bukan_sawit\nat_dog_055.jpg,bukan_sawit,train
+training\dataset\Terlalu_Masak\Terlalu Masak (241).jpg,Terlalu_Masak,train
+training\dataset\Terlalu_Masak\Terlalu Masak (491).jpg,Terlalu_Masak,train
+training\dataset\bukan_sawit\nat_car_053.jpg,bukan_sawit,train
+training\dataset\bukan_sawit\nat_person_038.jpg,bukan_sawit,train
+training\dataset\Terlalu_Masak\Terlalu Masak (512).jpg,Terlalu_Masak,train
+training\dataset\bukan_sawit\nat_car_012.jpg,bukan_sawit,train
+training\dataset\Belum_Masak\Belum Masak (262).jpg,Belum_Masak,train
+training\dataset\Terlalu_Masak\Terlalu Masak (141).jpg,Terlalu_Masak,train
+training\dataset\bukan_sawit\nat_car_034.jpg,bukan_sawit,train
+training\dataset\Masak\Masak (216).jpg,Masak,train
+training\dataset\Masak\Masak (240).jpg,Masak,train
+training\dataset\Masak\Masak (453).jpg,Masak,train
+training\dataset\bukan_sawit\nat_person_002.jpg,bukan_sawit,train
+training\dataset\bukan_sawit\nat_person_026.jpg,bukan_sawit,train
+training\dataset\bukan_sawit\fruit_sweetpotato_001.jpg,bukan_sawit,train
+training\dataset\Terlalu_Masak\Terlalu Masak (43).jpg,Terlalu_Masak,train
+training\dataset\Belum_Masak\Belum Masak (361).jpg,Belum_Masak,train
+training\dataset\bukan_sawit\nat_airplane_053.jpg,bukan_sawit,train
+training\dataset\Masak\Masak (14).jpg,Masak,train
+training\dataset\Masak\Masak (350).jpg,Masak,train
+training\dataset\Masak\Masak (354).jpg,Masak,train
+training\dataset\bukan_sawit\nat_dog_017.jpg,bukan_sawit,train
+training\dataset\Terlalu_Masak\Terlalu Masak (183).jpg,Terlalu_Masak,train
+training\dataset\Belum_Masak\Belum Masak (205).jpg,Belum_Masak,train
+training\dataset\bukan_sawit\fruit_watermelon_001.jpg,bukan_sawit,train
+training\dataset\Belum_Masak\Belum Masak (259).jpg,Belum_Masak,train
+training\dataset\Terlalu_Masak\Terlalu Masak (449).jpg,Terlalu_Masak,train
+training\dataset\Masak\Masak (272).jpg,Masak,train
+training\dataset\Masak\Masak (489).jpg,Masak,train
+training\dataset\Terlalu_Masak\Terlalu Masak (276).jpg,Terlalu_Masak,train
+training\dataset\Masak\Masak (285).jpg,Masak,train
+training\dataset\Belum_Masak\Belum Masak (115).jpg,Belum_Masak,train
+training\dataset\Masak\Masak (51).jpg,Masak,train
+training\dataset\bukan_sawit\nat_car_007.jpg,bukan_sawit,train
+training\dataset\Belum_Masak\Belum Masak (392).jpg,Belum_Masak,train
+training\dataset\Terlalu_Masak\Terlalu Masak (372).jpg,Terlalu_Masak,train
+training\dataset\bukan_sawit\nat_airplane_049.jpg,bukan_sawit,train
+training\dataset\Belum_Masak\Belum Masak (211).jpg,Belum_Masak,train
+training\dataset\Terlalu_Masak\Terlalu Masak (414).jpg,Terlalu_Masak,train
+training\dataset\Masak\Masak (322).jpg,Masak,train
+training\dataset\bukan_sawit\nat_motorbike_022.jpg,bukan_sawit,train
+training\dataset\Belum_Masak\Belum Masak (131).jpg,Belum_Masak,train
+training\dataset\Terlalu_Masak\Terlalu Masak (99).jpg,Terlalu_Masak,train
+training\dataset\Masak\Masak (334).jpg,Masak,train
+training\dataset\Terlalu_Masak\Terlalu Masak (364).jpg,Terlalu_Masak,train
+training\dataset\Masak\Masak (441).jpg,Masak,train
+training\dataset\Masak\Masak (497).jpg,Masak,train
+training\dataset\Belum_Masak\Belum Masak (133).jpg,Belum_Masak,train
+training\dataset\bukan_sawit\nat_motorbike_051.jpg,bukan_sawit,train
+training\dataset\Masak\Masak (299).JPG,Masak,train
+training\dataset\Terlalu_Masak\Terlalu Masak (365).jpg,Terlalu_Masak,train
+training\dataset\Masak\Masak (190).jpg,Masak,train
+training\dataset\bukan_sawit\nat_dog_006.jpg,bukan_sawit,train
+training\dataset\bukan_sawit\nat_car_050.jpg,bukan_sawit,train
+training\dataset\Masak\Masak (445).jpg,Masak,train
+training\dataset\Belum_Masak\Belum Masak (261).jpg,Belum_Masak,train
+training\dataset\bukan_sawit\nat_airplane_008.jpg,bukan_sawit,train
+training\dataset\Terlalu_Masak\Terlalu Masak (31).jpg,Terlalu_Masak,train
+training\dataset\bukan_sawit\nat_cat_028.jpg,bukan_sawit,train
+training\dataset\Masak\Masak (486).jpg,Masak,train
+training\dataset\bukan_sawit\nat_cat_030.jpg,bukan_sawit,train
+training\dataset\bukan_sawit\nat_airplane_037.jpg,bukan_sawit,train
+training\dataset\Masak\Masak (492).jpg,Masak,train
+training\dataset\bukan_sawit\nat_flower_002.jpg,bukan_sawit,train
+training\dataset\Belum_Masak\Belum Masak (149).JPG,Belum_Masak,train
+training\dataset\bukan_sawit\fruit_raddish_001.png,bukan_sawit,train
+training\dataset\Masak\Masak (48).jpg,Masak,train
+training\dataset\Terlalu_Masak\Terlalu Masak (294).jpg,Terlalu_Masak,train
+training\dataset\Terlalu_Masak\Terlalu Masak (460).jpg,Terlalu_Masak,train
+training\dataset\Belum_Masak\Belum Masak (206).jpg,Belum_Masak,train
+training\dataset\Belum_Masak\Belum Masak (417).jpg,Belum_Masak,train
+training\dataset\Belum_Masak\Belum Masak (67).jpg,Belum_Masak,train
+training\dataset\Masak\Masak (437).jpg,Masak,train
+training\dataset\bukan_sawit\nat_motorbike_027.jpg,bukan_sawit,train
+training\dataset\Masak\Masak (5).jpg,Masak,train
+training\dataset\bukan_sawit\nat_cat_001.jpg,bukan_sawit,train
+training\dataset\Terlalu_Masak\Terlalu Masak (464).jpg,Terlalu_Masak,train
+training\dataset\bukan_sawit\nat_flower_031.jpg,bukan_sawit,train
+training\dataset\Masak\Masak (28).jpg,Masak,train
+training\dataset\bukan_sawit\nat_airplane_012.jpg,bukan_sawit,train
+training\dataset\Masak\Masak (352).jpg,Masak,train
+training\dataset\Masak\Masak (287).jpg,Masak,train
+training\dataset\bukan_sawit\nat_airplane_019.jpg,bukan_sawit,train
+training\dataset\Masak\Masak (95).jpg,Masak,train
+training\dataset\Masak\Masak (187).jpg,Masak,train
+training\dataset\Terlalu_Masak\Terlalu Masak (311).jpg,Terlalu_Masak,train
+training\dataset\Belum_Masak\Belum Masak (200).jpg,Belum_Masak,train
+training\dataset\Belum_Masak\Belum Masak (68).jpg,Belum_Masak,train
+training\dataset\Masak\Masak (106).jpg,Masak,train
+training\dataset\Masak\Masak (38).jpg,Masak,train
+training\dataset\Belum_Masak\Belum Masak (15).jpg,Belum_Masak,train
+training\dataset\Terlalu_Masak\Terlalu Masak (233).jpg,Terlalu_Masak,train
+training\dataset\bukan_sawit\nat_person_001.jpg,bukan_sawit,train
+training\dataset\Masak\Masak (473).jpg,Masak,train
+training\dataset\Belum_Masak\Belum Masak (343).jpg,Belum_Masak,train
+training\dataset\bukan_sawit\nat_flower_054.jpg,bukan_sawit,train
+training\dataset\Masak\Masak (332).jpg,Masak,train
+training\dataset\Terlalu_Masak\Terlalu Masak (262).jpg,Terlalu_Masak,train
+training\dataset\Masak\Masak (346).jpg,Masak,train
+training\dataset\Masak\Masak (408).jpg,Masak,train
+training\dataset\Terlalu_Masak\Terlalu Masak (316).jpg,Terlalu_Masak,train
+training\dataset\Terlalu_Masak\Terlalu Masak (312).jpg,Terlalu_Masak,train
+training\dataset\Masak\Masak (310).jpg,Masak,train
+training\dataset\Belum_Masak\Belum Masak (376).jpg,Belum_Masak,train
+training\dataset\Terlalu_Masak\Terlalu Masak (202).jpg,Terlalu_Masak,train
+training\dataset\bukan_sawit\nat_person_039.jpg,bukan_sawit,train
+training\dataset\Masak\Masak (200).jpg,Masak,train
+training\dataset\Belum_Masak\Belum Masak (49).jpg,Belum_Masak,train
+training\dataset\Masak\Masak (403).jpg,Masak,train
+training\dataset\Terlalu_Masak\Terlalu Masak (483).jpg,Terlalu_Masak,train
+training\dataset\bukan_sawit\nat_dog_021.jpg,bukan_sawit,train
+training\dataset\Belum_Masak\Belum Masak (105).jpg,Belum_Masak,train
+training\dataset\Masak\Masak (96).jpg,Masak,train
+training\dataset\Belum_Masak\Belum Masak (451).jpg,Belum_Masak,train
+training\dataset\Masak\Masak (183).jpg,Masak,train
+training\dataset\Belum_Masak\Belum Masak (283).jpg,Belum_Masak,train
+training\dataset\bukan_sawit\nat_person_027.jpg,bukan_sawit,train
+training\dataset\Masak\Masak (113).jpg,Masak,train
+training\dataset\bukan_sawit\nat_motorbike_056.jpg,bukan_sawit,train
+training\dataset\Belum_Masak\Belum Masak (168).jpg,Belum_Masak,train
+training\dataset\Belum_Masak\Belum Masak (281).jpg,Belum_Masak,train
+training\dataset\Terlalu_Masak\Terlalu Masak (358).jpg,Terlalu_Masak,train
+training\dataset\Masak\Masak (222).jpg,Masak,train
+training\dataset\bukan_sawit\fruit_pear_001.jpg,bukan_sawit,train
+training\dataset\Masak\Masak (324).jpg,Masak,train
+training\dataset\bukan_sawit\nat_dog_016.jpg,bukan_sawit,train
+training\dataset\bukan_sawit\nat_cat_007.jpg,bukan_sawit,train
+training\dataset\Belum_Masak\Belum Masak (254).jpg,Belum_Masak,train
+training\dataset\bukan_sawit\fruit_jalepeno_001.jpeg,bukan_sawit,train
+training\dataset\Terlalu_Masak\Terlalu Masak (109).jpg,Terlalu_Masak,train
+training\dataset\Terlalu_Masak\Terlalu Masak (330).jpg,Terlalu_Masak,train
+training\dataset\Belum_Masak\Belum Masak (230).jpg,Belum_Masak,train
+training\dataset\Terlalu_Masak\Terlalu Masak (231).jpg,Terlalu_Masak,train
+training\dataset\bukan_sawit\nat_cat_021.jpg,bukan_sawit,train
+training\dataset\Masak\Masak (42).jpg,Masak,train
+training\dataset\bukan_sawit\nat_airplane_011.jpg,bukan_sawit,train
+training\dataset\bukan_sawit\nat_cat_057.jpg,bukan_sawit,train
+training\dataset\Masak\Masak (24).jpg,Masak,train
+training\dataset\Masak\Masak (93).jpg,Masak,train
+training\dataset\Masak\Masak (266).jpg,Masak,train
+training\dataset\bukan_sawit\fruit_onion_001.png,bukan_sawit,train
+training\dataset\bukan_sawit\nat_cat_033.jpg,bukan_sawit,train
+training\dataset\bukan_sawit\nat_flower_055.jpg,bukan_sawit,train
+training\dataset\Terlalu_Masak\Terlalu Masak (295).jpg,Terlalu_Masak,train
+training\dataset\Terlalu_Masak\Terlalu Masak (356).jpg,Terlalu_Masak,train
+training\dataset\Masak\Masak (214).jpg,Masak,train
+training\dataset\Masak\Masak (194).jpg,Masak,train
+training\dataset\Terlalu_Masak\Terlalu Masak (244).jpg,Terlalu_Masak,train
+training\dataset\Masak\Masak (472).jpg,Masak,train
+training\dataset\Masak\Masak (88).jpg,Masak,train
+training\dataset\Belum_Masak\Belum Masak (121).jpg,Belum_Masak,train
+training\dataset\Belum_Masak\Belum Masak (321).jpg,Belum_Masak,train
+training\dataset\bukan_sawit\nat_airplane_025.jpg,bukan_sawit,train
+training\dataset\Terlalu_Masak\Terlalu Masak (63).jpg,Terlalu_Masak,train
+training\dataset\bukan_sawit\nat_airplane_018.jpg,bukan_sawit,train
+training\dataset\Terlalu_Masak\Terlalu Masak (467).jpg,Terlalu_Masak,train
+training\dataset\Belum_Masak\Belum Masak (421).jpg,Belum_Masak,train
+training\dataset\bukan_sawit\nat_dog_001.jpg,bukan_sawit,train
+training\dataset\bukan_sawit\nat_airplane_032.jpg,bukan_sawit,train
+training\dataset\Terlalu_Masak\Terlalu Masak (423).jpg,Terlalu_Masak,train
+training\dataset\Masak\Masak (50).jpg,Masak,train
+training\dataset\bukan_sawit\nat_car_035.jpg,bukan_sawit,train
+training\dataset\Masak\Masak (277).jpg,Masak,train
+training\dataset\Belum_Masak\Belum Masak (86).jpg,Belum_Masak,train
+training\dataset\Terlalu_Masak\Terlalu Masak (198).jpg,Terlalu_Masak,train
+training\dataset\Belum_Masak\Belum Masak (236).jpg,Belum_Masak,train
+training\dataset\bukan_sawit\nat_car_029.jpg,bukan_sawit,train
+training\dataset\Terlalu_Masak\Terlalu Masak (44).jpg,Terlalu_Masak,train
+training\dataset\Masak\Masak (195).jpg,Masak,train
+training\dataset\Masak\Masak (339).jpg,Masak,train
+training\dataset\bukan_sawit\nat_cat_031.jpg,bukan_sawit,train
+training\dataset\bukan_sawit\nat_dog_027.jpg,bukan_sawit,train
+training\dataset\bukan_sawit\nat_car_022.jpg,bukan_sawit,train
+training\dataset\bukan_sawit\nat_airplane_041.jpg,bukan_sawit,train
+training\dataset\Terlalu_Masak\Terlalu Masak (85).jpg,Terlalu_Masak,train
+training\dataset\Belum_Masak\Belum Masak (279).jpg,Belum_Masak,train
+training\dataset\Terlalu_Masak\Terlalu Masak (13).jpg,Terlalu_Masak,train
+training\dataset\Terlalu_Masak\Terlalu Masak (37).jpg,Terlalu_Masak,train
+training\dataset\Belum_Masak\Belum Masak (80).jpg,Belum_Masak,train
+training\dataset\Belum_Masak\Belum Masak (447).jpg,Belum_Masak,train
+training\dataset\bukan_sawit\nat_car_040.jpg,bukan_sawit,train
+training\dataset\bukan_sawit\fruit_cucumber_001.jpg,bukan_sawit,train
+training\dataset\bukan_sawit\nat_cat_037.jpg,bukan_sawit,train
+training\dataset\bukan_sawit\nat_person_011.jpg,bukan_sawit,train
+training\dataset\Belum_Masak\Belum Masak (386).jpg,Belum_Masak,train
+training\dataset\Belum_Masak\Belum Masak (459).jpg,Belum_Masak,train
+training\dataset\Terlalu_Masak\Terlalu Masak (10).jpg,Terlalu_Masak,train
+training\dataset\Masak\Masak (260).jpg,Masak,train
+training\dataset\Belum_Masak\Belum Masak (323).jpg,Belum_Masak,train
+training\dataset\Belum_Masak\Belum Masak (425).jpg,Belum_Masak,train
+training\dataset\Masak\Masak (404).jpg,Masak,train
+training\dataset\Terlalu_Masak\Terlalu Masak (494).jpg,Terlalu_Masak,train
+training\dataset\Masak\Masak (515).jpg,Masak,train
+training\dataset\Belum_Masak\Belum Masak (382).jpg,Belum_Masak,train
+training\dataset\Masak\Masak (39).jpg,Masak,train
+training\dataset\bukan_sawit\nat_flower_008.jpg,bukan_sawit,train
+training\dataset\bukan_sawit\nat_cat_050.jpg,bukan_sawit,train
+training\dataset\Belum_Masak\Belum Masak (401).jpg,Belum_Masak,train
+training\dataset\Terlalu_Masak\Terlalu Masak (370).jpg,Terlalu_Masak,train
+training\dataset\Masak\Masak (290).jpg,Masak,train
+training\dataset\Masak\Masak (7).jpg,Masak,train
+training\dataset\Terlalu_Masak\Terlalu Masak (501).jpg,Terlalu_Masak,train
+training\dataset\Belum_Masak\Belum Masak (403).jpg,Belum_Masak,train
+training\dataset\Terlalu_Masak\Terlalu Masak (87).jpg,Terlalu_Masak,train
+training\dataset\Terlalu_Masak\Terlalu Masak (515).jpg,Terlalu_Masak,train
+training\dataset\Terlalu_Masak\Terlalu Masak (495).jpg,Terlalu_Masak,train
+training\dataset\Belum_Masak\Belum Masak (1).jpg,Belum_Masak,train
+training\dataset\Masak\Masak (111).jpg,Masak,train
+training\dataset\Masak\Masak (366).jpg,Masak,train
+training\dataset\Masak\Masak (221).jpg,Masak,train
+training\dataset\bukan_sawit\nat_dog_005.jpg,bukan_sawit,train
+training\dataset\bukan_sawit\nat_motorbike_033.jpg,bukan_sawit,train
+training\dataset\bukan_sawit\nat_car_058.jpg,bukan_sawit,train
+training\dataset\Belum_Masak\Belum Masak (315).jpg,Belum_Masak,train
+training\dataset\Belum_Masak\Belum Masak (160).JPG,Belum_Masak,train
+training\dataset\Terlalu_Masak\Terlalu Masak (459).jpg,Terlalu_Masak,train
+training\dataset\bukan_sawit\nat_cat_038.jpg,bukan_sawit,train
+training\dataset\Terlalu_Masak\Terlalu Masak (175).jpg,Terlalu_Masak,train
+training\dataset\Belum_Masak\Belum Masak (31).jpg,Belum_Masak,train
+training\dataset\bukan_sawit\fruit_carrot_001.png,bukan_sawit,train
+training\dataset\Terlalu_Masak\Terlalu Masak (11).jpg,Terlalu_Masak,train
+training\dataset\Masak\Masak (318).jpg,Masak,train
+training\dataset\Terlalu_Masak\Terlalu Masak (216).jpg,Terlalu_Masak,train
+training\dataset\Terlalu_Masak\Terlalu Masak (388).jpg,Terlalu_Masak,train
+training\dataset\Masak\Masak (309).JPG,Masak,train
+training\dataset\Terlalu_Masak\Terlalu Masak (212).jpg,Terlalu_Masak,train
+training\dataset\Belum_Masak\Belum Masak (334).jpg,Belum_Masak,train
+training\dataset\bukan_sawit\nat_cat_044.jpg,bukan_sawit,train
+training\dataset\Terlalu_Masak\Terlalu Masak (47).jpg,Terlalu_Masak,train
+training\dataset\bukan_sawit\nat_cat_040.jpg,bukan_sawit,train
+training\dataset\Masak\Masak (174).jpg,Masak,train
+training\dataset\Masak\Masak (347).jpg,Masak,train
+training\dataset\Terlalu_Masak\Terlalu Masak (165).jpg,Terlalu_Masak,train
+training\dataset\bukan_sawit\nat_flower_019.jpg,bukan_sawit,train
+training\dataset\Masak\Masak (380).jpg,Masak,train
+training\dataset\Belum_Masak\Belum Masak (122).jpg,Belum_Masak,train
+training\dataset\Belum_Masak\Belum Masak (204).jpg,Belum_Masak,train
+training\dataset\Belum_Masak\Belum Masak (97).jpg,Belum_Masak,train
+training\dataset\Terlalu_Masak\Terlalu Masak (8).JPG,Terlalu_Masak,train
+training\dataset\Belum_Masak\Belum Masak (308).jpg,Belum_Masak,train
+training\dataset\Masak\Masak (199).jpg,Masak,train
+training\dataset\bukan_sawit\nat_flower_027.jpg,bukan_sawit,train
+training\dataset\Belum_Masak\Belum Masak (107).jpg,Belum_Masak,train
+training\dataset\Masak\Masak (479).jpg,Masak,train
+training\dataset\Belum_Masak\Belum Masak (78).jpg,Belum_Masak,train
+training\dataset\bukan_sawit\nat_car_003.jpg,bukan_sawit,train
+training\dataset\Terlalu_Masak\Terlalu Masak (283).jpg,Terlalu_Masak,train
+training\dataset\bukan_sawit\nat_car_052.jpg,bukan_sawit,train
+training\dataset\Masak\Masak (438).jpg,Masak,train
+training\dataset\Belum_Masak\Belum Masak (221).jpg,Belum_Masak,train
+training\dataset\Masak\Masak (496).jpg,Masak,train
+training\dataset\Belum_Masak\Belum Masak (170).jpg,Belum_Masak,train
+training\dataset\Belum_Masak\Belum Masak (369).jpg,Belum_Masak,train
+training\dataset\Terlalu_Masak\Terlalu Masak (115).jpg,Terlalu_Masak,train
+training\dataset\bukan_sawit\nat_motorbike_021.jpg,bukan_sawit,train
+training\dataset\Terlalu_Masak\Terlalu Masak (466).jpg,Terlalu_Masak,train
+training\dataset\Belum_Masak\Belum Masak (207).jpg,Belum_Masak,train
+training\dataset\Terlalu_Masak\Terlalu Masak (293).jpg,Terlalu_Masak,train
+training\dataset\Masak\Masak (520).jpg,Masak,train
+training\dataset\Terlalu_Masak\Terlalu Masak (75).jpg,Terlalu_Masak,train
+training\dataset\Masak\Masak (49).jpg,Masak,train
+training\dataset\Terlalu_Masak\Terlalu Masak (6).JPG,Terlalu_Masak,train
+training\dataset\Masak\Masak (32).jpg,Masak,train
+training\dataset\Terlalu_Masak\Terlalu Masak (317).jpg,Terlalu_Masak,train
+training\dataset\Belum_Masak\Belum Masak (12).jpg,Belum_Masak,train
+training\dataset\Belum_Masak\Belum Masak (177).jpg,Belum_Masak,train
+training\dataset\Belum_Masak\Belum Masak (192).JPG,Belum_Masak,train
+training\dataset\Belum_Masak\Belum Masak (132).jpg,Belum_Masak,train
+training\dataset\Terlalu_Masak\Terlalu Masak (440).jpg,Terlalu_Masak,train
+training\dataset\bukan_sawit\fruit_cucumber_002.jpg,bukan_sawit,train
+training\dataset\bukan_sawit\fruit_cabbage_002.jpg,bukan_sawit,train
+training\dataset\Terlalu_Masak\Terlalu Masak (327).jpg,Terlalu_Masak,train
+training\dataset\Terlalu_Masak\Terlalu Masak (282).jpg,Terlalu_Masak,train
+training\dataset\bukan_sawit\nat_person_029.jpg,bukan_sawit,train
+training\dataset\Belum_Masak\Belum Masak (352).jpg,Belum_Masak,train
+training\dataset\bukan_sawit\fruit_ginger_001.jpg,bukan_sawit,train
+training\dataset\Belum_Masak\Belum Masak (169).jpg,Belum_Masak,train
+training\dataset\Belum_Masak\Belum Masak (431).jpg,Belum_Masak,train
+training\dataset\Masak\Masak (389).jpg,Masak,train
+training\dataset\Belum_Masak\Belum Masak (113).jpg,Belum_Masak,train
+training\dataset\Belum_Masak\Belum Masak (313).jpg,Belum_Masak,train
+training\dataset\Terlalu_Masak\Terlalu Masak (343).jpg,Terlalu_Masak,train
+training\dataset\Terlalu_Masak\Terlalu Masak (389).jpg,Terlalu_Masak,train
+training\dataset\bukan_sawit\fruit_lettuce_001.jpeg,bukan_sawit,train
+training\dataset\Masak\Masak (502).jpg,Masak,train
+training\dataset\bukan_sawit\nat_person_015.jpg,bukan_sawit,train
+training\dataset\Terlalu_Masak\Terlalu Masak (338).jpg,Terlalu_Masak,train
+training\dataset\Terlalu_Masak\Terlalu Masak (52).jpg,Terlalu_Masak,train
+training\dataset\Masak\Masak (118).jpg,Masak,train
+training\dataset\Belum_Masak\Belum Masak (84).jpg,Belum_Masak,train
+training\dataset\Masak\Masak (97).jpg,Masak,train
+training\dataset\bukan_sawit\nat_car_018.jpg,bukan_sawit,train
+training\dataset\bukan_sawit\nat_flower_042.jpg,bukan_sawit,train
+training\dataset\Masak\Masak (317).jpg,Masak,train
+training\dataset\bukan_sawit\nat_flower_015.jpg,bukan_sawit,train
+training\dataset\Masak\Masak (340).jpg,Masak,train
+training\dataset\Terlalu_Masak\Terlalu Masak (227).jpg,Terlalu_Masak,train
+training\dataset\bukan_sawit\nat_motorbike_017.jpg,bukan_sawit,train
+training\dataset\Masak\Masak (209).jpg,Masak,train
+training\dataset\Terlalu_Masak\Terlalu Masak (468).jpg,Terlalu_Masak,train
+training\dataset\Masak\Masak (89).jpg,Masak,train
+training\dataset\Terlalu_Masak\Terlalu Masak (74).jpg,Terlalu_Masak,train
+training\dataset\bukan_sawit\nat_cat_020.jpg,bukan_sawit,train
+training\dataset\bukan_sawit\nat_cat_015.jpg,bukan_sawit,train
+training\dataset\bukan_sawit\nat_cat_056.jpg,bukan_sawit,train
+training\dataset\Belum_Masak\Belum Masak (93).jpg,Belum_Masak,train
+training\dataset\Masak\Masak (399).jpg,Masak,train
+training\dataset\bukan_sawit\nat_person_055.jpg,bukan_sawit,train
+training\dataset\Terlalu_Masak\Terlalu Masak (264).jpg,Terlalu_Masak,train
+training\dataset\Terlalu_Masak\Terlalu Masak (34).jpg,Terlalu_Masak,train
+training\dataset\Terlalu_Masak\Terlalu Masak (104).jpg,Terlalu_Masak,train
+training\dataset\Terlalu_Masak\Terlalu Masak (143).jpg,Terlalu_Masak,train
+training\dataset\Masak\Masak (258).jpg,Masak,train
+training\dataset\Belum_Masak\Belum Masak (161).jpg,Belum_Masak,train
+training\dataset\Masak\Masak (191).jpg,Masak,train
+training\dataset\Belum_Masak\Belum Masak (100).jpg,Belum_Masak,train
+training\dataset\Masak\Masak (10).jpg,Masak,train
+training\dataset\Masak\Masak (130).jpg,Masak,train
+training\dataset\Terlalu_Masak\Terlalu Masak (168).jpg,Terlalu_Masak,train
+training\dataset\Belum_Masak\Belum Masak (62).jpg,Belum_Masak,train
+training\dataset\bukan_sawit\fruit_lemon_001.png,bukan_sawit,train
+training\dataset\Masak\Masak (138).jpg,Masak,train
+training\dataset\Masak\Masak (231).jpg,Masak,train
+training\dataset\bukan_sawit\nat_motorbike_010.jpg,bukan_sawit,train
+training\dataset\bukan_sawit\fruit_paprika_001.jpg,bukan_sawit,train
+training\dataset\Terlalu_Masak\Terlalu Masak (473).jpg,Terlalu_Masak,train
+training\dataset\Masak\Masak (78).jpg,Masak,train
+training\dataset\Masak\Masak (435).jpg,Masak,train
+training\dataset\Masak\Masak (274).jpg,Masak,train
+training\dataset\Masak\Masak (250).jpg,Masak,train
+training\dataset\Masak\Masak (468).jpg,Masak,train
+training\dataset\Belum_Masak\Belum Masak (437).jpg,Belum_Masak,train
+training\dataset\Terlalu_Masak\Terlalu Masak (45).jpg,Terlalu_Masak,train
+training\dataset\Terlalu_Masak\Terlalu Masak (38).jpg,Terlalu_Masak,train
+training\dataset\Belum_Masak\Belum Masak (228).jpg,Belum_Masak,train
+training\dataset\Masak\Masak (212).jpg,Masak,train
+training\dataset\Terlalu_Masak\Terlalu Masak (3).jpg,Terlalu_Masak,train
+training\dataset\Belum_Masak\Belum Masak (247).jpg,Belum_Masak,train
+training\dataset\Belum_Masak\Belum Masak (439).jpg,Belum_Masak,train
+training\dataset\bukan_sawit\nat_person_051.jpg,bukan_sawit,train
+training\dataset\Terlalu_Masak\Terlalu Masak (288).jpg,Terlalu_Masak,train
+training\dataset\Terlalu_Masak\Terlalu Masak (474).jpg,Terlalu_Masak,train
+training\dataset\Masak\Masak (394).jpg,Masak,train
+training\dataset\Masak\Masak (213).jpg,Masak,train
+training\dataset\bukan_sawit\nat_dog_033.jpg,bukan_sawit,train
+training\dataset\Masak\Masak (469).jpg,Masak,train
+training\dataset\bukan_sawit\nat_airplane_036.jpg,bukan_sawit,train
+training\dataset\Terlalu_Masak\Terlalu Masak (18).jpg,Terlalu_Masak,train
+training\dataset\Masak\Masak (126).jpg,Masak,train
+training\dataset\Terlalu_Masak\Terlalu Masak (189).jpg,Terlalu_Masak,train
+training\dataset\Belum_Masak\Belum Masak (366).jpg,Belum_Masak,train
+training\dataset\Terlalu_Masak\Terlalu Masak (385).jpg,Terlalu_Masak,train
+training\dataset\Belum_Masak\Belum Masak (119).jpg,Belum_Masak,train
+training\dataset\Terlalu_Masak\Terlalu Masak (25).jpg,Terlalu_Masak,train
+training\dataset\Masak\Masak (455).jpg,Masak,train
+training\dataset\bukan_sawit\nat_dog_049.jpg,bukan_sawit,train
+training\dataset\Terlalu_Masak\Terlalu Masak (452).jpg,Terlalu_Masak,train
+training\dataset\bukan_sawit\nat_cat_006.jpg,bukan_sawit,train
+training\dataset\bukan_sawit\nat_dog_046.jpg,bukan_sawit,train
+training\dataset\Belum_Masak\Belum Masak (265).jpg,Belum_Masak,train
+training\dataset\Belum_Masak\Belum Masak (388).jpg,Belum_Masak,train
+training\dataset\Belum_Masak\Belum Masak (187).jpg,Belum_Masak,train
+training\dataset\bukan_sawit\nat_flower_023.jpg,bukan_sawit,train
+training\dataset\bukan_sawit\nat_airplane_027.jpg,bukan_sawit,train
+training\dataset\Belum_Masak\Belum Masak (120).JPG,Belum_Masak,train
+training\dataset\Belum_Masak\Belum Masak (212).jpg,Belum_Masak,train
+training\dataset\Masak\Masak (315).jpg,Masak,train
+training\dataset\Masak\Masak (382).jpg,Masak,train
+training\dataset\bukan_sawit\nat_dog_014.jpg,bukan_sawit,train
+training\dataset\bukan_sawit\nat_motorbike_009.jpg,bukan_sawit,train
+training\dataset\Terlalu_Masak\Terlalu Masak (410).jpg,Terlalu_Masak,train
+training\dataset\Masak\Masak (157).jpg,Masak,train
+training\dataset\Belum_Masak\Belum Masak (457).jpg,Belum_Masak,train
+training\dataset\Belum_Masak\Belum Masak (289).jpg,Belum_Masak,train
+training\dataset\Belum_Masak\Belum Masak (436).jpg,Belum_Masak,train
+training\dataset\Belum_Masak\Belum Masak (217).jpg,Belum_Masak,train
+training\dataset\Masak\Masak (31).jpg,Masak,train
+training\dataset\bukan_sawit\nat_cat_046.jpg,bukan_sawit,train
+training\dataset\Terlalu_Masak\Terlalu Masak (186).jpg,Terlalu_Masak,train
+training\dataset\bukan_sawit\nat_flower_052.jpg,bukan_sawit,train
+training\dataset\bukan_sawit\fruit_lemon_002.png,bukan_sawit,train
+training\dataset\bukan_sawit\nat_dog_023.jpg,bukan_sawit,train
+training\dataset\Terlalu_Masak\Terlalu Masak (493).jpg,Terlalu_Masak,train
+training\dataset\Belum_Masak\Belum Masak (186).jpg,Belum_Masak,train
+training\dataset\bukan_sawit\nat_person_024.jpg,bukan_sawit,train
+training\dataset\Masak\Masak (102).jpg,Masak,train
+training\dataset\Masak\Masak (55).jpg,Masak,train
+training\dataset\Masak\Masak (54).jpg,Masak,train
+training\dataset\Terlalu_Masak\Terlalu Masak (178).jpg,Terlalu_Masak,train
+training\dataset\bukan_sawit\nat_motorbike_050.jpg,bukan_sawit,train
+training\dataset\Terlalu_Masak\Terlalu Masak (223).jpg,Terlalu_Masak,train
+training\dataset\bukan_sawit\nat_motorbike_053.jpg,bukan_sawit,train
+training\dataset\Terlalu_Masak\Terlalu Masak (509).jpg,Terlalu_Masak,train
+training\dataset\Masak\Masak (234).jpg,Masak,train
+training\dataset\bukan_sawit\nat_car_006.jpg,bukan_sawit,train
+training\dataset\Masak\Masak (18).jpg,Masak,train
+training\dataset\Masak\Masak (235).jpg,Masak,train
+training\dataset\Terlalu_Masak\Terlalu Masak (258).jpg,Terlalu_Masak,train
+training\dataset\Terlalu_Masak\Terlalu Masak (344).jpg,Terlalu_Masak,train
+training\dataset\bukan_sawit\nat_car_009.jpg,bukan_sawit,train
+training\dataset\Masak\Masak (239).jpg,Masak,train
+training\dataset\bukan_sawit\nat_airplane_051.jpg,bukan_sawit,train
+training\dataset\Terlalu_Masak\Terlalu Masak (235).jpg,Terlalu_Masak,train
+training\dataset\Masak\Masak (349).jpg,Masak,train
+training\dataset\bukan_sawit\fruit_grapes_002.jpg,bukan_sawit,train
+training\dataset\Belum_Masak\Belum Masak (4).jpg,Belum_Masak,train
+training\dataset\Belum_Masak\Belum Masak (17).jpg,Belum_Masak,train
+training\dataset\Belum_Masak\Belum Masak (42).jpg,Belum_Masak,train
+training\dataset\Masak\Masak (99).jpg,Masak,train
+training\dataset\Terlalu_Masak\Terlalu Masak (409).jpg,Terlalu_Masak,train
+training\dataset\bukan_sawit\nat_airplane_046.jpg,bukan_sawit,train
+training\dataset\bukan_sawit\nat_cat_039.jpg,bukan_sawit,train
+training\dataset\Masak\Masak (58).jpg,Masak,train
+training\dataset\Belum_Masak\Belum Masak (39).jpg,Belum_Masak,train
+training\dataset\Terlalu_Masak\Terlalu Masak (318).jpg,Terlalu_Masak,train
+training\dataset\Terlalu_Masak\Terlalu Masak (69).jpg,Terlalu_Masak,train
+training\dataset\bukan_sawit\fruit_spinach_001.jpg,bukan_sawit,train
+training\dataset\Masak\Masak (293).JPG,Masak,train
+training\dataset\Belum_Masak\Belum Masak (420).jpg,Belum_Masak,train
+training\dataset\Masak\Masak (210).jpg,Masak,train
+training\dataset\Terlalu_Masak\Terlalu Masak (114).jpg,Terlalu_Masak,train
+training\dataset\Masak\Masak (482).jpg,Masak,train
+training\dataset\bukan_sawit\nat_person_008.jpg,bukan_sawit,train
+training\dataset\Terlalu_Masak\Terlalu Masak (504).jpg,Terlalu_Masak,train
+training\dataset\bukan_sawit\nat_flower_032.jpg,bukan_sawit,train
+training\dataset\Belum_Masak\Belum Masak (48).jpg,Belum_Masak,train
+training\dataset\Masak\Masak (449).jpg,Masak,train
+training\dataset\Terlalu_Masak\Terlalu Masak (53).jpg,Terlalu_Masak,train
+training\dataset\Masak\Masak (278).jpg,Masak,train
+training\dataset\Terlalu_Masak\Terlalu Masak (279).jpg,Terlalu_Masak,train
+training\dataset\Masak\Masak (288).jpg,Masak,train
+training\dataset\bukan_sawit\nat_motorbike_016.jpg,bukan_sawit,train
+training\dataset\Belum_Masak\Belum Masak (255).jpg,Belum_Masak,train
+training\dataset\Terlalu_Masak\Terlalu Masak (84).jpg,Terlalu_Masak,train
+training\dataset\bukan_sawit\nat_car_031.jpg,bukan_sawit,train
+training\dataset\Masak\Masak (523).jpg,Masak,train
+training\dataset\Belum_Masak\Belum Masak (156).JPG,Belum_Masak,train
+training\dataset\bukan_sawit\nat_dog_035.jpg,bukan_sawit,train
+training\dataset\Belum_Masak\Belum Masak (182).jpg,Belum_Masak,train
+training\dataset\Masak\Masak (395).jpg,Masak,train
+training\dataset\Masak\Masak (75).jpg,Masak,train
+training\dataset\Terlalu_Masak\Terlalu Masak (418).jpg,Terlalu_Masak,train
+training\dataset\Masak\Masak (217).jpg,Masak,train
+training\dataset\Masak\Masak (362).jpg,Masak,train
+training\dataset\Belum_Masak\Belum Masak (449).jpg,Belum_Masak,train
+training\dataset\Masak\Masak (467).jpg,Masak,train
+training\dataset\bukan_sawit\nat_dog_053.jpg,bukan_sawit,train
+training\dataset\Belum_Masak\Belum Masak (137).JPG,Belum_Masak,train
+training\dataset\bukan_sawit\nat_person_009.jpg,bukan_sawit,train
+training\dataset\bukan_sawit\nat_dog_045.jpg,bukan_sawit,train
+training\dataset\Belum_Masak\Belum Masak (152).JPG,Belum_Masak,train
+training\dataset\bukan_sawit\nat_motorbike_020.jpg,bukan_sawit,train
+training\dataset\Masak\Masak (355).jpg,Masak,train
+training\dataset\bukan_sawit\nat_cat_022.jpg,bukan_sawit,train
+training\dataset\Belum_Masak\Belum Masak (159).JPG,Belum_Masak,train
+training\dataset\Belum_Masak\Belum Masak (90).jpg,Belum_Masak,train
+training\dataset\Masak\Masak (71).jpg,Masak,train
+training\dataset\Masak\Masak (371).jpg,Masak,train
+training\dataset\Belum_Masak\Belum Masak (288).jpg,Belum_Masak,train
+training\dataset\Terlalu_Masak\Terlalu Masak (39).jpg,Terlalu_Masak,train
+training\dataset\Terlalu_Masak\Terlalu Masak (157).jpg,Terlalu_Masak,train
+training\dataset\Masak\Masak (230).jpg,Masak,train
+training\dataset\Terlalu_Masak\Terlalu Masak (510).jpg,Terlalu_Masak,train
+training\dataset\bukan_sawit\nat_person_020.jpg,bukan_sawit,train
+training\dataset\Terlalu_Masak\Terlalu Masak (341).jpg,Terlalu_Masak,train
+training\dataset\Terlalu_Masak\Terlalu Masak (287).jpg,Terlalu_Masak,train
+training\dataset\bukan_sawit\nat_motorbike_024.jpg,bukan_sawit,train
+training\dataset\Terlalu_Masak\Terlalu Masak (261).jpg,Terlalu_Masak,train
+training\dataset\Masak\Masak (29).jpg,Masak,train
+training\dataset\Terlalu_Masak\Terlalu Masak (281).jpg,Terlalu_Masak,train
+training\dataset\Belum_Masak\Belum Masak (109).jpg,Belum_Masak,train
+training\dataset\Terlalu_Masak\Terlalu Masak (79).jpg,Terlalu_Masak,train
+training\dataset\bukan_sawit\nat_airplane_009.jpg,bukan_sawit,train
+training\dataset\bukan_sawit\nat_motorbike_043.jpg,bukan_sawit,train
+training\dataset\Terlalu_Masak\Terlalu Masak (445).jpg,Terlalu_Masak,train
+training\dataset\Masak\Masak (262).jpg,Masak,train
+training\dataset\Masak\Masak (23).jpg,Masak,train
+training\dataset\bukan_sawit\nat_flower_049.jpg,bukan_sawit,train
+training\dataset\bukan_sawit\nat_person_005.jpg,bukan_sawit,train
+training\dataset\Masak\Masak (522).jpg,Masak,train
+training\dataset\Terlalu_Masak\Terlalu Masak (439).jpg,Terlalu_Masak,train
+training\dataset\Belum_Masak\Belum Masak (240).jpg,Belum_Masak,train
+training\dataset\bukan_sawit\nat_motorbike_046.jpg,bukan_sawit,train
+training\dataset\Belum_Masak\Belum Masak (357).jpg,Belum_Masak,train
+training\dataset\Terlalu_Masak\Terlalu Masak (289).jpg,Terlalu_Masak,train
+training\dataset\Belum_Masak\Belum Masak (379).jpg,Belum_Masak,train
+training\dataset\bukan_sawit\nat_dog_024.jpg,bukan_sawit,train
+training\dataset\Belum_Masak\Belum Masak (73).jpg,Belum_Masak,train
+training\dataset\bukan_sawit\nat_airplane_058.jpg,bukan_sawit,train
+training\dataset\Masak\Masak (252).jpg,Masak,train
+training\dataset\Masak\Masak (17).jpg,Masak,train
+training\dataset\Belum_Masak\Belum Masak (14).jpg,Belum_Masak,train
+training\dataset\Terlalu_Masak\Terlalu Masak (298).jpg,Terlalu_Masak,train
+training\dataset\Belum_Masak\Belum Masak (287).jpg,Belum_Masak,train
+training\dataset\bukan_sawit\nat_dog_002.jpg,bukan_sawit,train
+training\dataset\Masak\Masak (470).jpg,Masak,train
+training\dataset\bukan_sawit\nat_airplane_010.jpg,bukan_sawit,train
+training\dataset\Belum_Masak\Belum Masak (209).jpg,Belum_Masak,train
+training\dataset\bukan_sawit\nat_dog_048.jpg,bukan_sawit,train
+training\dataset\Belum_Masak\Belum Masak (203).jpg,Belum_Masak,train
+training\dataset\Terlalu_Masak\Terlalu Masak (304).jpg,Terlalu_Masak,train
+training\dataset\Belum_Masak\Belum Masak (239).jpg,Belum_Masak,train
+training\dataset\Belum_Masak\Belum Masak (444).jpg,Belum_Masak,train
+training\dataset\Belum_Masak\Belum Masak (356).jpg,Belum_Masak,train
+training\dataset\Belum_Masak\Belum Masak (347).jpg,Belum_Masak,train
+training\dataset\bukan_sawit\nat_flower_017.jpg,bukan_sawit,train
+training\dataset\Masak\Masak (316).jpg,Masak,train
+training\dataset\Belum_Masak\Belum Masak (43).jpg,Belum_Masak,train
+training\dataset\Terlalu_Masak\Terlalu Masak (201).jpg,Terlalu_Masak,train
+training\dataset\Terlalu_Masak\Terlalu Masak (19).jpg,Terlalu_Masak,train
+training\dataset\Belum_Masak\Belum Masak (358).jpg,Belum_Masak,train
+training\dataset\Terlalu_Masak\Terlalu Masak (299).jpg,Terlalu_Masak,train
+training\dataset\bukan_sawit\nat_airplane_006.jpg,bukan_sawit,train
+training\dataset\bukan_sawit\fruit_beetroot_001.jpg,bukan_sawit,train
+training\dataset\Terlalu_Masak\Terlalu Masak (170).jpg,Terlalu_Masak,train
+training\dataset\Masak\Masak (321).jpg,Masak,train
+training\dataset\bukan_sawit\nat_cat_010.jpg,bukan_sawit,train
+training\dataset\bukan_sawit\nat_motorbike_054.jpg,bukan_sawit,train
+training\dataset\bukan_sawit\nat_person_052.jpg,bukan_sawit,train
+training\dataset\Belum_Masak\Belum Masak (50).jpg,Belum_Masak,train
+training\dataset\Terlalu_Masak\Terlalu Masak (213).jpg,Terlalu_Masak,train
+training\dataset\Belum_Masak\Belum Masak (320).jpg,Belum_Masak,train
+training\dataset\Masak\Masak (193).jpg,Masak,train
+training\dataset\bukan_sawit\nat_car_010.jpg,bukan_sawit,train
+training\dataset\Belum_Masak\Belum Masak (324).jpg,Belum_Masak,train
+training\dataset\Belum_Masak\Belum Masak (198).jpg,Belum_Masak,train
+training\dataset\Terlalu_Masak\Terlalu Masak (296).jpg,Terlalu_Masak,train
+training\dataset\Masak\Masak (203).jpg,Masak,train
+training\dataset\Masak\Masak (490).jpg,Masak,train
+training\dataset\Terlalu_Masak\Terlalu Masak (437).jpg,Terlalu_Masak,train
+training\dataset\Belum_Masak\Belum Masak (450).jpg,Belum_Masak,train
+training\dataset\bukan_sawit\nat_car_046.jpg,bukan_sawit,train
+training\dataset\Belum_Masak\Belum Masak (264).jpg,Belum_Masak,train
+training\dataset\Terlalu_Masak\Terlalu Masak (32).jpg,Terlalu_Masak,train
+training\dataset\bukan_sawit\nat_cat_018.jpg,bukan_sawit,train
+training\dataset\Belum_Masak\Belum Masak (35).jpg,Belum_Masak,train
+training\dataset\Belum_Masak\Belum Masak (329).jpg,Belum_Masak,train
+training\dataset\Belum_Masak\Belum Masak (413).jpg,Belum_Masak,train
+training\dataset\bukan_sawit\nat_car_016.jpg,bukan_sawit,train
+training\dataset\bukan_sawit\nat_dog_039.jpg,bukan_sawit,train
+training\dataset\Terlalu_Masak\Terlalu Masak (17).jpg,Terlalu_Masak,train
+training\dataset\bukan_sawit\nat_person_056.jpg,bukan_sawit,train
+training\dataset\Belum_Masak\Belum Masak (370).jpg,Belum_Masak,train
+training\dataset\bukan_sawit\nat_car_019.jpg,bukan_sawit,train
+training\dataset\Masak\Masak (518).jpg,Masak,train
+training\dataset\Belum_Masak\Belum Masak (385).jpg,Belum_Masak,train
+training\dataset\Terlalu_Masak\Terlalu Masak (167).jpg,Terlalu_Masak,train
+training\dataset\bukan_sawit\nat_airplane_055.jpg,bukan_sawit,train
+training\dataset\Terlalu_Masak\Terlalu Masak (268).jpg,Terlalu_Masak,train
+training\dataset\Belum_Masak\Belum Masak (432).jpg,Belum_Masak,train
+training\dataset\bukan_sawit\fruit_pomegranate_001.jpg,bukan_sawit,train
+training\dataset\Terlalu_Masak\Terlalu Masak (230).jpg,Terlalu_Masak,train
+training\dataset\Masak\Masak (72).jpg,Masak,train
+training\dataset\Terlalu_Masak\Terlalu Masak (199).jpg,Terlalu_Masak,train
+training\dataset\Terlalu_Masak\Terlalu Masak (271).jpg,Terlalu_Masak,train
+training\dataset\Masak\Masak (8).jpg,Masak,train
+training\dataset\bukan_sawit\fruit_kiwi_001.jpg,bukan_sawit,train
+training\dataset\bukan_sawit\nat_motorbike_041.jpg,bukan_sawit,train
+training\dataset\Terlalu_Masak\Terlalu Masak (238).jpg,Terlalu_Masak,train
+training\dataset\bukan_sawit\nat_cat_023.jpg,bukan_sawit,train
+training\dataset\Terlalu_Masak\Terlalu Masak (278).jpg,Terlalu_Masak,train
+training\dataset\Masak\Masak (64).jpg,Masak,train
+training\dataset\Terlalu_Masak\Terlalu Masak (354).jpg,Terlalu_Masak,train
+training\dataset\Terlalu_Masak\Terlalu Masak (505).jpg,Terlalu_Masak,train
+training\dataset\bukan_sawit\nat_car_013.jpg,bukan_sawit,train
+training\dataset\Terlalu_Masak\Terlalu Masak (308).jpg,Terlalu_Masak,train
+training\dataset\Masak\Masak (456).jpg,Masak,train
+training\dataset\Masak\Masak (59).jpg,Masak,train
+training\dataset\bukan_sawit\nat_flower_005.jpg,bukan_sawit,train
+training\dataset\Terlalu_Masak\Terlalu Masak (463).jpg,Terlalu_Masak,train
+training\dataset\Belum_Masak\Belum Masak (298).jpg,Belum_Masak,train
+training\dataset\Terlalu_Masak\Terlalu Masak (500).jpg,Terlalu_Masak,train
+training\dataset\Terlalu_Masak\Terlalu Masak (214).jpg,Terlalu_Masak,train
+training\dataset\Masak\Masak (57).jpg,Masak,train
+training\dataset\Masak\Masak (343).jpg,Masak,train
+training\dataset\Belum_Masak\Belum Masak (424).jpg,Belum_Masak,train
+training\dataset\Terlalu_Masak\Terlalu Masak (27).jpg,Terlalu_Masak,train
+training\dataset\Belum_Masak\Belum Masak (87).jpg,Belum_Masak,train
+training\dataset\Terlalu_Masak\Terlalu Masak (328).jpg,Terlalu_Masak,train
+training\dataset\Belum_Masak\Belum Masak (353).jpg,Belum_Masak,train
+training\dataset\bukan_sawit\nat_cat_054.jpg,bukan_sawit,train
+training\dataset\Belum_Masak\Belum Masak (428).jpg,Belum_Masak,train
+training\dataset\Terlalu_Masak\Terlalu Masak (362).jpg,Terlalu_Masak,train
+training\dataset\Terlalu_Masak\Terlalu Masak (469).jpg,Terlalu_Masak,train
+training\dataset\bukan_sawit\nat_car_039.jpg,bukan_sawit,train
+training\dataset\Belum_Masak\Belum Masak (5).jpg,Belum_Masak,train
+training\dataset\Masak\Masak (390).jpg,Masak,train
+training\dataset\Masak\Masak (465).jpg,Masak,train
+training\dataset\Belum_Masak\Belum Masak (277).jpg,Belum_Masak,train
+training\dataset\Belum_Masak\Belum Masak (229).jpg,Belum_Masak,train
+training\dataset\Masak\Masak (150).jpg,Masak,train
+training\dataset\Terlalu_Masak\Terlalu Masak (443).jpg,Terlalu_Masak,train
+training\dataset\Masak\Masak (359).jpg,Masak,train
+training\dataset\bukan_sawit\nat_dog_047.jpg,bukan_sawit,train
+training\dataset\Terlalu_Masak\Terlalu Masak (242).jpg,Terlalu_Masak,train
+training\dataset\Masak\Masak (400).jpg,Masak,train
+training\dataset\Terlalu_Masak\Terlalu Masak (485).jpg,Terlalu_Masak,train
+training\dataset\bukan_sawit\nat_person_030.jpg,bukan_sawit,train
+training\dataset\Terlalu_Masak\Terlalu Masak (83).jpg,Terlalu_Masak,train
+training\dataset\Belum_Masak\Belum Masak (129).jpg,Belum_Masak,train
+training\dataset\Masak\Masak (342).jpg,Masak,train
+training\dataset\bukan_sawit\nat_person_045.jpg,bukan_sawit,train
+training\dataset\Masak\Masak (378).jpg,Masak,train
+training\dataset\Masak\Masak (253).jpg,Masak,train
+training\dataset\Belum_Masak\Belum Masak (74).jpg,Belum_Masak,train
+training\dataset\bukan_sawit\nat_motorbike_047.jpg,bukan_sawit,train
+training\dataset\bukan_sawit\nat_flower_048.jpg,bukan_sawit,train
+training\dataset\bukan_sawit\nat_airplane_042.jpg,bukan_sawit,train
+training\dataset\Masak\Masak (433).jpg,Masak,train
+training\dataset\Terlalu_Masak\Terlalu Masak (342).jpg,Terlalu_Masak,train
+training\dataset\Masak\Masak (81).jpg,Masak,train
+training\dataset\Masak\Masak (65).jpg,Masak,train
+training\dataset\Masak\Masak (372).jpg,Masak,train
+training\dataset\Terlalu_Masak\Terlalu Masak (471).jpg,Terlalu_Masak,train
+training\dataset\bukan_sawit\nat_cat_005.jpg,bukan_sawit,train
+training\dataset\Belum_Masak\Belum Masak (338).jpg,Belum_Masak,train
+training\dataset\Belum_Masak\Belum Masak (103).jpg,Belum_Masak,train
+training\dataset\Terlalu_Masak\Terlalu Masak (24).jpg,Terlalu_Masak,train
+training\dataset\Masak\Masak (245).jpg,Masak,train
+training\dataset\Masak\Masak (284).jpg,Masak,train
+training\dataset\bukan_sawit\fruit_ginger_002.jpg,bukan_sawit,train
+training\dataset\Belum_Masak\Belum Masak (339).jpg,Belum_Masak,train
+training\dataset\Masak\Masak (383).jpg,Masak,train
+training\dataset\bukan_sawit\nat_car_041.jpg,bukan_sawit,train
+training\dataset\Belum_Masak\Belum Masak (257).jpg,Belum_Masak,train
+training\dataset\Terlalu_Masak\Terlalu Masak (320).jpg,Terlalu_Masak,train
+training\dataset\bukan_sawit\nat_airplane_034.jpg,bukan_sawit,train
+training\dataset\bukan_sawit\nat_flower_038.jpg,bukan_sawit,train
+training\dataset\Masak\Masak (356).jpg,Masak,train
+training\dataset\Belum_Masak\Belum Masak (215).jpg,Belum_Masak,train
+training\dataset\Belum_Masak\Belum Masak (47).jpg,Belum_Masak,train
+training\dataset\bukan_sawit\nat_person_036.jpg,bukan_sawit,train
+training\dataset\Terlalu_Masak\Terlalu Masak (353).jpg,Terlalu_Masak,train
+training\dataset\Belum_Masak\Belum Masak (433).jpg,Belum_Masak,train
+training\dataset\Masak\Masak (481).jpg,Masak,train
+training\dataset\Terlalu_Masak\Terlalu Masak (331).jpg,Terlalu_Masak,train
+training\dataset\Belum_Masak\Belum Masak (396).jpg,Belum_Masak,train
+training\dataset\Terlalu_Masak\Terlalu Masak (236).jpg,Terlalu_Masak,train
+training\dataset\Belum_Masak\Belum Masak (276).jpg,Belum_Masak,train
+training\dataset\bukan_sawit\nat_flower_056.jpg,bukan_sawit,train
+training\dataset\Masak\Masak (401).jpg,Masak,train
+training\dataset\Masak\Masak (87).jpg,Masak,train
+training\dataset\bukan_sawit\nat_cat_048.jpg,bukan_sawit,train
+training\dataset\bukan_sawit\nat_car_004.jpg,bukan_sawit,train
+training\dataset\Masak\Masak (506).jpg,Masak,train
+training\dataset\bukan_sawit\nat_dog_026.jpg,bukan_sawit,train
+training\dataset\Masak\Masak (63).jpg,Masak,train
+training\dataset\bukan_sawit\nat_person_022.jpg,bukan_sawit,train
+training\dataset\Terlalu_Masak\Terlalu Masak (26).jpg,Terlalu_Masak,train
+training\dataset\Masak\Masak (292).jpg,Masak,train
+training\dataset\Belum_Masak\Belum Masak (273).jpg,Belum_Masak,train
+training\dataset\bukan_sawit\nat_motorbike_034.jpg,bukan_sawit,train
+training\dataset\bukan_sawit\nat_dog_008.jpg,bukan_sawit,train
+training\dataset\Terlalu_Masak\Terlalu Masak (386).jpg,Terlalu_Masak,train
+training\dataset\Belum_Masak\Belum Masak (180).jpg,Belum_Masak,train
+training\dataset\Terlalu_Masak\Terlalu Masak (49).jpg,Terlalu_Masak,train
+training\dataset\Terlalu_Masak\Terlalu Masak (359).jpg,Terlalu_Masak,train
+training\dataset\bukan_sawit\fruit_corn_002.jpg,bukan_sawit,train
+training\dataset\Terlalu_Masak\Terlalu Masak (158).jpg,Terlalu_Masak,train
+training\dataset\bukan_sawit\fruit_potato_001.jpg,bukan_sawit,train
+training\dataset\bukan_sawit\nat_motorbike_002.jpg,bukan_sawit,train
+training\dataset\Masak\Masak (257).jpg,Masak,train
+training\dataset\bukan_sawit\nat_airplane_048.jpg,bukan_sawit,train
+training\dataset\bukan_sawit\nat_flower_043.jpg,bukan_sawit,train
+training\dataset\bukan_sawit\nat_person_047.jpg,bukan_sawit,train
+training\dataset\bukan_sawit\fruit_beetroot_002.jpg,bukan_sawit,train
+training\dataset\Belum_Masak\Belum Masak (327).jpg,Belum_Masak,train
+training\dataset\Masak\Masak (116).jpg,Masak,train
+training\dataset\bukan_sawit\nat_person_012.jpg,bukan_sawit,train
+training\dataset\Belum_Masak\Belum Masak (267).jpg,Belum_Masak,train
+training\dataset\Terlalu_Masak\Terlalu Masak (215).jpg,Terlalu_Masak,train
+training\dataset\Belum_Masak\Belum Masak (331).jpg,Belum_Masak,train
+training\dataset\Masak\Masak (145).jpg,Masak,train
+training\dataset\Terlalu_Masak\Terlalu Masak (232).jpg,Terlalu_Masak,train
+training\dataset\Terlalu_Masak\Terlalu Masak (326).jpg,Terlalu_Masak,train
+training\dataset\Belum_Masak\Belum Masak (248).jpg,Belum_Masak,train
+training\dataset\bukan_sawit\fruit_mango_002.jpg,bukan_sawit,train
+training\dataset\Masak\Masak (80).jpg,Masak,train
+training\dataset\Masak\Masak (105).jpg,Masak,train
+training\dataset\Terlalu_Masak\Terlalu Masak (403).jpg,Terlalu_Masak,train
+training\dataset\Terlalu_Masak\Terlalu Masak (506).jpg,Terlalu_Masak,train
+training\dataset\Masak\Masak (307).JPG,Masak,train
+training\dataset\Belum_Masak\Belum Masak (411).jpg,Belum_Masak,train
+training\dataset\Terlalu_Masak\Terlalu Masak (219).jpg,Terlalu_Masak,train
+training\dataset\Belum_Masak\Belum Masak (285).jpg,Belum_Masak,train
+training\dataset\Terlalu_Masak\Terlalu Masak (145).jpg,Terlalu_Masak,train
+training\dataset\Terlalu_Masak\Terlalu Masak (405).jpg,Terlalu_Masak,train
+training\dataset\Belum_Masak\Belum Masak (30).jpg,Belum_Masak,train
+training\dataset\Masak\Masak (9).jpg,Masak,train
+training\dataset\Masak\Masak (121).jpg,Masak,train
+training\dataset\Belum_Masak\Belum Masak (275).jpg,Belum_Masak,train
+training\dataset\Masak\Masak (379).jpg,Masak,train
+training\dataset\bukan_sawit\fruit_apple_002.jpg,bukan_sawit,train
+training\dataset\Terlalu_Masak\Terlalu Masak (404).jpg,Terlalu_Masak,train
+training\dataset\Masak\Masak (410).jpg,Masak,train
+training\dataset\Belum_Masak\Belum Masak (23).jpg,Belum_Masak,train
+training\dataset\bukan_sawit\fruit_jalepeno_002.jpg,bukan_sawit,train
+training\dataset\bukan_sawit\nat_motorbike_023.jpg,bukan_sawit,train
+training\dataset\Masak\Masak (242).jpg,Masak,train
+training\dataset\Terlalu_Masak\Terlalu Masak (497).jpg,Terlalu_Masak,train
+training\dataset\bukan_sawit\nat_motorbike_006.jpg,bukan_sawit,train
+training\dataset\Masak\Masak (43).jpg,Masak,train
+training\dataset\bukan_sawit\nat_dog_009.jpg,bukan_sawit,train
+training\dataset\bukan_sawit\nat_cat_034.jpg,bukan_sawit,train
+training\dataset\Terlalu_Masak\Terlalu Masak (484).jpg,Terlalu_Masak,train
+training\dataset\Masak\Masak (291).jpg,Masak,train
+training\dataset\Terlalu_Masak\Terlalu Masak (197).jpg,Terlalu_Masak,train
+training\dataset\Belum_Masak\Belum Masak (458).jpg,Belum_Masak,train
+training\dataset\Belum_Masak\Belum Masak (184).jpg,Belum_Masak,train
+training\dataset\Masak\Masak (361).jpg,Masak,train
+training\dataset\bukan_sawit\nat_dog_020.jpg,bukan_sawit,train
+training\dataset\Masak\Masak (68).jpg,Masak,train
+training\dataset\bukan_sawit\nat_car_047.jpg,bukan_sawit,train
+training\dataset\bukan_sawit\nat_flower_020.jpg,bukan_sawit,train
+training\dataset\Terlalu_Masak\Terlalu Masak (255).jpg,Terlalu_Masak,train
+training\dataset\Belum_Masak\Belum Masak (81).jpg,Belum_Masak,train
+training\dataset\Terlalu_Masak\Terlalu Masak (60).jpg,Terlalu_Masak,train
+training\dataset\Masak\Masak (159).jpg,Masak,train
+training\dataset\Terlalu_Masak\Terlalu Masak (46).jpg,Terlalu_Masak,train
+training\dataset\Belum_Masak\Belum Masak (165).jpg,Belum_Masak,train
+training\dataset\Terlalu_Masak\Terlalu Masak (224).jpg,Terlalu_Masak,train
+training\dataset\Terlalu_Masak\Terlalu Masak (482).jpg,Terlalu_Masak,train
+training\dataset\bukan_sawit\nat_person_028.jpg,bukan_sawit,train
+training\dataset\Masak\Masak (341).jpg,Masak,train
+training\dataset\Terlalu_Masak\Terlalu Masak (492).jpg,Terlalu_Masak,train
+training\dataset\Masak\Masak (251).jpg,Masak,train
+training\dataset\bukan_sawit\nat_cat_008.jpg,bukan_sawit,train
+training\dataset\Belum_Masak\Belum Masak (167).jpg,Belum_Masak,train
+training\dataset\Masak\Masak (181).jpg,Masak,train
+training\dataset\Terlalu_Masak\Terlalu Masak (190).jpg,Terlalu_Masak,train
+training\dataset\Terlalu_Masak\Terlalu Masak (425).jpg,Terlalu_Masak,train
+training\dataset\bukan_sawit\nat_airplane_020.jpg,bukan_sawit,train
+training\dataset\bukan_sawit\nat_airplane_013.jpg,bukan_sawit,train
+training\dataset\Masak\Masak (226).jpg,Masak,train
+training\dataset\Belum_Masak\Belum Masak (389).jpg,Belum_Masak,train
+training\dataset\Terlalu_Masak\Terlalu Masak (340).jpg,Terlalu_Masak,train
+training\dataset\Belum_Masak\Belum Masak (158).JPG,Belum_Masak,train
+training\dataset\bukan_sawit\nat_motorbike_007.jpg,bukan_sawit,train
+training\dataset\bukan_sawit\nat_dog_030.jpg,bukan_sawit,train
+training\dataset\Terlalu_Masak\Terlalu Masak (185).jpg,Terlalu_Masak,train
+training\dataset\bukan_sawit\nat_cat_004.jpg,bukan_sawit,train
+training\dataset\Terlalu_Masak\Terlalu Masak (54).jpg,Terlalu_Masak,train
+training\dataset\Masak\Masak (348).jpg,Masak,train
+training\dataset\Belum_Masak\Belum Masak (190).jpg,Belum_Masak,train
+training\dataset\Masak\Masak (254).jpg,Masak,train
+training\dataset\bukan_sawit\nat_motorbike_037.jpg,bukan_sawit,train
+training\dataset\bukan_sawit\nat_airplane_056.jpg,bukan_sawit,train
+training\dataset\Terlalu_Masak\Terlalu Masak (237).jpg,Terlalu_Masak,train
+training\dataset\Belum_Masak\Belum Masak (460).jpg,Belum_Masak,train
+training\dataset\bukan_sawit\nat_car_038.jpg,bukan_sawit,train
+training\dataset\Terlalu_Masak\Terlalu Masak (498).jpg,Terlalu_Masak,train
+training\dataset\bukan_sawit\nat_motorbike_039.jpg,bukan_sawit,train
+training\dataset\Masak\Masak (471).jpg,Masak,train
+training\dataset\bukan_sawit\nat_car_028.jpg,bukan_sawit,train
+training\dataset\Terlalu_Masak\Terlalu Masak (431).jpg,Terlalu_Masak,train
+training\dataset\Terlalu_Masak\Terlalu Masak (169).jpg,Terlalu_Masak,train
+training\dataset\Masak\Masak (167).jpg,Masak,train
+training\dataset\Belum_Masak\Belum Masak (72).jpg,Belum_Masak,train
+training\dataset\Terlalu_Masak\Terlalu Masak (88).jpg,Terlalu_Masak,train
+training\dataset\Masak\Masak (243).jpg,Masak,train
+training\dataset\Belum_Masak\Belum Masak (225).jpg,Belum_Masak,train
+training\dataset\Terlalu_Masak\Terlalu Masak (154).jpg,Terlalu_Masak,train
+training\dataset\Terlalu_Masak\Terlalu Masak (209).jpg,Terlalu_Masak,train
+training\dataset\Masak\Masak (448).jpg,Masak,train
+training\dataset\Masak\Masak (398).jpg,Masak,train
+training\dataset\bukan_sawit\nat_motorbike_035.jpg,bukan_sawit,train
+training\dataset\Masak\Masak (47).jpg,Masak,train
+training\dataset\Masak\Masak (117).jpg,Masak,train
+training\dataset\bukan_sawit\nat_flower_047.jpg,bukan_sawit,train
+training\dataset\bukan_sawit\nat_cat_012.jpg,bukan_sawit,train
+training\dataset\bukan_sawit\nat_car_002.jpg,bukan_sawit,train
+training\dataset\bukan_sawit\fruit_pineapple_001.jpg,bukan_sawit,train
+training\dataset\Masak\Masak (431).jpg,Masak,train
+training\dataset\Masak\Masak (376).jpg,Masak,train
+training\dataset\Masak\Masak (485).jpg,Masak,train
+training\dataset\Terlalu_Masak\Terlalu Masak (479).jpg,Terlalu_Masak,train
+training\dataset\Belum_Masak\Belum Masak (250).jpg,Belum_Masak,train
+training\dataset\Terlalu_Masak\Terlalu Masak (369).jpg,Terlalu_Masak,train
+training\dataset\bukan_sawit\fruit_corn_001.jpg,bukan_sawit,train
+training\dataset\Belum_Masak\Belum Masak (11).jpg,Belum_Masak,train
+training\dataset\Belum_Masak\Belum Masak (407).jpg,Belum_Masak,train
+training\dataset\Terlalu_Masak\Terlalu Masak (475).jpg,Terlalu_Masak,train
+training\dataset\Masak\Masak (519).jpg,Masak,train
+training\dataset\Masak\Masak (205).jpg,Masak,train
+training\dataset\Terlalu_Masak\Terlalu Masak (12).jpg,Terlalu_Masak,train
+training\dataset\Masak\Masak (442).jpg,Masak,train
+training\dataset\Belum_Masak\Belum Masak (340).jpg,Belum_Masak,train
+training\dataset\bukan_sawit\nat_person_054.jpg,bukan_sawit,train
+training\dataset\Terlalu_Masak\Terlalu Masak (239).jpg,Terlalu_Masak,train
+training\dataset\Terlalu_Masak\Terlalu Masak (152).jpg,Terlalu_Masak,train
+training\dataset\Terlalu_Masak\Terlalu Masak (164).jpg,Terlalu_Masak,train
+training\dataset\bukan_sawit\nat_car_049.jpg,bukan_sawit,train
+training\dataset\bukan_sawit\nat_cat_029.jpg,bukan_sawit,train
+training\dataset\bukan_sawit\nat_car_008.jpg,bukan_sawit,train
+training\dataset\Belum_Masak\Belum Masak (127).jpg,Belum_Masak,train
+training\dataset\Belum_Masak\Belum Masak (196).jpg,Belum_Masak,train
+training\dataset\Terlalu_Masak\Terlalu Masak (35).jpg,Terlalu_Masak,train
+training\dataset\bukan_sawit\nat_motorbike_004.jpg,bukan_sawit,train
+training\dataset\Masak\Masak (429).jpg,Masak,train
+training\dataset\Terlalu_Masak\Terlalu Masak (377).jpg,Terlalu_Masak,train
+training\dataset\Terlalu_Masak\Terlalu Masak (427).jpg,Terlalu_Masak,train
+training\dataset\Belum_Masak\Belum Masak (201).jpg,Belum_Masak,train
+training\dataset\Terlalu_Masak\Terlalu Masak (458).jpg,Terlalu_Masak,train
+training\dataset\bukan_sawit\fruit_chilli_pepper_002.jpg,bukan_sawit,train
+training\dataset\bukan_sawit\nat_motorbike_042.jpg,bukan_sawit,train
+training\dataset\Terlalu_Masak\Terlalu Masak (126).jpg,Terlalu_Masak,train
+training\dataset\Masak\Masak (313).jpg,Masak,train
+training\dataset\Terlalu_Masak\Terlalu Masak (314).jpg,Terlalu_Masak,train
+training\dataset\Terlalu_Masak\Terlalu Masak (204).jpg,Terlalu_Masak,train
+training\dataset\bukan_sawit\nat_cat_058.jpg,bukan_sawit,train
+training\dataset\Masak\Masak (369).jpg,Masak,train
+training\dataset\Belum_Masak\Belum Masak (88).jpg,Belum_Masak,train
+training\dataset\Masak\Masak (443).jpg,Masak,train
+training\dataset\bukan_sawit\nat_car_051.jpg,bukan_sawit,train
+training\dataset\bukan_sawit\nat_flower_025.jpg,bukan_sawit,train
+training\dataset\Masak\Masak (406).jpg,Masak,train
+training\dataset\Masak\Masak (269).jpg,Masak,train
+training\dataset\Masak\Masak (40).jpg,Masak,train
+training\dataset\Terlalu_Masak\Terlalu Masak (41).jpg,Terlalu_Masak,train
+training\dataset\Terlalu_Masak\Terlalu Masak (360).jpg,Terlalu_Masak,train
+training\dataset\bukan_sawit\nat_motorbike_031.jpg,bukan_sawit,train
+training\dataset\Masak\Masak (263).jpg,Masak,train
+training\dataset\Terlalu_Masak\Terlalu Masak (349).jpg,Terlalu_Masak,train
+training\dataset\bukan_sawit\nat_airplane_033.jpg,bukan_sawit,train
+training\dataset\Masak\Masak (114).jpg,Masak,train
+training\dataset\bukan_sawit\fruit_bell_pepper_002.jpg,bukan_sawit,train
+training\dataset\bukan_sawit\nat_flower_053.jpg,bukan_sawit,train
+training\dataset\bukan_sawit\nat_cat_055.jpg,bukan_sawit,train
+training\dataset\Terlalu_Masak\Terlalu Masak (319).jpg,Terlalu_Masak,train
+training\dataset\Terlalu_Masak\Terlalu Masak (297).jpg,Terlalu_Masak,train
+training\dataset\Masak\Masak (478).jpg,Masak,train
+training\dataset\bukan_sawit\fruit_orange_001.jpg,bukan_sawit,train
+training\dataset\Masak\Masak (206).jpg,Masak,train
+training\dataset\Terlalu_Masak\Terlalu Masak (107).jpg,Terlalu_Masak,train
+training\dataset\Belum_Masak\Belum Masak (242).jpg,Belum_Masak,train
+training\dataset\Belum_Masak\Belum Masak (193).JPG,Belum_Masak,train
+training\dataset\bukan_sawit\nat_motorbike_036.jpg,bukan_sawit,train
+training\dataset\bukan_sawit\nat_dog_010.jpg,bukan_sawit,train
+training\dataset\Belum_Masak\Belum Masak (299).jpg,Belum_Masak,train
+training\dataset\Belum_Masak\Belum Masak (367).jpg,Belum_Masak,train
+training\dataset\Masak\Masak (241).jpg,Masak,train
+training\dataset\Terlalu_Masak\Terlalu Masak (100).jpg,Terlalu_Masak,train
+training\dataset\bukan_sawit\nat_airplane_052.jpg,bukan_sawit,train
+training\dataset\Belum_Masak\Belum Masak (153).JPG,Belum_Masak,train
+training\dataset\bukan_sawit\nat_cat_045.jpg,bukan_sawit,train
+training\dataset\bukan_sawit\nat_person_014.jpg,bukan_sawit,train
+training\dataset\Terlalu_Masak\Terlalu Masak (5).JPG,Terlalu_Masak,train
+training\dataset\Terlalu_Masak\Terlalu Masak (93).jpg,Terlalu_Masak,train
+training\dataset\Belum_Masak\Belum Masak (227).jpg,Belum_Masak,train
+training\dataset\Masak\Masak (434).jpg,Masak,train
+training\dataset\Belum_Masak\Belum Masak (384).jpg,Belum_Masak,train
+training\dataset\bukan_sawit\nat_dog_052.jpg,bukan_sawit,train
+training\dataset\Masak\Masak (26).jpg,Masak,train
+training\dataset\Masak\Masak (512).jpg,Masak,train
+training\dataset\bukan_sawit\nat_person_013.jpg,bukan_sawit,train
+training\dataset\Belum_Masak\Belum Masak (246).jpg,Belum_Masak,train
+training\dataset\Belum_Masak\Belum Masak (101).jpg,Belum_Masak,train
+training\dataset\Belum_Masak\Belum Masak (16).jpg,Belum_Masak,train
+training\dataset\Terlalu_Masak\Terlalu Masak (139).jpg,Terlalu_Masak,train
+training\dataset\Belum_Masak\Belum Masak (355).jpg,Belum_Masak,train
+training\dataset\Masak\Masak (454).jpg,Masak,train
+training\dataset\bukan_sawit\nat_airplane_054.jpg,bukan_sawit,train
+training\dataset\Terlalu_Masak\Terlalu Masak (225).jpg,Terlalu_Masak,train
+training\dataset\bukan_sawit\nat_flower_034.jpg,bukan_sawit,train
+training\dataset\bukan_sawit\nat_airplane_057.jpg,bukan_sawit,train
+training\dataset\bukan_sawit\nat_dog_029.jpg,bukan_sawit,train
+training\dataset\Masak\Masak (204).jpg,Masak,train
+training\dataset\Belum_Masak\Belum Masak (234).jpg,Belum_Masak,train
+training\dataset\bukan_sawit\nat_flower_045.jpg,bukan_sawit,train
+training\dataset\Belum_Masak\Belum Masak (218).jpg,Belum_Masak,train
+training\dataset\bukan_sawit\nat_flower_040.jpg,bukan_sawit,train
+training\dataset\Terlalu_Masak\Terlalu Masak (203).jpg,Terlalu_Masak,train
+training\dataset\Belum_Masak\Belum Masak (202).jpg,Belum_Masak,train
+training\dataset\bukan_sawit\nat_car_011.jpg,bukan_sawit,train
+training\dataset\Masak\Masak (108).jpg,Masak,train
+training\dataset\bukan_sawit\nat_motorbike_005.jpg,bukan_sawit,train
+training\dataset\bukan_sawit\nat_person_034.jpg,bukan_sawit,train
+training\dataset\bukan_sawit\nat_flower_044.jpg,bukan_sawit,train
+training\dataset\Masak\Masak (265).jpg,Masak,train
+training\dataset\Belum_Masak\Belum Masak (63).jpg,Belum_Masak,train
+training\dataset\Belum_Masak\Belum Masak (130).jpg,Belum_Masak,train
+training\dataset\Belum_Masak\Belum Masak (174).jpg,Belum_Masak,train
+training\dataset\Terlalu_Masak\Terlalu Masak (396).jpg,Terlalu_Masak,train
+training\dataset\bukan_sawit\nat_flower_018.jpg,bukan_sawit,train
+training\dataset\bukan_sawit\nat_car_048.jpg,bukan_sawit,train
+training\dataset\Terlalu_Masak\Terlalu Masak (363).jpg,Terlalu_Masak,train
+training\dataset\Masak\Masak (110).jpg,Masak,train
+training\dataset\Belum_Masak\Belum Masak (145).JPG,Belum_Masak,train
+training\dataset\Masak\Masak (439).jpg,Masak,train
+training\dataset\bukan_sawit\nat_motorbike_012.jpg,bukan_sawit,train
+training\dataset\Belum_Masak\Belum Masak (125).JPG,Belum_Masak,train
+training\dataset\bukan_sawit\nat_person_037.jpg,bukan_sawit,train
+training\dataset\Terlalu_Masak\Terlalu Masak (269).jpg,Terlalu_Masak,train
+training\dataset\Masak\Masak (84).jpg,Masak,train
+training\dataset\Belum_Masak\Belum Masak (351).jpg,Belum_Masak,train
+training\dataset\Masak\Masak (261).jpg,Masak,train
+training\dataset\bukan_sawit\nat_dog_031.jpg,bukan_sawit,train
+training\dataset\Belum_Masak\Belum Masak (445).jpg,Belum_Masak,train
+training\dataset\Terlalu_Masak\Terlalu Masak (451).jpg,Terlalu_Masak,train
+training\dataset\Belum_Masak\Belum Masak (317).jpg,Belum_Masak,train
+training\dataset\Masak\Masak (227).jpg,Masak,train
+training\dataset\Belum_Masak\Belum Masak (455).jpg,Belum_Masak,train
+training\dataset\bukan_sawit\nat_person_041.jpg,bukan_sawit,train
+training\dataset\Belum_Masak\Belum Masak (116).jpg,Belum_Masak,train
+training\dataset\Belum_Masak\Belum Masak (173).jpg,Belum_Masak,train
+training\dataset\Terlalu_Masak\Terlalu Masak (36).jpg,Terlalu_Masak,train
+training\dataset\bukan_sawit\nat_airplane_016.jpg,bukan_sawit,train
+training\dataset\Terlalu_Masak\Terlalu Masak (315).jpg,Terlalu_Masak,train
+training\dataset\Belum_Masak\Belum Masak (199).jpg,Belum_Masak,train
+training\dataset\bukan_sawit\fruit_apple_001.jpg,bukan_sawit,train
+training\dataset\Belum_Masak\Belum Masak (6).jpg,Belum_Masak,train
+training\dataset\Masak\Masak (384).jpg,Masak,train
+training\dataset\Belum_Masak\Belum Masak (399).jpg,Belum_Masak,train
+training\dataset\Masak\Masak (256).jpg,Masak,train
+training\dataset\Belum_Masak\Belum Masak (136).JPG,Belum_Masak,train
+training\dataset\Masak\Masak (415).jpg,Masak,train
+training\dataset\bukan_sawit\nat_airplane_039.jpg,bukan_sawit,train
+training\dataset\Terlalu_Masak\Terlalu Masak (384).jpg,Terlalu_Masak,train
+training\dataset\Belum_Masak\Belum Masak (368).jpg,Belum_Masak,train
+training\dataset\Masak\Masak (289).jpg,Masak,train
+training\dataset\Belum_Masak\Belum Masak (126).jpg,Belum_Masak,train
+training\dataset\Masak\Masak (351).jpg,Masak,train
+training\dataset\Masak\Masak (312).jpg,Masak,train
+training\dataset\Terlalu_Masak\Terlalu Masak (398).jpg,Terlalu_Masak,train
+training\dataset\Masak\Masak (141).jpg,Masak,train
+training\dataset\Terlalu_Masak\Terlalu Masak (489).jpg,Terlalu_Masak,train
+training\dataset\Belum_Masak\Belum Masak (272).jpg,Belum_Masak,train
+training\dataset\Terlalu_Masak\Terlalu Masak (333).jpg,Terlalu_Masak,train
+training\dataset\Terlalu_Masak\Terlalu Masak (375).jpg,Terlalu_Masak,train
+training\dataset\Terlalu_Masak\Terlalu Masak (9).jpg,Terlalu_Masak,train
+training\dataset\Belum_Masak\Belum Masak (162).jpg,Belum_Masak,train
+training\dataset\Masak\Masak (507).jpg,Masak,train
+training\dataset\Masak\Masak (463).jpg,Masak,train
+training\dataset\Belum_Masak\Belum Masak (400).jpg,Belum_Masak,train
+training\dataset\bukan_sawit\nat_person_021.jpg,bukan_sawit,train
+training\dataset\Belum_Masak\Belum Masak (40).jpg,Belum_Masak,train
+training\dataset\Terlalu_Masak\Terlalu Masak (478).jpg,Terlalu_Masak,train
+training\dataset\Masak\Masak (280).jpg,Masak,train
+training\dataset\Masak\Masak (464).jpg,Masak,train
+training\dataset\Terlalu_Masak\Terlalu Masak (329).jpg,Terlalu_Masak,train
+training\dataset\bukan_sawit\nat_car_023.jpg,bukan_sawit,train
+training\dataset\Masak\Masak (344).jpg,Masak,train
+training\dataset\Masak\Masak (45).jpg,Masak,train
+training\dataset\Terlalu_Masak\Terlalu Masak (361).jpg,Terlalu_Masak,train
+training\dataset\Belum_Masak\Belum Masak (55).jpg,Belum_Masak,train
+training\dataset\Terlalu_Masak\Terlalu Masak (113).jpg,Terlalu_Masak,train
+training\dataset\Masak\Masak (419).jpg,Masak,train
+training\dataset\Terlalu_Masak\Terlalu Masak (435).jpg,Terlalu_Masak,train
+training\dataset\Masak\Masak (524).jpg,Masak,train
+training\dataset\Terlalu_Masak\Terlalu Masak (391).jpg,Terlalu_Masak,train
+training\dataset\Masak\Masak (447).jpg,Masak,train
+training\dataset\Belum_Masak\Belum Masak (134).jpg,Belum_Masak,train
+training\dataset\Terlalu_Masak\Terlalu Masak (436).jpg,Terlalu_Masak,train
+training\dataset\Belum_Masak\Belum Masak (453).jpg,Belum_Masak,train
+training\dataset\Terlalu_Masak\Terlalu Masak (243).jpg,Terlalu_Masak,train
+training\dataset\Terlalu_Masak\Terlalu Masak (323).jpg,Terlalu_Masak,train
+training\dataset\Masak\Masak (480).jpg,Masak,train
+training\dataset\bukan_sawit\fruit_tomato_001.jpg,bukan_sawit,train
+training\dataset\Belum_Masak\Belum Masak (95).jpg,Belum_Masak,train
+training\dataset\Masak\Masak (207).jpg,Masak,train
+training\dataset\Belum_Masak\Belum Masak (441).jpg,Belum_Masak,train
+training\dataset\Terlalu_Masak\Terlalu Masak (383).jpg,Terlalu_Masak,train
+training\dataset\Terlalu_Masak\Terlalu Masak (462).jpg,Terlalu_Masak,train
+training\dataset\bukan_sawit\nat_person_050.jpg,bukan_sawit,train
+training\dataset\Terlalu_Masak\Terlalu Masak (136).jpg,Terlalu_Masak,train
+training\dataset\Belum_Masak\Belum Masak (185).jpg,Belum_Masak,train
+training\dataset\Masak\Masak (405).jpg,Masak,train
+training\dataset\Terlalu_Masak\Terlalu Masak (406).jpg,Terlalu_Masak,train
+training\dataset\Terlalu_Masak\Terlalu Masak (470).jpg,Terlalu_Masak,train
+training\dataset\Belum_Masak\Belum Masak (252).jpg,Belum_Masak,train
+training\dataset\Belum_Masak\Belum Masak (213).jpg,Belum_Masak,train
+training\dataset\Terlalu_Masak\Terlalu Masak (196).jpg,Terlalu_Masak,train
+training\dataset\Belum_Masak\Belum Masak (430).jpg,Belum_Masak,train
+training\dataset\Masak\Masak (308).JPG,Masak,valid
+training\dataset\Masak\Masak (446).jpg,Masak,valid
+training\dataset\Terlalu_Masak\Terlalu Masak (387).jpg,Terlalu_Masak,valid
+training\dataset\Terlalu_Masak\Terlalu Masak (390).jpg,Terlalu_Masak,valid
+training\dataset\Belum_Masak\Belum Masak (41).jpg,Belum_Masak,valid
+training\dataset\bukan_sawit\nat_flower_035.jpg,bukan_sawit,valid
+training\dataset\bukan_sawit\nat_person_053.jpg,bukan_sawit,valid
+training\dataset\Masak\Masak (391).jpg,Masak,valid
+training\dataset\Terlalu_Masak\Terlalu Masak (249).jpg,Terlalu_Masak,valid
+training\dataset\Terlalu_Masak\Terlalu Masak (234).jpg,Terlalu_Masak,valid
+training\dataset\Masak\Masak (21).jpg,Masak,valid
+training\dataset\Masak\Masak (142).jpg,Masak,valid
+training\dataset\bukan_sawit\nat_person_018.jpg,bukan_sawit,valid
+training\dataset\Terlalu_Masak\Terlalu Masak (507).jpg,Terlalu_Masak,valid
+training\dataset\Belum_Masak\Belum Masak (141).JPG,Belum_Masak,valid
+training\dataset\bukan_sawit\nat_car_027.jpg,bukan_sawit,valid
+training\dataset\Belum_Masak\Belum Masak (387).jpg,Belum_Masak,valid
+training\dataset\bukan_sawit\nat_person_048.jpg,bukan_sawit,valid
+training\dataset\Masak\Masak (457).jpg,Masak,valid
+training\dataset\Belum_Masak\Belum Masak (194).jpg,Belum_Masak,valid
+training\dataset\Terlalu_Masak\Terlalu Masak (200).jpg,Terlalu_Masak,valid
+training\dataset\Masak\Masak (495).jpg,Masak,valid
+training\dataset\Terlalu_Masak\Terlalu Masak (355).jpg,Terlalu_Masak,valid
+training\dataset\Belum_Masak\Belum Masak (155).JPG,Belum_Masak,valid
+training\dataset\Terlalu_Masak\Terlalu Masak (153).jpg,Terlalu_Masak,valid
+training\dataset\Masak\Masak (237).jpg,Masak,valid
+training\dataset\bukan_sawit\nat_motorbike_045.jpg,bukan_sawit,valid
+training\dataset\Terlalu_Masak\Terlalu Masak (162).jpg,Terlalu_Masak,valid
+training\dataset\Terlalu_Masak\Terlalu Masak (454).jpg,Terlalu_Masak,valid
+training\dataset\Masak\Masak (501).jpg,Masak,valid
+training\dataset\Masak\Masak (436).jpg,Masak,valid
+training\dataset\Masak\Masak (34).jpg,Masak,valid
+training\dataset\Masak\Masak (330).jpg,Masak,valid
+training\dataset\Masak\Masak (152).jpg,Masak,valid
+training\dataset\Masak\Masak (387).jpg,Masak,valid
+training\dataset\Masak\Masak (201).jpg,Masak,valid
+training\dataset\Belum_Masak\Belum Masak (27).jpg,Belum_Masak,valid
+training\dataset\Terlalu_Masak\Terlalu Masak (248).jpg,Terlalu_Masak,valid
+training\dataset\bukan_sawit\nat_airplane_031.jpg,bukan_sawit,valid
+training\dataset\Belum_Masak\Belum Masak (348).jpg,Belum_Masak,valid
+training\dataset\Belum_Masak\Belum Masak (181).jpg,Belum_Masak,valid
+training\dataset\Terlalu_Masak\Terlalu Masak (511).jpg,Terlalu_Masak,valid
+training\dataset\Belum_Masak\Belum Masak (58).jpg,Belum_Masak,valid
+training\dataset\bukan_sawit\nat_flower_041.jpg,bukan_sawit,valid
+training\dataset\Masak\Masak (353).jpg,Masak,valid
+training\dataset\Masak\Masak (303).JPG,Masak,valid
+training\dataset\bukan_sawit\nat_cat_002.jpg,bukan_sawit,valid
+training\dataset\Terlalu_Masak\Terlalu Masak (123).jpg,Terlalu_Masak,valid
+training\dataset\Terlalu_Masak\Terlalu Masak (277).jpg,Terlalu_Masak,valid
+training\dataset\Masak\Masak (244).jpg,Masak,valid
+training\dataset\bukan_sawit\nat_car_024.jpg,bukan_sawit,valid
+training\dataset\bukan_sawit\nat_airplane_004.jpg,bukan_sawit,valid
+training\dataset\bukan_sawit\nat_cat_014.jpg,bukan_sawit,valid
+training\dataset\bukan_sawit\nat_car_001.jpg,bukan_sawit,valid
+training\dataset\Belum_Masak\Belum Masak (33).jpg,Belum_Masak,valid
+training\dataset\Masak\Masak (296).jpg,Masak,valid
+training\dataset\Belum_Masak\Belum Masak (123).jpg,Belum_Masak,valid
+training\dataset\Belum_Masak\Belum Masak (359).jpg,Belum_Masak,valid
+training\dataset\Belum_Masak\Belum Masak (178).jpg,Belum_Masak,valid
+training\dataset\Masak\Masak (197).jpg,Masak,valid
+training\dataset\bukan_sawit\nat_car_043.jpg,bukan_sawit,valid
+training\dataset\Belum_Masak\Belum Masak (448).jpg,Belum_Masak,valid
+training\dataset\Masak\Masak (335).jpg,Masak,valid
+training\dataset\Terlalu_Masak\Terlalu Masak (1).jpg,Terlalu_Masak,valid
+training\dataset\Belum_Masak\Belum Masak (253).jpg,Belum_Masak,valid
+training\dataset\Masak\Masak (238).jpg,Masak,valid
+training\dataset\bukan_sawit\nat_motorbike_008.jpg,bukan_sawit,valid
+training\dataset\bukan_sawit\nat_car_015.jpg,bukan_sawit,valid
+training\dataset\Terlalu_Masak\Terlalu Masak (407).jpg,Terlalu_Masak,valid
+training\dataset\bukan_sawit\nat_dog_028.jpg,bukan_sawit,valid
+training\dataset\bukan_sawit\nat_flower_012.jpg,bukan_sawit,valid
+training\dataset\Terlalu_Masak\Terlalu Masak (205).jpg,Terlalu_Masak,valid
+training\dataset\Masak\Masak (286).jpg,Masak,valid
+training\dataset\bukan_sawit\nat_dog_040.jpg,bukan_sawit,valid
+training\dataset\Masak\Masak (115).jpg,Masak,valid
+training\dataset\Belum_Masak\Belum Masak (208).jpg,Belum_Masak,valid
+training\dataset\Belum_Masak\Belum Masak (378).jpg,Belum_Masak,valid
+training\dataset\Masak\Masak (67).jpg,Masak,valid
+training\dataset\bukan_sawit\nat_motorbike_044.jpg,bukan_sawit,valid
+training\dataset\Masak\Masak (302).JPG,Masak,valid
+training\dataset\Masak\Masak (513).jpg,Masak,valid
+training\dataset\bukan_sawit\nat_car_042.jpg,bukan_sawit,valid
+training\dataset\Belum_Masak\Belum Masak (98).jpg,Belum_Masak,valid
+training\dataset\bukan_sawit\nat_airplane_028.jpg,bukan_sawit,valid
+training\dataset\Belum_Masak\Belum Masak (290).jpg,Belum_Masak,valid
+training\dataset\Masak\Masak (218).jpg,Masak,valid
+training\dataset\Belum_Masak\Belum Masak (294).jpg,Belum_Masak,valid
+training\dataset\bukan_sawit\fruit_cauliflower_001.jpg,bukan_sawit,valid
+training\dataset\Belum_Masak\Belum Masak (362).jpg,Belum_Masak,valid
+training\dataset\Terlalu_Masak\Terlalu Masak (148).jpg,Terlalu_Masak,valid
+training\dataset\bukan_sawit\nat_motorbike_028.jpg,bukan_sawit,valid
+training\dataset\Terlalu_Masak\Terlalu Masak (508).jpg,Terlalu_Masak,valid
+training\dataset\bukan_sawit\nat_flower_051.jpg,bukan_sawit,valid
+training\dataset\bukan_sawit\nat_car_021.jpg,bukan_sawit,valid
+training\dataset\Belum_Masak\Belum Masak (394).jpg,Belum_Masak,valid
+training\dataset\Belum_Masak\Belum Masak (154).JPG,Belum_Masak,valid
+training\dataset\bukan_sawit\nat_dog_034.jpg,bukan_sawit,valid
+training\dataset\Terlalu_Masak\Terlalu Masak (380).jpg,Terlalu_Masak,valid
+training\dataset\bukan_sawit\nat_flower_057.jpg,bukan_sawit,valid
+training\dataset\Masak\Masak (182).jpg,Masak,valid
+training\dataset\Belum_Masak\Belum Masak (306).jpg,Belum_Masak,valid
+training\dataset\Belum_Masak\Belum Masak (19).jpg,Belum_Masak,valid
+training\dataset\Belum_Masak\Belum Masak (233).jpg,Belum_Masak,valid
+training\dataset\bukan_sawit\nat_airplane_007.jpg,bukan_sawit,valid
+training\dataset\Terlalu_Masak\Terlalu Masak (422).jpg,Terlalu_Masak,valid
+training\dataset\Masak\Masak (462).jpg,Masak,valid
+training\dataset\Masak\Masak (396).jpg,Masak,valid
+training\dataset\bukan_sawit\nat_dog_019.jpg,bukan_sawit,valid
+training\dataset\Belum_Masak\Belum Masak (291).jpg,Belum_Masak,valid
+training\dataset\Masak\Masak (294).jpg,Masak,valid
+training\dataset\bukan_sawit\nat_motorbike_055.jpg,bukan_sawit,valid
+training\dataset\Belum_Masak\Belum Masak (171).jpg,Belum_Masak,valid
+training\dataset\Terlalu_Masak\Terlalu Masak (368).jpg,Terlalu_Masak,valid
+training\dataset\Belum_Masak\Belum Masak (28).jpg,Belum_Masak,valid
+training\dataset\bukan_sawit\fruit_garlic_002.jpg,bukan_sawit,valid
+training\dataset\Belum_Masak\Belum Masak (106).jpg,Belum_Masak,valid
+training\dataset\Masak\Masak (153).jpg,Masak,valid
+training\dataset\Terlalu_Masak\Terlalu Masak (402).jpg,Terlalu_Masak,valid
+training\dataset\bukan_sawit\nat_dog_032.jpg,bukan_sawit,valid
+training\dataset\Belum_Masak\Belum Masak (302).jpg,Belum_Masak,valid
+training\dataset\Belum_Masak\Belum Masak (214).jpg,Belum_Masak,valid
+training\dataset\Terlalu_Masak\Terlalu Masak (103).jpg,Terlalu_Masak,valid
+training\dataset\bukan_sawit\nat_motorbike_026.jpg,bukan_sawit,valid
+training\dataset\bukan_sawit\nat_dog_050.jpg,bukan_sawit,valid
+training\dataset\Terlalu_Masak\Terlalu Masak (332).jpg,Terlalu_Masak,valid
+training\dataset\Terlalu_Masak\Terlalu Masak (371).jpg,Terlalu_Masak,valid
+training\dataset\bukan_sawit\nat_airplane_022.jpg,bukan_sawit,valid
+training\dataset\Belum_Masak\Belum Masak (102).jpg,Belum_Masak,valid
+training\dataset\bukan_sawit\nat_airplane_044.jpg,bukan_sawit,valid
+training\dataset\Masak\Masak (360).jpg,Masak,valid
+training\dataset\Belum_Masak\Belum Masak (223).jpg,Belum_Masak,valid
+training\dataset\Terlalu_Masak\Terlalu Masak (428).jpg,Terlalu_Masak,valid
+training\dataset\Belum_Masak\Belum Masak (377).jpg,Belum_Masak,valid
+training\dataset\Belum_Masak\Belum Masak (409).jpg,Belum_Masak,valid
+training\dataset\Terlalu_Masak\Terlalu Masak (42).jpg,Terlalu_Masak,valid
+training\dataset\Belum_Masak\Belum Masak (34).jpg,Belum_Masak,valid
+training\dataset\Terlalu_Masak\Terlalu Masak (257).jpg,Terlalu_Masak,valid
+training\dataset\Terlalu_Masak\Terlalu Masak (399).jpg,Terlalu_Masak,valid
+training\dataset\Belum_Masak\Belum Masak (446).jpg,Belum_Masak,valid
+training\dataset\Belum_Masak\Belum Masak (336).jpg,Belum_Masak,valid
+training\dataset\bukan_sawit\nat_dog_004.jpg,bukan_sawit,valid
+training\dataset\Belum_Masak\Belum Masak (292).jpg,Belum_Masak,valid
+training\dataset\Masak\Masak (333).jpg,Masak,valid
+training\dataset\Masak\Masak (149).jpg,Masak,valid
+training\dataset\Belum_Masak\Belum Masak (393).jpg,Belum_Masak,valid
+training\dataset\Terlalu_Masak\Terlalu Masak (206).jpg,Terlalu_Masak,valid
+training\dataset\Belum_Masak\Belum Masak (271).jpg,Belum_Masak,valid
+training\dataset\Terlalu_Masak\Terlalu Masak (70).jpg,Terlalu_Masak,valid
+training\dataset\Masak\Masak (363).jpg,Masak,valid
+training\dataset\bukan_sawit\fruit_orange_002.jpeg,bukan_sawit,valid
+training\dataset\Belum_Masak\Belum Masak (151).JPG,Belum_Masak,valid
+training\dataset\bukan_sawit\nat_motorbike_018.jpg,bukan_sawit,valid
+training\dataset\Masak\Masak (220).jpg,Masak,valid
+training\dataset\Masak\Masak (517).jpg,Masak,valid
+training\dataset\Belum_Masak\Belum Masak (404).jpg,Belum_Masak,valid
+training\dataset\bukan_sawit\fruit_garlic_001.jpg,bukan_sawit,valid
+training\dataset\Masak\Masak (477).jpg,Masak,valid
+training\dataset\Belum_Masak\Belum Masak (249).jpg,Belum_Masak,valid
+training\dataset\Terlalu_Masak\Terlalu Masak (229).jpg,Terlalu_Masak,valid
+training\dataset\Belum_Masak\Belum Masak (179).jpg,Belum_Masak,valid
+training\dataset\Terlalu_Masak\Terlalu Masak (247).jpg,Terlalu_Masak,valid
+training\dataset\Terlalu_Masak\Terlalu Masak (417).jpg,Terlalu_Masak,valid
+training\dataset\Masak\Masak (298).jpg,Masak,valid
+training\dataset\bukan_sawit\fruit_peas_001.jpg,bukan_sawit,valid
+training\dataset\Terlalu_Masak\Terlalu Masak (434).jpg,Terlalu_Masak,valid
+training\dataset\Masak\Masak (120).jpg,Masak,valid
+training\dataset\Masak\Masak (444).jpg,Masak,valid
+training\dataset\Terlalu_Masak\Terlalu Masak (195).jpg,Terlalu_Masak,valid
+training\dataset\Masak\Masak (22).jpg,Masak,valid
+training\dataset\bukan_sawit\fruit_grapes_001.jpg,bukan_sawit,valid
+training\dataset\Terlalu_Masak\Terlalu Masak (187).jpg,Terlalu_Masak,valid
+training\dataset\Masak\Masak (388).jpg,Masak,valid
+training\dataset\bukan_sawit\nat_dog_038.jpg,bukan_sawit,valid
+training\dataset\Masak\Masak (461).jpg,Masak,valid
+training\dataset\Belum_Masak\Belum Masak (111).jpg,Belum_Masak,valid
+training\dataset\Masak\Masak (232).jpg,Masak,valid
+training\dataset\bukan_sawit\nat_motorbike_025.jpg,bukan_sawit,valid
+training\dataset\bukan_sawit\nat_dog_041.jpg,bukan_sawit,valid
+training\dataset\Belum_Masak\Belum Masak (65).jpg,Belum_Masak,valid
+training\dataset\bukan_sawit\nat_motorbike_040.jpg,bukan_sawit,valid
+training\dataset\Masak\Masak (377).jpg,Masak,valid
+training\dataset\bukan_sawit\nat_flower_006.jpg,bukan_sawit,valid
+training\dataset\Terlalu_Masak\Terlalu Masak (94).jpg,Terlalu_Masak,valid
+training\dataset\Terlalu_Masak\Terlalu Masak (65).jpg,Terlalu_Masak,valid
+training\dataset\Belum_Masak\Belum Masak (363).jpg,Belum_Masak,valid
+training\dataset\Belum_Masak\Belum Masak (341).jpg,Belum_Masak,valid
+training\dataset\Terlalu_Masak\Terlalu Masak (253).jpg,Terlalu_Masak,valid
+training\dataset\Belum_Masak\Belum Masak (280).jpg,Belum_Masak,valid
+training\dataset\Terlalu_Masak\Terlalu Masak (245).jpg,Terlalu_Masak,valid
+training\dataset\Masak\Masak (107).jpg,Masak,valid
+training\dataset\Terlalu_Masak\Terlalu Masak (61).jpg,Terlalu_Masak,valid
+training\dataset\Terlalu_Masak\Terlalu Masak (33).jpg,Terlalu_Masak,valid
+training\dataset\bukan_sawit\nat_car_037.jpg,bukan_sawit,valid
+training\dataset\Terlalu_Masak\Terlalu Masak (376).jpg,Terlalu_Masak,valid
+training\dataset\Belum_Masak\Belum Masak (191).JPG,Belum_Masak,valid
+training\dataset\Terlalu_Masak\Terlalu Masak (290).jpg,Terlalu_Masak,valid
+training\dataset\bukan_sawit\fruit_capsicum_002.jpg,bukan_sawit,valid
+training\dataset\Masak\Masak (70).jpg,Masak,valid
+training\dataset\bukan_sawit\fruit_mango_001.jpg,bukan_sawit,valid
+training\dataset\bukan_sawit\nat_flower_022.jpg,bukan_sawit,valid
+training\dataset\Terlalu_Masak\Terlalu Masak (193).jpg,Terlalu_Masak,valid
+training\dataset\bukan_sawit\nat_flower_021.jpg,bukan_sawit,valid
+training\dataset\Terlalu_Masak\Terlalu Masak (263).jpg,Terlalu_Masak,valid
+training\dataset\Masak\Masak (450).jpg,Masak,valid
+training\dataset\Masak\Masak (170).jpg,Masak,valid
+training\dataset\Terlalu_Masak\Terlalu Masak (256).jpg,Terlalu_Masak,valid
+training\dataset\Terlalu_Masak\Terlalu Masak (477).jpg,Terlalu_Masak,valid
+training\dataset\Terlalu_Masak\Terlalu Masak (228).jpg,Terlalu_Masak,valid
+training\dataset\Belum_Masak\Belum Masak (365).jpg,Belum_Masak,valid
+training\dataset\Terlalu_Masak\Terlalu Masak (211).jpg,Terlalu_Masak,valid
+training\dataset\Masak\Masak (368).jpg,Masak,valid
+training\dataset\Belum_Masak\Belum Masak (316).jpg,Belum_Masak,valid
+training\dataset\Belum_Masak\Belum Masak (397).jpg,Belum_Masak,valid
+training\dataset\bukan_sawit\nat_motorbike_003.jpg,bukan_sawit,valid
+training\dataset\bukan_sawit\nat_airplane_005.jpg,bukan_sawit,valid
+training\dataset\Belum_Masak\Belum Masak (8).jpg,Belum_Masak,valid
+training\dataset\bukan_sawit\nat_flower_004.jpg,bukan_sawit,valid
+training\dataset\Masak\Masak (271).JPG,Masak,valid
+training\dataset\Terlalu_Masak\Terlalu Masak (251).jpg,Terlalu_Masak,valid
+training\dataset\Belum_Masak\Belum Masak (454).jpg,Belum_Masak,valid
+training\dataset\bukan_sawit\fruit_banana_001.jpg,bukan_sawit,valid
+training\dataset\bukan_sawit\nat_cat_052.jpg,bukan_sawit,valid
+training\dataset\Belum_Masak\Belum Masak (22).jpg,Belum_Masak,valid
+training\dataset\Masak\Masak (475).jpg,Masak,valid
+training\dataset\Terlalu_Masak\Terlalu Masak (284).jpg,Terlalu_Masak,valid
+training\dataset\Masak\Masak (202).jpg,Masak,valid
+training\dataset\Masak\Masak (92).jpg,Masak,valid
+training\dataset\Belum_Masak\Belum Masak (92).jpg,Belum_Masak,valid
+training\dataset\Masak\Masak (483).jpg,Masak,valid
+training\dataset\bukan_sawit\nat_car_045.jpg,bukan_sawit,valid
+training\dataset\Terlalu_Masak\Terlalu Masak (382).jpg,Terlalu_Masak,valid
+training\dataset\Belum_Masak\Belum Masak (128).jpg,Belum_Masak,valid
+training\dataset\Terlalu_Masak\Terlalu Masak (421).jpg,Terlalu_Masak,valid
+training\dataset\Belum_Masak\Belum Masak (333).jpg,Belum_Masak,valid
+training\dataset\Masak\Masak (35).jpg,Masak,valid
+training\dataset\Terlalu_Masak\Terlalu Masak (392).jpg,Terlalu_Masak,valid
+training\dataset\bukan_sawit\nat_cat_036.jpg,bukan_sawit,valid
+training\dataset\Terlalu_Masak\Terlalu Masak (487).jpg,Terlalu_Masak,valid
+training\dataset\Terlalu_Masak\Terlalu Masak (252).jpg,Terlalu_Masak,valid
+training\dataset\Masak\Masak (211).jpg,Masak,valid
+training\dataset\bukan_sawit\nat_car_025.jpg,bukan_sawit,valid
+training\dataset\Belum_Masak\Belum Masak (85).jpg,Belum_Masak,valid
+training\dataset\Terlalu_Masak\Terlalu Masak (309).jpg,Terlalu_Masak,valid
+training\dataset\Terlalu_Masak\Terlalu Masak (397).jpg,Terlalu_Masak,valid
+training\dataset\Masak\Masak (82).jpg,Masak,valid
+training\dataset\bukan_sawit\nat_cat_009.jpg,bukan_sawit,valid
+training\dataset\Masak\Masak (267).jpg,Masak,valid
+training\dataset\Masak\Masak (279).jpg,Masak,valid
+training\dataset\Belum_Masak\Belum Masak (423).jpg,Belum_Masak,valid
+training\dataset\Masak\Masak (270).jpg,Masak,valid
+training\dataset\Belum_Masak\Belum Masak (148).JPG,Belum_Masak,valid
+training\dataset\Belum_Masak\Belum Masak (383).jpg,Belum_Masak,valid
+training\dataset\bukan_sawit\fruit_kiwi_002.jpg,bukan_sawit,valid
+training\dataset\bukan_sawit\nat_person_004.jpg,bukan_sawit,valid
+training\dataset\bukan_sawit\nat_cat_042.jpg,bukan_sawit,valid
+training\dataset\Belum_Masak\Belum Masak (235).jpg,Belum_Masak,valid
+training\dataset\Belum_Masak\Belum Masak (402).jpg,Belum_Masak,valid
+training\dataset\Terlalu_Masak\Terlalu Masak (137).jpg,Terlalu_Masak,valid
+training\dataset\Belum_Masak\Belum Masak (56).jpg,Belum_Masak,valid
+training\dataset\bukan_sawit\nat_cat_013.jpg,bukan_sawit,valid
+training\dataset\Terlalu_Masak\Terlalu Masak (345).jpg,Terlalu_Masak,valid
+training\dataset\Terlalu_Masak\Terlalu Masak (142).jpg,Terlalu_Masak,valid
+training\dataset\Terlalu_Masak\Terlalu Masak (441).jpg,Terlalu_Masak,valid
+training\dataset\Masak\Masak (281).jpg,Masak,valid
+training\dataset\Belum_Masak\Belum Masak (435).jpg,Belum_Masak,valid
+training\dataset\Masak\Masak (224).jpg,Masak,valid
+training\dataset\Terlalu_Masak\Terlalu Masak (321).jpg,Terlalu_Masak,valid
+training\dataset\bukan_sawit\nat_car_026.jpg,bukan_sawit,valid
+training\dataset\Terlalu_Masak\Terlalu Masak (64).jpg,Terlalu_Masak,valid
+training\dataset\Terlalu_Masak\Terlalu Masak (393).jpg,Terlalu_Masak,valid
+training\dataset\bukan_sawit\nat_dog_013.jpg,bukan_sawit,valid
+training\dataset\bukan_sawit\nat_flower_029.jpg,bukan_sawit,valid
+training\dataset\Masak\Masak (499).jpg,Masak,valid
+training\dataset\Masak\Masak (74).jpg,Masak,valid
+training\dataset\Terlalu_Masak\Terlalu Masak (472).jpg,Terlalu_Masak,valid
+training\dataset\Masak\Masak (73).jpg,Masak,valid
+training\dataset\Belum_Masak\Belum Masak (414).jpg,Belum_Masak,test
+training\dataset\Terlalu_Masak\Terlalu Masak (455).jpg,Terlalu_Masak,test
+training\dataset\Belum_Masak\Belum Masak (117).jpg,Belum_Masak,test
+training\dataset\bukan_sawit\nat_car_033.jpg,bukan_sawit,test
+training\dataset\Belum_Masak\Belum Masak (66).jpg,Belum_Masak,test
+training\dataset\bukan_sawit\nat_car_056.jpg,bukan_sawit,test
+training\dataset\Terlalu_Masak\Terlalu Masak (433).jpg,Terlalu_Masak,test
+training\dataset\bukan_sawit\nat_motorbike_001.jpg,bukan_sawit,test
+training\dataset\Masak\Masak (101).jpg,Masak,test
+training\dataset\Masak\Masak (143).jpg,Masak,test
+training\dataset\Masak\Masak (76).jpg,Masak,test
+training\dataset\bukan_sawit\nat_car_030.jpg,bukan_sawit,test
+training\dataset\Masak\Masak (295).jpg,Masak,test
+training\dataset\Masak\Masak (19).jpg,Masak,test
+training\dataset\bukan_sawit\nat_cat_011.jpg,bukan_sawit,test
+training\dataset\Masak\Masak (373).jpg,Masak,test
+training\dataset\Masak\Masak (94).jpg,Masak,test
+training\dataset\bukan_sawit\fruit_carrot_002.jpg,bukan_sawit,test
+training\dataset\Masak\Masak (397).jpg,Masak,test
+training\dataset\bukan_sawit\fruit_banana_002.jpg,bukan_sawit,test
+training\dataset\bukan_sawit\nat_cat_026.jpg,bukan_sawit,test
+training\dataset\Masak\Masak (336).jpg,Masak,test
+training\dataset\Masak\Masak (79).jpg,Masak,test
+training\dataset\bukan_sawit\nat_airplane_050.jpg,bukan_sawit,test
+training\dataset\Terlalu_Masak\Terlalu Masak (351).jpg,Terlalu_Masak,test
+training\dataset\Masak\Masak (151).jpg,Masak,test
+training\dataset\Belum_Masak\Belum Masak (147).JPG,Belum_Masak,test
+training\dataset\Terlalu_Masak\Terlalu Masak (66).jpg,Terlalu_Masak,test
+training\dataset\Terlalu_Masak\Terlalu Masak (108).jpg,Terlalu_Masak,test
+training\dataset\Masak\Masak (16).jpg,Masak,test
+training\dataset\Belum_Masak\Belum Masak (342).jpg,Belum_Masak,test
+training\dataset\Belum_Masak\Belum Masak (163).jpg,Belum_Masak,test
+training\dataset\Belum_Masak\Belum Masak (57).jpg,Belum_Masak,test
+training\dataset\Belum_Masak\Belum Masak (284).jpg,Belum_Masak,test
+training\dataset\Terlalu_Masak\Terlalu Masak (192).jpg,Terlalu_Masak,test
+training\dataset\Terlalu_Masak\Terlalu Masak (92).jpg,Terlalu_Masak,test
+training\dataset\bukan_sawit\nat_motorbike_030.jpg,bukan_sawit,test
+training\dataset\Masak\Masak (329).jpg,Masak,test
+training\dataset\bukan_sawit\nat_person_017.jpg,bukan_sawit,test
+training\dataset\Terlalu_Masak\Terlalu Masak (481).jpg,Terlalu_Masak,test
+training\dataset\Masak\Masak (215).jpg,Masak,test
+training\dataset\Terlalu_Masak\Terlalu Masak (465).jpg,Terlalu_Masak,test
+training\dataset\bukan_sawit\nat_airplane_023.jpg,bukan_sawit,test
+training\dataset\Masak\Masak (41).jpg,Masak,test
+training\dataset\bukan_sawit\nat_airplane_015.jpg,bukan_sawit,test
+training\dataset\Masak\Masak (140).jpg,Masak,test
+training\dataset\Terlalu_Masak\Terlalu Masak (339).jpg,Terlalu_Masak,test
+training\dataset\Terlalu_Masak\Terlalu Masak (7).JPG,Terlalu_Masak,test
+training\dataset\Belum_Masak\Belum Masak (256).jpg,Belum_Masak,test
+training\dataset\Terlalu_Masak\Terlalu Masak (430).jpg,Terlalu_Masak,test
+training\dataset\Belum_Masak\Belum Masak (46).jpg,Belum_Masak,test
+training\dataset\Terlalu_Masak\Terlalu Masak (128).jpg,Terlalu_Masak,test
+training\dataset\Terlalu_Masak\Terlalu Masak (51).jpg,Terlalu_Masak,test
+training\dataset\Masak\Masak (229).jpg,Masak,test
+training\dataset\Terlalu_Masak\Terlalu Masak (210).jpg,Terlalu_Masak,test
+training\dataset\bukan_sawit\fruit_bell_pepper_001.jpg,bukan_sawit,test
+training\dataset\Terlalu_Masak\Terlalu Masak (453).jpg,Terlalu_Masak,test
+training\dataset\bukan_sawit\nat_dog_036.jpg,bukan_sawit,test
+training\dataset\Terlalu_Masak\Terlalu Masak (240).jpg,Terlalu_Masak,test
+training\dataset\Terlalu_Masak\Terlalu Masak (412).jpg,Terlalu_Masak,test
+training\dataset\Terlalu_Masak\Terlalu Masak (420).jpg,Terlalu_Masak,test
+training\dataset\Masak\Masak (86).jpg,Masak,test
+training\dataset\Terlalu_Masak\Terlalu Masak (179).jpg,Terlalu_Masak,test
+training\dataset\Masak\Masak (30).jpg,Masak,test
+training\dataset\Masak\Masak (264).jpg,Masak,test
+training\dataset\Masak\Masak (119).jpg,Masak,test
+training\dataset\Terlalu_Masak\Terlalu Masak (4).JPG,Terlalu_Masak,test
+training\dataset\Belum_Masak\Belum Masak (412).jpg,Belum_Masak,test
+training\dataset\Masak\Masak (460).jpg,Masak,test
+training\dataset\Masak\Masak (112).jpg,Masak,test
+training\dataset\Masak\Masak (98).jpg,Masak,test
+training\dataset\Masak\Masak (393).jpg,Masak,test
+training\dataset\Masak\Masak (56).jpg,Masak,test
+training\dataset\bukan_sawit\nat_person_019.jpg,bukan_sawit,test
+training\dataset\Terlalu_Masak\Terlalu Masak (366).jpg,Terlalu_Masak,test
+training\dataset\bukan_sawit\nat_motorbike_038.jpg,bukan_sawit,test
+training\dataset\bukan_sawit\nat_dog_056.jpg,bukan_sawit,test
+training\dataset\Masak\Masak (36).jpg,Masak,test
+training\dataset\Masak\Masak (364).jpg,Masak,test
+training\dataset\bukan_sawit\nat_flower_013.jpg,bukan_sawit,test
+training\dataset\Terlalu_Masak\Terlalu Masak (448).jpg,Terlalu_Masak,test
+training\dataset\bukan_sawit\nat_person_031.jpg,bukan_sawit,test
+training\dataset\bukan_sawit\nat_person_007.jpg,bukan_sawit,test
+training\dataset\Terlalu_Masak\Terlalu Masak (285).jpg,Terlalu_Masak,test
+training\dataset\Belum_Masak\Belum Masak (51).jpg,Belum_Masak,test
+training\dataset\Masak\Masak (273).jpg,Masak,test
+training\dataset\Belum_Masak\Belum Masak (311).jpg,Belum_Masak,test
+training\dataset\Belum_Masak\Belum Masak (318).jpg,Belum_Masak,test
+training\dataset\Belum_Masak\Belum Masak (245).jpg,Belum_Masak,test
+training\dataset\bukan_sawit\nat_flower_014.jpg,bukan_sawit,test
+training\dataset\Belum_Masak\Belum Masak (7).jpg,Belum_Masak,test
+training\dataset\Terlalu_Masak\Terlalu Masak (259).jpg,Terlalu_Masak,test
+training\dataset\Terlalu_Masak\Terlalu Masak (488).jpg,Terlalu_Masak,test
+training\dataset\Belum_Masak\Belum Masak (243).jpg,Belum_Masak,test
+training\dataset\Terlalu_Masak\Terlalu Masak (86).jpg,Terlalu_Masak,test
+training\dataset\bukan_sawit\nat_cat_019.jpg,bukan_sawit,test
+training\dataset\bukan_sawit\nat_car_054.jpg,bukan_sawit,test
+training\dataset\Belum_Masak\Belum Masak (268).jpg,Belum_Masak,test
+training\dataset\Masak\Masak (83).jpg,Masak,test
+training\dataset\Masak\Masak (357).jpg,Masak,test
+training\dataset\Terlalu_Masak\Terlalu Masak (461).jpg,Terlalu_Masak,test
+training\dataset\Terlalu_Masak\Terlalu Masak (181).jpg,Terlalu_Masak,test
+training\dataset\Belum_Masak\Belum Masak (110).jpg,Belum_Masak,test
+training\dataset\bukan_sawit\nat_dog_042.jpg,bukan_sawit,test
+training\dataset\Masak\Masak (173).jpg,Masak,test
+training\dataset\Belum_Masak\Belum Masak (310).jpg,Belum_Masak,test
+training\dataset\bukan_sawit\fruit_cauliflower_002.jpg,bukan_sawit,test
+training\dataset\Belum_Masak\Belum Masak (270).jpg,Belum_Masak,test
+training\dataset\Belum_Masak\Belum Masak (429).jpg,Belum_Masak,test
+training\dataset\bukan_sawit\nat_dog_018.jpg,bukan_sawit,test
+training\dataset\Terlalu_Masak\Terlalu Masak (424).jpg,Terlalu_Masak,test
+training\dataset\Terlalu_Masak\Terlalu Masak (110).jpg,Terlalu_Masak,test
+training\dataset\Terlalu_Masak\Terlalu Masak (50).jpg,Terlalu_Masak,test
+training\dataset\Masak\Masak (505).jpg,Masak,test
+training\dataset\Masak\Masak (282).jpg,Masak,test
+training\dataset\Belum_Masak\Belum Masak (118).jpg,Belum_Masak,test
+training\dataset\Belum_Masak\Belum Masak (422).jpg,Belum_Masak,test
+training\dataset\Terlalu_Masak\Terlalu Masak (426).jpg,Terlalu_Masak,test
+training\dataset\Terlalu_Masak\Terlalu Masak (273).jpg,Terlalu_Masak,test
+training\dataset\bukan_sawit\nat_person_049.jpg,bukan_sawit,test
+training\dataset\bukan_sawit\nat_flower_026.jpg,bukan_sawit,test
+training\dataset\bukan_sawit\nat_person_023.jpg,bukan_sawit,test
+training\dataset\bukan_sawit\nat_person_033.jpg,bukan_sawit,test
+training\dataset\bukan_sawit\nat_dog_037.jpg,bukan_sawit,test
+training\dataset\bukan_sawit\fruit_turnip_001.jpg,bukan_sawit,test
+training\dataset\Belum_Masak\Belum Masak (99).jpg,Belum_Masak,test
+training\dataset\Masak\Masak (494).jpg,Masak,test
+training\dataset\Masak\Masak (223).jpg,Masak,test
+training\dataset\Belum_Masak\Belum Masak (13).jpg,Belum_Masak,test
+training\dataset\bukan_sawit\nat_airplane_001.jpg,bukan_sawit,test
+training\dataset\Terlalu_Masak\Terlalu Masak (432).jpg,Terlalu_Masak,test
+training\dataset\Terlalu_Masak\Terlalu Masak (265).jpg,Terlalu_Masak,test
+training\dataset\Terlalu_Masak\Terlalu Masak (220).jpg,Terlalu_Masak,test
+training\dataset\Terlalu_Masak\Terlalu Masak (180).jpg,Terlalu_Masak,test
+training\dataset\Terlalu_Masak\Terlalu Masak (346).jpg,Terlalu_Masak,test
+training\dataset\bukan_sawit\nat_airplane_040.jpg,bukan_sawit,test
+training\dataset\Terlalu_Masak\Terlalu Masak (322).jpg,Terlalu_Masak,test
+training\dataset\Terlalu_Masak\Terlalu Masak (335).jpg,Terlalu_Masak,test
+training\dataset\Masak\Masak (331).jpg,Masak,test
+training\dataset\Masak\Masak (320).jpg,Masak,test
+training\dataset\Masak\Masak (337).jpg,Masak,test
+training\dataset\Terlalu_Masak\Terlalu Masak (486).jpg,Terlalu_Masak,test
+training\dataset\bukan_sawit\nat_motorbike_019.jpg,bukan_sawit,test
+training\dataset\Belum_Masak\Belum Masak (286).jpg,Belum_Masak,test
+training\dataset\Terlalu_Masak\Terlalu Masak (102).jpg,Terlalu_Masak,test
+training\dataset\bukan_sawit\nat_airplane_045.jpg,bukan_sawit,test
+training\dataset\Belum_Masak\Belum Masak (64).jpg,Belum_Masak,test
+training\dataset\Belum_Masak\Belum Masak (96).jpg,Belum_Masak,test
+training\dataset\Masak\Masak (358).jpg,Masak,test
+training\dataset\Masak\Masak (367).jpg,Masak,test
+training\dataset\Belum_Masak\Belum Masak (77).jpg,Belum_Masak,test
+training\dataset\bukan_sawit\nat_dog_043.jpg,bukan_sawit,test
+training\dataset\Terlalu_Masak\Terlalu Masak (149).jpg,Terlalu_Masak,test
+training\dataset\Belum_Masak\Belum Masak (330).jpg,Belum_Masak,test
+training\dataset\Masak\Masak (514).jpg,Masak,test
+training\dataset\bukan_sawit\nat_cat_049.jpg,bukan_sawit,test
+training\dataset\Belum_Masak\Belum Masak (146).JPG,Belum_Masak,test
+training\dataset\Masak\Masak (503).jpg,Masak,test
+training\dataset\bukan_sawit\nat_person_040.jpg,bukan_sawit,test
+training\dataset\Belum_Masak\Belum Masak (189).jpg,Belum_Masak,test
+training\dataset\Terlalu_Masak\Terlalu Masak (254).jpg,Terlalu_Masak,test
+training\dataset\Belum_Masak\Belum Masak (345).jpg,Belum_Masak,test
+training\dataset\bukan_sawit\nat_person_043.jpg,bukan_sawit,test
+training\dataset\Terlalu_Masak\Terlalu Masak (416).jpg,Terlalu_Masak,test
+training\dataset\Belum_Masak\Belum Masak (337).jpg,Belum_Masak,test
+training\dataset\Belum_Masak\Belum Masak (220).jpg,Belum_Masak,test
+training\dataset\bukan_sawit\nat_airplane_038.jpg,bukan_sawit,test
+training\dataset\Belum_Masak\Belum Masak (269).jpg,Belum_Masak,test
+training\dataset\Masak\Masak (192).jpg,Masak,test
+training\dataset\Terlalu_Masak\Terlalu Masak (280).jpg,Terlalu_Masak,test
+training\dataset\Belum_Masak\Belum Masak (293).jpg,Belum_Masak,test
+training\dataset\Masak\Masak (297).jpg,Masak,test
+training\dataset\bukan_sawit\nat_dog_015.jpg,bukan_sawit,test
+training\dataset\Terlalu_Masak\Terlalu Masak (313).jpg,Terlalu_Masak,test
+training\dataset\bukan_sawit\fruit_capsicum_001.jpg,bukan_sawit,test
+training\dataset\Terlalu_Masak\Terlalu Masak (305).jpg,Terlalu_Masak,test
+training\dataset\bukan_sawit\nat_airplane_043.jpg,bukan_sawit,test
+training\dataset\Terlalu_Masak\Terlalu Masak (62).jpg,Terlalu_Masak,test
+training\dataset\Terlalu_Masak\Terlalu Masak (101).jpg,Terlalu_Masak,test
+training\dataset\Terlalu_Masak\Terlalu Masak (291).jpg,Terlalu_Masak,test
+training\dataset\bukan_sawit\nat_cat_025.jpg,bukan_sawit,test
+training\dataset\Belum_Masak\Belum Masak (138).JPG,Belum_Masak,test
+training\dataset\Masak\Masak (345).jpg,Masak,test
+training\dataset\Belum_Masak\Belum Masak (157).JPG,Belum_Masak,test
+training\dataset\Terlalu_Masak\Terlalu Masak (150).jpg,Terlalu_Masak,test
+training\dataset\Belum_Masak\Belum Masak (350).jpg,Belum_Masak,test
+training\dataset\Terlalu_Masak\Terlalu Masak (447).jpg,Terlalu_Masak,test
+training\dataset\Belum_Masak\Belum Masak (295).jpg,Belum_Masak,test
+training\dataset\Belum_Masak\Belum Masak (443).jpg,Belum_Masak,test
+training\dataset\Masak\Masak (306).JPG,Masak,test
+training\dataset\Masak\Masak (11).jpg,Masak,test
+training\dataset\Belum_Masak\Belum Masak (188).jpg,Belum_Masak,test
+training\dataset\Terlalu_Masak\Terlalu Masak (155).jpg,Terlalu_Masak,test
+training\dataset\Belum_Masak\Belum Masak (408).jpg,Belum_Masak,test
+training\dataset\bukan_sawit\nat_person_032.jpg,bukan_sawit,test
+training\dataset\Masak\Masak (521).jpg,Masak,test
+training\dataset\Terlalu_Masak\Terlalu Masak (429).jpg,Terlalu_Masak,test
+training\dataset\Belum_Masak\Belum Masak (426).jpg,Belum_Masak,test
+training\dataset\bukan_sawit\nat_flower_050.jpg,bukan_sawit,test
+training\dataset\Belum_Masak\Belum Masak (244).jpg,Belum_Masak,test
+training\dataset\Belum_Masak\Belum Masak (326).jpg,Belum_Masak,test
+training\dataset\bukan_sawit\nat_flower_039.jpg,bukan_sawit,test
+training\dataset\bukan_sawit\nat_motorbike_049.jpg,bukan_sawit,test
+training\dataset\bukan_sawit\nat_airplane_014.jpg,bukan_sawit,test
+training\dataset\Belum_Masak\Belum Masak (381).jpg,Belum_Masak,test
+training\dataset\Belum_Masak\Belum Masak (372).jpg,Belum_Masak,test
+training\dataset\Masak\Masak (476).jpg,Masak,test
+training\dataset\bukan_sawit\nat_flower_030.jpg,bukan_sawit,test
+training\dataset\Terlalu_Masak\Terlalu Masak (111).jpg,Terlalu_Masak,test
+training\dataset\bukan_sawit\nat_person_042.jpg,bukan_sawit,test
+training\dataset\Terlalu_Masak\Terlalu Masak (490).jpg,Terlalu_Masak,test
+training\dataset\Masak\Masak (487).jpg,Masak,test
+training\dataset\Masak\Masak (504).jpg,Masak,test
+training\dataset\bukan_sawit\nat_flower_016.jpg,bukan_sawit,test
+training\dataset\Belum_Masak\Belum Masak (10).jpg,Belum_Masak,test
+training\dataset\Belum_Masak\Belum Masak (332).jpg,Belum_Masak,test
+training\dataset\bukan_sawit\fruit_soy_beans_001.jpg,bukan_sawit,test
+training\dataset\bukan_sawit\nat_car_032.jpg,bukan_sawit,test
+training\dataset\Masak\Masak (225).jpg,Masak,test
+training\dataset\bukan_sawit\nat_cat_024.jpg,bukan_sawit,test
+training\dataset\Terlalu_Masak\Terlalu Masak (56).jpg,Terlalu_Masak,test
+training\dataset\Terlalu_Masak\Terlalu Masak (373).jpg,Terlalu_Masak,test
+training\dataset\Masak\Masak (109).jpg,Masak,test
+training\dataset\Masak\Masak (385).jpg,Masak,test
+training\dataset\bukan_sawit\nat_motorbike_015.jpg,bukan_sawit,test
+training\dataset\bukan_sawit\nat_person_025.jpg,bukan_sawit,test
+training\dataset\Belum_Masak\Belum Masak (195).jpg,Belum_Masak,test
+training\dataset\bukan_sawit\fruit_chilli_pepper_001.jpg,bukan_sawit,test
+training\dataset\Masak\Masak (311).jpg,Masak,test
+training\dataset\bukan_sawit\nat_cat_053.jpg,bukan_sawit,test
+training\dataset\Belum_Masak\Belum Masak (325).jpg,Belum_Masak,test
+training\dataset\Belum_Masak\Belum Masak (83).jpg,Belum_Masak,test
+training\dataset\Masak\Masak (319).jpg,Masak,test
+training\dataset\Masak\Masak (511).jpg,Masak,test
+training\dataset\Belum_Masak\Belum Masak (216).jpg,Belum_Masak,test
+training\dataset\bukan_sawit\nat_car_055.jpg,bukan_sawit,test
+training\dataset\Masak\Masak (144).jpg,Masak,test
+training\dataset\Belum_Masak\Belum Masak (135).JPG,Belum_Masak,test
+training\dataset\Belum_Masak\Belum Masak (456).jpg,Belum_Masak,test
+training\dataset\Masak\Masak (85).jpg,Masak,test
+training\dataset\bukan_sawit\nat_flower_046.jpg,bukan_sawit,test
+training\dataset\Belum_Masak\Belum Masak (37).jpg,Belum_Masak,test
+training\dataset\bukan_sawit\nat_airplane_024.jpg,bukan_sawit,test
+training\dataset\Masak\Masak (374).jpg,Masak,test
+training\dataset\Terlalu_Masak\Terlalu Masak (188).jpg,Terlalu_Masak,test
+training\dataset\Belum_Masak\Belum Masak (9).jpg,Belum_Masak,test
+training\dataset\Belum_Masak\Belum Masak (452).jpg,Belum_Masak,test
+training\dataset\Masak\Masak (458).jpg,Masak,test
+training\dataset\Belum_Masak\Belum Masak (395).jpg,Belum_Masak,test
+training\dataset\bukan_sawit\nat_dog_007.jpg,bukan_sawit,test
+training\dataset\Masak\Masak (392).jpg,Masak,test
+training\dataset\Belum_Masak\Belum Masak (375).jpg,Belum_Masak,test
+training\dataset\Masak\Masak (46).jpg,Masak,test
+training\dataset\Terlalu_Masak\Terlalu Masak (336).jpg,Terlalu_Masak,test
+training\dataset\Belum_Masak\Belum Masak (142).JPG,Belum_Masak,test
+training\dataset\bukan_sawit\nat_cat_041.jpg,bukan_sawit,test
+training\dataset\Terlalu_Masak\Terlalu Masak (438).jpg,Terlalu_Masak,test
+training\dataset\Masak\Masak (219).jpg,Masak,test
+training\dataset\Belum_Masak\Belum Masak (434).jpg,Belum_Masak,test
+training\dataset\Belum_Masak\Belum Masak (251).jpg,Belum_Masak,test
+training\dataset\Masak\Masak (381).jpg,Masak,test
+training\dataset\Belum_Masak\Belum Masak (143).JPG,Belum_Masak,test
+training\dataset\Terlalu_Masak\Terlalu Masak (395).jpg,Terlalu_Masak,test
+training\dataset\Masak\Masak (77).jpg,Masak,test
+training\dataset\Terlalu_Masak\Terlalu Masak (450).jpg,Terlalu_Masak,test
+training\dataset\bukan_sawit\nat_cat_003.jpg,bukan_sawit,test
+training\dataset\Terlalu_Masak\Terlalu Masak (266).jpg,Terlalu_Masak,test
+training\dataset\Terlalu_Masak\Terlalu Masak (379).jpg,Terlalu_Masak,test
+training\dataset\Belum_Masak\Belum Masak (24).jpg,Belum_Masak,test
+training\dataset\Masak\Masak (488).jpg,Masak,test
+training\dataset\Terlalu_Masak\Terlalu Masak (419).jpg,Terlalu_Masak,test
+training\dataset\Terlalu_Masak\Terlalu Masak (217).jpg,Terlalu_Masak,test
+training\dataset\bukan_sawit\nat_car_036.jpg,bukan_sawit,test
+training\dataset\Masak\Masak (301).JPG,Masak,test
+training\dataset\bukan_sawit\nat_airplane_003.jpg,bukan_sawit,test
+training\dataset\Belum_Masak\Belum Masak (144).JPG,Belum_Masak,test

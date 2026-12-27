@@ -1,0 +1,1085 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+    <meta name="theme-color" content="#08130f">
+    <title>PalmAI — Palm Oil Intelligence</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=JetBrains+Mono:wght@400;600;700&family=Manrope:wght@500;600;700;800&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<aside class="sidebar">
+    <a class="brand" href="#" data-go="dashboard">
+        <b>P</b>
+        <span>
+            Palm<em>AI</em>
+            <small>PALM OIL INTELLIGENCE</small>
+        </span>
+    </a>
+
+    <div class="nav-label">WORKSPACE</div>
+
+    <button class="nav active" data-view="dashboard" title="Dashboard">
+        <span class="nav-icon">▦</span> Dashboard
+    </button>
+
+    <button class="nav" data-view="classification" title="Klasifikasi Sawit">
+        <span class="nav-icon">⌁</span> Klasifikasi
+    </button>
+
+    <button class="nav" data-view="visionlab" title="Vision Lab Sawit">
+        <span class="nav-icon">◎</span> Vision Lab
+    </button>
+
+    <div class="side-bottom">
+        <i id="engineDot"></i>
+        <span>
+            <b>AI Engine</b>
+            <small id="engine">Menghubungkan...</small>
+        </span>
+    </div>
+</aside>
+
+<main>
+
+<header>
+    <span>Workspace / <b id="crumb">Dashboard</b></span>
+    <span class="live"><i></i> LOCAL SYSTEM</span>
+</header>
+
+<!-- ════════════════════════════════════════════ -->
+<!-- DASHBOARD                                    -->
+<!-- ════════════════════════════════════════════ -->
+<section id="dashboard" class="view active">
+
+    <div class="hero">
+        <div class="hero-copy">
+            <label>PALM OIL INTELLIGENCE PLATFORM</label>
+
+            <h1>
+                Kenali kematangan.<br>
+                <em>Lebih cerdas.</em>
+            </h1>
+
+            <p>
+                Sistem klasifikasi tingkat kematangan buah kelapa sawit
+                berbasis pengolahan citra dan deep learning.
+            </p>
+
+            <button class="primary" data-go="classification">
+                Mulai klasifikasi ↗
+            </button>
+        </div>
+
+        <div class="hero-logo">
+            <span>PALM</span>
+            <b>AI</b>
+            <small>VISION SYSTEM</small>
+        </div>
+    </div>
+
+    <div class="section-title">
+        <div>
+            <label>OVERVIEW</label>
+            <h2>Model performance</h2>
+        </div>
+        <small>Hasil pengujian pada data test</small>
+    </div>
+
+    <div class="metrics">
+        <article>
+            <label>Accuracy</label>
+            <strong>95.65<small>%</small></strong>
+            <small>Ketepatan klasifikasi</small>
+        </article>
+
+        <article>
+            <label>F1-Score</label>
+            <strong>95.65<small>%</small></strong>
+            <small>Macro average</small>
+        </article>
+
+        <article>
+            <label>Precision</label>
+            <strong>95.78<small>%</small></strong>
+            <small>Macro average</small>
+        </article>
+
+        <article>
+            <label>ROC-AUC</label>
+            <strong>99.59<small>%</small></strong>
+            <small>Macro average</small>
+        </article>
+    </div>
+
+    <div class="panels">
+
+        <article class="panel">
+            <label>CLASSIFICATION</label>
+            <h3>Tiga kategori kematangan</h3>
+
+            <div class="class-row">
+                <b class="number">01</b>
+                <span>
+                    <b>Belum Masak</b>
+                    <small>
+                        Buah belum mencapai tingkat kematangan optimal.
+                    </small>
+                </span>
+            </div>
+
+            <div class="class-row">
+                <b class="number yellow">02</b>
+                <span>
+                    <b>Masak</b>
+                    <small>
+                        Buah berada pada tingkat kematangan yang diharapkan.
+                    </small>
+                </span>
+            </div>
+
+            <div class="class-row">
+                <b class="number orange">03</b>
+                <span>
+                    <b>Terlalu Masak</b>
+                    <small>
+                        Buah telah melewati tingkat kematangan optimal.
+                    </small>
+                </span>
+            </div>
+        </article>
+
+        <article class="panel">
+            <label>MODEL ARCHITECTURE</label>
+            <h3>Dual-branch feature fusion</h3>
+
+            <p>
+                Model menggabungkan informasi citra RGB dan fitur frekuensi
+                hasil transformasi Haar Discrete Wavelet Transform.
+            </p>
+
+            <div class="pipeline">
+                <span>RGB Image</span>
+                <b>→</b>
+                <span>Haar DWT</span>
+                <b>→</b>
+                <strong>Feature Fusion</strong>
+            </div>
+
+            <small class="method">
+                ● Haar DWT + EfficientNet-B0
+            </small>
+        </article>
+
+    </div>
+</section>
+
+<!-- ════════════════════════════════════════════ -->
+<!-- CLASSIFICATION (BACKEND FASTAPI)             -->
+<!-- ════════════════════════════════════════════ -->
+<section id="classification" class="view">
+
+    <label>AI IMAGE ANALYSIS</label>
+
+    <h1>
+        Klasifikasi <em>buah sawit.</em>
+    </h1>
+
+    <p class="intro">
+        Unggah citra tandan buah kelapa sawit untuk mengetahui
+        kategori tingkat kematangannya.
+    </p>
+
+    <div class="class-layout">
+
+        <!-- INPUT -->
+        <article class="panel">
+
+            <div class="panel-head">
+                <div>
+                    <label>INPUT IMAGE</label>
+                    <h3>Unggah gambar</h3>
+                </div>
+                <small>JPG / PNG</small>
+            </div>
+
+            <label class="drop" id="drop" for="file">
+
+                <input
+                    type="file"
+                    id="file"
+                    accept="image/jpeg,image/png"
+                >
+
+                <b>＋</b>
+                <strong>Letakkan gambar di sini</strong>
+                <span>atau klik untuk memilih file</span>
+                <small>
+                    Format JPG, JPEG, PNG · Maksimal 10 MB
+                </small>
+
+            </label>
+
+            <div id="preview" class="preview hidden">
+                <img id="photo" alt="Preview gambar">
+
+                <div>
+                    <b id="filename"></b>
+                    <button id="remove" type="button">Hapus</button>
+                </div>
+            </div>
+
+            <button
+                id="predict"
+                class="primary wide"
+                type="button"
+                disabled
+            >
+                Analisis gambar ↗
+            </button>
+
+            <p class="helper">
+                Validasi otomatis aktif: gambar non-sawit (<em>Bukan Sawit</em>)
+                otomatis ditolak sebelum hasil klasifikasi 3 kelas kematangan TBS ditampilkan.
+            </p>
+
+        </article>
+
+        <!-- RESULT -->
+        <article class="panel">
+
+            <div class="panel-head">
+                <div>
+                    <label>ANALYSIS RESULT</label>
+                    <h3>Hasil prediksi</h3>
+                </div>
+                <small class="ready">● READY</small>
+            </div>
+
+            <div id="empty" class="empty">
+                <b>⌁</b>
+                <strong>Belum ada hasil analisis</strong>
+                <p>
+                    Unggah gambar terlebih dahulu, lalu jalankan
+                    analisis untuk melihat hasil klasifikasi.
+                </p>
+            </div>
+
+            <div id="loading" class="empty hidden">
+                <div class="spinner"></div>
+                <strong>Sedang menganalisis gambar</strong>
+                <p>Mohon tunggu sebentar.</p>
+            </div>
+
+            <div id="result" class="hidden">
+
+                <label>PREDICTED CLASS</label>
+
+                <h2 id="predicted"></h2>
+
+                <div class="conf">
+                    <span>Tingkat keyakinan</span>
+                    <b id="confidence"></b>
+                </div>
+
+                <div class="track">
+                    <i id="confbar"></i>
+                </div>
+
+                <h4>Probabilitas setiap kelas</h4>
+
+                <div id="probs"></div>
+
+                <p class="note">
+                    Hasil merupakan prediksi model berdasarkan
+                    citra yang diunggah, bukan pengganti pemeriksaan langsung.
+                </p>
+
+            </div>
+
+            <div id="error" class="error hidden"></div>
+
+        </article>
+
+    </div>
+</section>
+
+<!-- ════════════════════════════════════════════ -->
+<!-- VISION LAB: ANALISIS CITRA KELAPA SAWIT      -->
+<!-- ════════════════════════════════════════════ -->
+<section id="visionlab" class="view">
+
+    <label>PALM OIL COMPUTER VISION LAB</label>
+
+    <h1>
+        Analisis <em>citra sawit.</em>
+    </h1>
+
+    <p class="intro">
+        Visualisasi interaktif pengolahan citra tandan buah kelapa sawit (TBS) menggunakan
+        CLAHE, Sobel edge detection, DWT, SVD, serta simulasi fitur CNN dan Vision Transformer.
+    </p>
+
+    <!-- Catatan -->
+    <div class="lab-note">
+        <span class="lab-note-icon">i</span>
+        <div>
+            <strong>Mode Eksplorasi Visual:</strong>
+            Halaman ini melakukan <strong>analisis visual citra di browser</strong> (kontras, gradien, segmentasi zona warna,
+            dan dekomposisi frekuensi) untuk memahami cara kerja fitur model. Untuk prediksi resmi kematangan buah sawit
+            dari model <strong>Haar DWT + EfficientNet-B0</strong>, gunakan menu <strong>Klasifikasi</strong>.
+        </div>
+    </div>
+
+    <!-- Upload + Parameter -->
+    <div class="lab-grid-2">
+        <article class="panel">
+            <div class="panel-head">
+                <div>
+                    <label>INPUT IMAGE</label>
+                    <h3>Unggah citra tandan sawit</h3>
+                </div>
+                <small>JPG / PNG</small>
+            </div>
+
+            <label class="drop lab-drop" id="palmDrop" for="palmInput">
+                <input type="file" id="palmInput" accept="image/jpeg,image/png,image/bmp">
+                <b>＋</b>
+                <strong>Letakkan gambar sawit di sini</strong>
+                <span>atau klik untuk memilih file</span>
+                <small>Foto Tandan Buah Segar (TBS) · JPG, PNG, BMP</small>
+            </label>
+
+            <button class="btn-secondary wide" type="button" id="palmDemoBtn">
+                Pakai Citra Sawit Demo Sintetis
+            </button>
+        </article>
+
+        <article class="panel">
+            <div class="panel-head">
+                <div>
+                    <label>PARAMETERS</label>
+                    <h3>Parameter analisis visual</h3>
+                </div>
+                <small class="ready">● REALTIME</small>
+            </div>
+
+            <div class="lab-ctrl-row">
+                <label for="palmThresh">Threshold Tepi</label>
+                <input type="range" id="palmThresh" min="10" max="150" value="40">
+                <span class="lab-val" id="ptvl">40</span>
+            </div>
+
+            <div class="lab-ctrl-row">
+                <label for="palmSens">Sensitivitas</label>
+                <input type="range" id="palmSens" min="1" max="10" value="5">
+                <span class="lab-val" id="psvl">5</span>
+            </div>
+
+            <div class="lab-ctrl-row">
+                <label for="palmBlur">Kernel Blur</label>
+                <input type="range" id="palmBlur" min="1" max="9" value="3" step="2">
+                <span class="lab-val" id="pbvl">3×3</span>
+            </div>
+
+            <div class="lab-btn-row">
+                <button class="primary lab-btn-action" type="button" id="palmAnalyzeBtn">Analisis Ulang ↗</button>
+                <button class="btn-secondary" type="button" id="palmClearBtn">Bersihkan</button>
+            </div>
+
+            <p class="helper lab-helper">
+                Perubahan slider langsung memperbarui hasil CLAHE, deteksi tepi brondolan,
+                segmentasi area dominan, heatmap, dan diagram distribusi zona.
+            </p>
+        </article>
+    </div>
+
+    <!-- 5 Canvas Pipeline -->
+    <article class="panel lab-section">
+        <div class="panel-head">
+            <div>
+                <label>IMAGE PROCESSING PIPELINE</label>
+                <h3>Tahap pengolahan visual citra sawit</h3>
+            </div>
+            <small>5 TAHAP</small>
+        </div>
+
+        <div class="lab-grid-5">
+            <div class="lab-canvas-card">
+                <div class="lab-stage-label">01 Original (RGB)</div>
+                <div class="lab-canvas-wrap"><canvas id="pmOriginal"></canvas></div>
+            </div>
+            <div class="lab-canvas-card">
+                <div class="lab-stage-label">02 Grayscale + CLAHE</div>
+                <div class="lab-canvas-wrap"><canvas id="pmClahe"></canvas></div>
+            </div>
+            <div class="lab-canvas-card">
+                <div class="lab-stage-label">03 Edge Detection</div>
+                <div class="lab-canvas-wrap"><canvas id="pmEdge"></canvas></div>
+            </div>
+            <div class="lab-canvas-card">
+                <div class="lab-stage-label">04 Area Dominan</div>
+                <div class="lab-canvas-wrap"><canvas id="pmHighlight"></canvas></div>
+            </div>
+            <div class="lab-canvas-card">
+                <div class="lab-stage-label">05 Heatmap Overlay</div>
+                <div class="lab-canvas-wrap"><canvas id="pmHeatmap"></canvas></div>
+            </div>
+        </div>
+    </article>
+
+    <!-- Hasil Analisis & Statistik -->
+    <div class="lab-grid-2">
+        <article class="panel">
+            <div class="panel-head">
+                <div>
+                    <label>VISUAL REPORT</label>
+                    <h3>Hasil analisis visual</h3>
+                </div>
+                <small id="palmStatusBadge">MENUNGGU INPUT</small>
+            </div>
+            <div id="palmResult" class="lab-placeholder">
+                Unggah foto tandan buah sawit atau gunakan citra demo untuk memulai analisis.
+            </div>
+        </article>
+
+        <article class="panel">
+            <div class="panel-head">
+                <div>
+                    <label>PIXEL STATISTICS</label>
+                    <h3>Statistik piksel &amp; histogram</h3>
+                </div>
+                <small>0 – 255</small>
+            </div>
+            <div id="palmStat" class="lab-placeholder-sm">—</div>
+            <canvas id="palmHist" width="320" height="96" class="lab-hist-canvas"></canvas>
+        </article>
+    </div>
+
+    <!-- Persentase Area Kematangan -->
+    <article class="panel lab-section">
+        <div class="panel-head">
+            <div>
+                <label>COLOR &amp; ZONE SEGMENTATION</label>
+                <h3>Distribusi area kematangan (estimasi visual)</h3>
+            </div>
+            <small>RGB + EDGE</small>
+        </div>
+        <div id="pctSection" class="lab-pct-layout">
+            <div class="lab-placeholder lab-span-all">
+                Unggah gambar buah sawit untuk melihat distribusi persentase zona warna.
+            </div>
+        </div>
+    </article>
+
+    <!-- ══════════════════════════════════════════ -->
+    <!-- ALGORITMA: DWT · SVD · CNN · ViT           -->
+    <!-- ══════════════════════════════════════════ -->
+    <article class="panel lab-section">
+        <div class="panel-head">
+            <div>
+                <label>FEATURE &amp; DECOMPOSITION LAB</label>
+                <h3>Algoritma analisis citra sawit</h3>
+            </div>
+            <span class="lab-badge">DWT · SVD · CNN · ViT</span>
+        </div>
+
+        <div class="lab-tabs" id="algoTabs">
+            <button class="lab-tab active" data-algo="dwt" type="button">DWT</button>
+            <button class="lab-tab" data-algo="svd" type="button">SVD</button>
+            <button class="lab-tab" data-algo="cnn" type="button">CNN</button>
+            <button class="lab-tab" data-algo="vit" type="button">ViT</button>
+            <button class="lab-tab" data-algo="dwtsvd" type="button">DWT+SVD</button>
+            <button class="lab-tab" data-algo="dwtsvdcnn" type="button">DWT+SVD+CNN</button>
+            <button class="lab-tab" data-algo="allcombined" type="button">ALL COMBINED</button>
+        </div>
+
+        <!-- ── DWT ── -->
+        <div id="algo-dwt" class="algo-panel">
+            <div class="lab-grid-2">
+                <div>
+                    <h4 class="lab-algo-title">Discrete Wavelet Transform (DWT)</h4>
+                    <p class="lab-algo-desc">
+                        Inti dari cabang frekuensi pada <strong>PalmAI (Haar DWT + EfficientNet-B0)</strong>.
+                        DWT mendekomposisi citra tandan sawit menjadi sub-band frekuensi:
+                        LL (aproksimasi), LH (tepi horizontal), HL (tepi vertikal), dan HH (tekstur diagonal).
+                    </p>
+                    <div class="lab-formula">ψ(x) = Σ h[n]·√2·φ(2x-n) &nbsp;|&nbsp; φ(x) = Σ g[n]·√2·φ(2x-n)</div>
+
+                    <div class="lab-mini-grid">
+                        <div class="lab-info-box">
+                            <span class="lab-info-k">KEGUNAAN</span>
+                            <div>Ekstraksi fitur frekuensi<br>Reduksi noise cahaya<br>Multi-resolusi citra</div>
+                        </div>
+                        <div class="lab-info-box">
+                            <span class="lab-info-k">KELEBIHAN</span>
+                            <div>Preservasi tepi buah<br>Komputasi ringan<br>Tahan variasi tekstur</div>
+                        </div>
+                    </div>
+
+                    <div class="lab-info-box lab-mt">
+                        <span class="lab-info-k">APLIKASI PADA CITRA KELAPA SAWIT</span>
+                        <ul>
+                            <li><strong>LL</strong> → bentuk tandan dan distribusi warna buah global</li>
+                            <li><strong>LH / HL</strong> → batas antar brondolan &amp; duri tandan</li>
+                            <li><strong>HH</strong> → tekstur kulit buah &amp; noise pencahayaan kebun</li>
+                            <li>Digabung bersama cabang RGB untuk meningkatkan akurasi klasifikasi</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div>
+                    <div class="lab-stage-label">Visualisasi Dekomposisi DWT</div>
+                    <canvas id="dwtCanvas" width="512" height="532" class="lab-algo-canvas"></canvas>
+                    <div class="lab-btn-row">
+                        <button class="primary lab-btn-sm" type="button" id="runDwtBtn">Jalankan DWT</button>
+                        <button class="btn-secondary lab-btn-sm" type="button" id="resetDwtBtn">Reset</button>
+                        <select id="dwtWavelet" class="lab-select">
+                            <option value="haar">Haar</option>
+                            <option value="db2">Daubechies-2 (simulasi)</option>
+                        </select>
+                    </div>
+                    <pre id="dwtInfo" class="lab-log"></pre>
+                </div>
+            </div>
+        </div>
+
+        <!-- ── SVD ── -->
+        <div id="algo-svd" class="algo-panel hidden">
+            <div class="lab-grid-2">
+                <div>
+                    <h4 class="lab-algo-title">Singular Value Decomposition (SVD)</h4>
+                    <p class="lab-algo-desc">
+                        SVD memfaktorkan matriks citra menjadi <strong>U · Σ · Vᵀ</strong>.
+                        Singular value terbesar merepresentasikan struktur tandan yang paling dominan,
+                        cocok untuk kompresi citra, reduksi noise, dan analisis energi visual.
+                    </p>
+                    <div class="lab-formula">A = U · Σ · Vᵀ &nbsp;|&nbsp; Aₖ = Σᵢ₌₁ᵏ σᵢ · uᵢ · vᵢᵀ</div>
+
+                    <div class="lab-mini-grid">
+                        <div class="lab-info-box">
+                            <span class="lab-info-k">KEGUNAAN</span>
+                            <div>Kompresi foto kebun<br>Reduksi noise<br>Feature extraction</div>
+                        </div>
+                        <div class="lab-info-box">
+                            <span class="lab-info-k">PARAMETER</span>
+                            <div>Rank k komponen<br>Energy threshold<br>Error rekonstruksi</div>
+                        </div>
+                    </div>
+
+                    <div class="lab-info-box lab-mt">
+                        <span class="lab-info-k">APLIKASI PADA CITRA KELAPA SAWIT</span>
+                        <ul>
+                            <li>Komponen rank 1–5 → kontur tandan buah sawit utama</li>
+                            <li>Σ besar → informasi pencahayaan dan massa buah dominan</li>
+                            <li>Rank rendah → mempercepat pengiriman gambar dari perangkat IoT</li>
+                            <li>Error map → menyoroti detail brondolan yang bertekstur tajam</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div>
+                    <div class="lab-stage-label">Rekonstruksi SVD (pilih rank k)</div>
+                    <canvas id="svdCanvas" width="512" height="320" class="lab-algo-canvas"></canvas>
+                    <div class="lab-ctrl-row lab-mt">
+                        <label for="svdRank">Rank k</label>
+                        <input type="range" id="svdRank" min="1" max="32" value="8">
+                        <span class="lab-val" id="svdRankVal">8</span>
+                    </div>
+                    <div class="lab-btn-row">
+                        <button class="primary lab-btn-sm" type="button" id="runSvdBtn">Rekonstruksi</button>
+                        <button class="btn-secondary lab-btn-sm" type="button" id="exportSvdBtn">Export Σ (CSV)</button>
+                    </div>
+                    <pre id="svdInfo" class="lab-log"></pre>
+                </div>
+            </div>
+        </div>
+
+        <!-- ── CNN ── -->
+        <div id="algo-cnn" class="algo-panel hidden">
+            <div class="lab-stage-label">Simulasi Feature Map CNN</div>
+            <canvas id="cnnCanvas" width="800" height="480" class="lab-algo-canvas"></canvas>
+            <div class="lab-btn-row">
+                <button class="primary lab-btn-sm" type="button" id="runCnnBtn">Simulasi Forward Pass</button>
+                <select id="cnnLayer" class="lab-select">
+                    <option value="conv1">Conv Layer 1</option>
+                    <option value="conv2">Conv Layer 2</option>
+                    <option value="pool">After MaxPool</option>
+                    <option value="feat">Feature Vector</option>
+                </select>
+            </div>
+            <pre id="cnnInfo" class="lab-log"></pre>
+
+            <div class="lab-grid-2 lab-mt">
+                <div>
+                    <h4 class="lab-algo-title">Convolutional Neural Network (CNN)</h4>
+                    <p class="lab-algo-desc">
+                        CNN mengekstrak fitur visual bertingkat melalui lapisan <strong>Conv → ReLU → Pooling → FC</strong>.
+                        Pada PalmAI, backbone EfficientNet-B0 mempelajari pola warna, tekstur kulit, dan kontur brondolan sawit.
+                    </p>
+                    <div class="lab-formula">f(x) = σ(W * x + b) &nbsp;|&nbsp; Pool(x) = max(patch)</div>
+                    <div class="lab-chip-row">
+                        <span class="lab-chip">EfficientNet-B0 (PalmAI)</span>
+                        <span class="lab-chip">ResNet-50</span>
+                        <span class="lab-chip">MobileNetV3</span>
+                        <span class="lab-chip">DenseNet-121</span>
+                        <span class="lab-chip">VGG-16</span>
+                    </div>
+                </div>
+                <div class="lab-info-box">
+                    <span class="lab-info-k">ARSITEKTUR CNN UNTUK KLASIFIKASI SAWIT</span>
+                    <div class="lab-arch-list">
+                        <div><b>Input</b><span>224×224×3 (RGB) + DWT</span></div>
+                        <div><b>Conv2D 32f 3×3 + ReLU</b><span>Tepi brondolan dasar</span></div>
+                        <div><b>MaxPool 2×2</b><span>Reduksi spasial</span></div>
+                        <div><b>Conv2D 64f 3×3 + ReLU</b><span>Tekstur kulit &amp; warna</span></div>
+                        <div><b>MaxPool 2×2</b><span>Reduksi spasial</span></div>
+                        <div><b>Feature Fusion</b><span>RGB + Haar DWT</span></div>
+                        <div><b>GlobalAvgPool</b><span>Vektor fitur ringkas</span></div>
+                        <div><b>Dense + Dropout</b><span>Regularisasi</span></div>
+                        <div><b>Output Softmax</b><span>Belum Masak / Masak / Terlalu Masak</span></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- ── ViT ── -->
+        <div id="algo-vit" class="algo-panel hidden">
+            <div class="lab-grid-2">
+                <div>
+                    <h4 class="lab-algo-title">Vision Transformer (ViT)</h4>
+                    <p class="lab-algo-desc">
+                        ViT membagi citra tandan sawit menjadi <strong>patch kecil</strong> (misal 16×16 piksel),
+                        lalu memakai self-attention untuk menangkap hubungan <em>global</em> antar buah di seluruh tandan.
+                    </p>
+                    <div class="lab-formula">Attention(Q,K,V) = softmax(QKᵀ / √dₖ) · V</div>
+
+                    <div class="lab-info-box lab-mt">
+                        <span class="lab-info-k">PIPELINE ViT UNTUK CITRA SAWIT</span>
+                        <div class="lab-arch-list">
+                            <div><b>01 Patch Embedding</b><span>224×224 → 196 patch</span></div>
+                            <div><b>02 Position Encoding</b><span>Info posisi tiap area buah</span></div>
+                            <div><b>03 [CLS] Token</b><span>Representasi global tandan</span></div>
+                            <div><b>04 Multi-Head Attention</b><span>Relasi antar brondolan</span></div>
+                            <div><b>05 MLP Head</b><span>Klasifikasi 3 kelas kematangan</span></div>
+                        </div>
+                    </div>
+
+                    <div class="lab-info-box lab-mt">
+                        <span class="lab-info-k">CNN vs ViT</span>
+                        <table class="lab-table compact">
+                            <thead>
+                                <tr><th>Aspek</th><th>CNN</th><th>ViT</th></tr>
+                            </thead>
+                            <tbody>
+                                <tr><td>Receptive field</td><td>Lokal</td><td>Global</td></tr>
+                                <tr><td>Kebutuhan data</td><td>Sedikit–sedang</td><td>Banyak</td></tr>
+                                <tr><td>Interpretabilitas</td><td>Grad-CAM</td><td>Attention Map</td></tr>
+                                <tr><td>Kecepatan inferensi</td><td>Cepat</td><td>Lebih lambat</td></tr>
+                                <tr><td>Akurasi (data besar)</td><td>Baik</td><td>Lebih baik</td></tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+
+                <div>
+                    <div class="lab-stage-label">Visualisasi Patch Grid (ViT)</div>
+                    <canvas id="vitCanvas" width="512" height="448" class="lab-algo-canvas"></canvas>
+                    <div class="lab-btn-row">
+                        <button class="primary lab-btn-sm" type="button" id="runVitBtn">Visualisasi Patch</button>
+                        <select id="vitPatch" class="lab-select">
+                            <option value="16">Patch 16×16</option>
+                            <option value="32">Patch 32×32</option>
+                            <option value="8">Patch 8×8</option>
+                        </select>
+                    </div>
+                    <pre id="vitInfo" class="lab-log"></pre>
+                </div>
+            </div>
+        </div>
+
+        <!-- ── DWT + SVD ── -->
+        <div id="algo-dwtsvd" class="algo-panel hidden">
+            <p class="lab-algo-desc">
+                Pipeline dua tahap: citra tandan sawit didekomposisi dengan <strong>DWT</strong> untuk memisahkan sub-band frekuensi,
+                lalu <strong>sub-band LL</strong> dikompresi dengan <strong>SVD rank-k</strong> sambil mempertahankan detail tepi LH/HL/HH.
+            </p>
+            <div class="lab-formula">X → DWT → {LL, LH, HL, HH} → SVD(LL) = U·Σ·Vᵀ → Rekonstruksi</div>
+
+            <div class="pipeline lab-pipeline">
+                <span>Input Sawit</span><b>→</b>
+                <span>DWT</span><b>→</b>
+                <span>Sub-band LL</span><b>→</b>
+                <span>SVD (Rank-k)</span><b>→</b>
+                <strong>Output Rekonstruksi</strong>
+            </div>
+
+            <div class="lab-grid-2">
+                <div class="lab-info-box">
+                    <span class="lab-info-k">PARAMETER PIPELINE</span>
+                    <div class="lab-ctrl-row lab-mt-sm">
+                        <label for="comboWavelet">Wavelet</label>
+                        <select id="comboWavelet" class="lab-select full">
+                            <option value="haar">Haar</option>
+                            <option value="db2">Daubechies-2 (simulasi)</option>
+                        </select>
+                    </div>
+                    <div class="lab-ctrl-row">
+                        <label for="comboRank">SVD Rank k</label>
+                        <input type="range" id="comboRank" min="1" max="16" value="6">
+                        <span class="lab-val" id="comboRankVal">6</span>
+                    </div>
+                    <div class="lab-btn-row">
+                        <button class="primary lab-btn-sm" type="button" id="runDwtSvdBtn">Jalankan Pipeline</button>
+                    </div>
+                    <pre id="dwtsvdInfo" class="lab-log">—</pre>
+                </div>
+
+                <div class="lab-info-box">
+                    <span class="lab-info-k">KEUNGGULAN KOMBINASI</span>
+                    <ul>
+                        <li><strong>Kompresi 2 lapis:</strong> DWT turunkan dimensi 4×, SVD kompres rank-k.</li>
+                        <li><strong>Preservasi tepi:</strong> batas antar buah pada LH/HL tetap tajam.</li>
+                        <li><strong>Denoising otomatis:</strong> singular value kecil ditekan.</li>
+                        <li><strong>Efisiensi transmisi:</strong> cocok untuk arsip foto kebun &amp; IoT.</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="lab-grid-5 lab-mt">
+                <div class="lab-canvas-card">
+                    <div class="lab-stage-label">Original</div>
+                    <div class="lab-canvas-wrap"><canvas id="dsCvOrig"></canvas></div>
+                </div>
+                <div class="lab-canvas-card">
+                    <div class="lab-stage-label">DWT → LL</div>
+                    <div class="lab-canvas-wrap"><canvas id="dsCvLL"></canvas></div>
+                </div>
+                <div class="lab-canvas-card">
+                    <div class="lab-stage-label">SVD(LL) Rekon</div>
+                    <div class="lab-canvas-wrap"><canvas id="dsCvSVD"></canvas></div>
+                </div>
+                <div class="lab-canvas-card">
+                    <div class="lab-stage-label">LH + HL + HH</div>
+                    <div class="lab-canvas-wrap"><canvas id="dsCvHigh"></canvas></div>
+                </div>
+                <div class="lab-canvas-card">
+                    <div class="lab-stage-label">Output Final</div>
+                    <div class="lab-canvas-wrap"><canvas id="dsCvFinal"></canvas></div>
+                </div>
+            </div>
+        </div>
+
+        <!-- ── DWT + SVD + CNN ── -->
+        <div id="algo-dwtsvdcnn" class="algo-panel hidden">
+            <p class="lab-algo-desc">
+                Pipeline tiga tahap: <strong>DWT</strong> mereduksi noise cahaya, <strong>SVD</strong> mengompresi
+                komponen utama LL, lalu <strong>CNN</strong> mengekstrak fitur lokal untuk klasifikasi simulasi 3 tingkat kematangan.
+            </p>
+            <div class="lab-formula">X → DWT → SVD(LL)ₖ → Feature Vector → CNN → Softmax(Belum Masak | Masak | Terlalu Masak)</div>
+
+            <div class="pipeline lab-pipeline">
+                <span>Input Sawit</span><b>→</b>
+                <span>DWT</span><b>→</b>
+                <span>SVD</span><b>→</b>
+                <span>Feature Vec</span><b>→</b>
+                <span>CNN</span><b>→</b>
+                <strong>Kematangan</strong>
+            </div>
+
+            <div class="lab-grid-2">
+                <div class="lab-info-box">
+                    <span class="lab-info-k">PARAMETER PIPELINE</span>
+                    <div class="lab-ctrl-row lab-mt-sm">
+                        <label for="triWavelet">Wavelet</label>
+                        <select id="triWavelet" class="lab-select full">
+                            <option value="haar">Haar</option>
+                            <option value="db2">Daubechies-2 (simulasi)</option>
+                        </select>
+                    </div>
+                    <div class="lab-ctrl-row">
+                        <label for="triRank">SVD Rank k</label>
+                        <input type="range" id="triRank" min="2" max="20" value="8">
+                        <span class="lab-val" id="triRankVal">8</span>
+                    </div>
+                    <div class="lab-ctrl-row">
+                        <label for="triCnnFilter">CNN Filter</label>
+                        <select id="triCnnFilter" class="lab-select full">
+                            <option value="edge">Edge detect</option>
+                            <option value="texture">Texture</option>
+                            <option value="blob">Blob detect</option>
+                        </select>
+                    </div>
+                    <button class="primary wide lab-btn-sm" type="button" id="runDscBtn">Jalankan Pipeline Penuh</button>
+                </div>
+
+                <div class="lab-info-box">
+                    <span class="lab-info-k">OUTPUT KLASIFIKASI CNN (SIMULASI)</span>
+                    <div id="dscClassOut" class="lab-placeholder-sm">
+                        Jalankan pipeline untuk melihat hasil simulasi kematangan buah sawit.
+                    </div>
+                </div>
+            </div>
+
+            <div class="lab-grid-3 lab-mt">
+                <div class="lab-canvas-card">
+                    <div class="lab-stage-label">01 Input Original</div>
+                    <div class="lab-canvas-wrap"><canvas id="dscCvOrig"></canvas></div>
+                </div>
+                <div class="lab-canvas-card">
+                    <div class="lab-stage-label">02 DWT Sub-bands</div>
+                    <div class="lab-canvas-wrap"><canvas id="dscCvDWT"></canvas></div>
+                </div>
+                <div class="lab-canvas-card">
+                    <div class="lab-stage-label">03 SVD Rekonstruksi</div>
+                    <div class="lab-canvas-wrap"><canvas id="dscCvSVD"></canvas></div>
+                </div>
+                <div class="lab-canvas-card">
+                    <div class="lab-stage-label">04 CNN Feature Maps</div>
+                    <div class="lab-canvas-wrap"><canvas id="dscCvFeat"></canvas></div>
+                </div>
+                <div class="lab-canvas-card">
+                    <div class="lab-stage-label">05 Activation Heatmap</div>
+                    <div class="lab-canvas-wrap"><canvas id="dscCvHeat"></canvas></div>
+                </div>
+                <div class="lab-canvas-card">
+                    <div class="lab-stage-label">06 Annotated Output</div>
+                    <div class="lab-canvas-wrap"><canvas id="dscCvAnno"></canvas></div>
+                </div>
+            </div>
+
+            <div class="lab-info-box lab-mt">
+                <span class="lab-info-k">METRIK PERFORMA PIPELINE</span>
+                <div id="dscMetrics" class="lab-grid-4 lab-mt-sm">
+                    <div class="lab-stat-tile"><span>DWT Energy</span><b class="dsc-metric-val">—</b></div>
+                    <div class="lab-stat-tile"><span>SVD Energy</span><b class="dsc-metric-val">—</b></div>
+                    <div class="lab-stat-tile"><span>CNN Confidence</span><b class="dsc-metric-val">—</b></div>
+                    <div class="lab-stat-tile"><span>Compression</span><b class="dsc-metric-val">—</b></div>
+                </div>
+                <pre id="dscPipeInfo" class="lab-log">Pipeline belum dijalankan.</pre>
+            </div>
+        </div>
+
+        <!-- ── ALL COMBINED (DWT + SVD + CNN + ViT) ── -->
+        <div id="algo-allcombined" class="algo-panel hidden">
+            <p class="lab-algo-desc">
+                Pipeline 4 tahap gabungan: <strong>DWT</strong> (denoising multi-resolusi) →
+                <strong>SVD</strong> (kompresi rank-k) → <strong>CNN</strong> (fitur lokal brondolan) →
+                <strong>ViT</strong> (attention global tandan) → <strong>Ensemble Kematangan</strong>.
+            </p>
+            <div class="lab-formula">X → DWT(LL,LH,HL,HH) → SVDₖ(LL) → CNN_feat → ViT_attention → Softmax</div>
+
+            <div class="pipeline lab-pipeline">
+                <span>Input Sawit</span><b>→</b>
+                <span>DWT</span><b>→</b>
+                <span>SVD</span><b>→</b>
+                <span>CNN</span><b>→</b>
+                <span>ViT</span><b>→</b>
+                <strong>Ensemble</strong>
+            </div>
+
+            <div class="lab-grid-3">
+                <div class="lab-info-box">
+                    <span class="lab-info-k">DWT PARAM</span>
+                    <div class="lab-ctrl-row lab-mt-sm">
+                        <label for="acWavelet">Wavelet</label>
+                        <select id="acWavelet" class="lab-select full">
+                            <option value="haar">Haar</option>
+                            <option value="db2">Daubechies-2 (simulasi)</option>
+                        </select>
+                    </div>
+                    <div class="lab-ctrl-row">
+                        <label for="acDwtLevel">Level</label>
+                        <select id="acDwtLevel" class="lab-select full">
+                            <option value="1">1 Level</option>
+                            <option value="2">2 Level</option>
+                        </select>
+                    </div>
+                </div>
+                <div class="lab-info-box">
+                    <span class="lab-info-k">SVD PARAM</span>
+                    <div class="lab-ctrl-row lab-mt-sm">
+                        <label for="acRank">Rank k</label>
+                        <input type="range" id="acRank" min="1" max="16" value="6">
+                        <span class="lab-val" id="acRankV">6</span>
+                    </div>
+                </div>
+                <div class="lab-info-box">
+                    <span class="lab-info-k">ViT PARAM</span>
+                    <div class="lab-ctrl-row lab-mt-sm">
+                        <label for="acPatch">Patch</label>
+                        <select id="acPatch" class="lab-select full">
+                            <option value="8">8×8</option>
+                            <option value="16">16×16</option>
+                            <option value="4">4×4</option>
+                        </select>
+                    </div>
+                </div>
+            </div>
+
+            <button class="primary wide lab-btn-sm lab-mt" type="button" id="runAcBtn">
+                Jalankan Full Pipeline DWT + SVD + CNN + ViT ↗
+            </button>
+
+            <div class="lab-grid-4 lab-mt">
+                <div class="lab-canvas-card">
+                    <div class="lab-stage-label">01 Original Input</div>
+                    <div class="lab-canvas-wrap"><canvas id="acCvOrig"></canvas></div>
+                </div>
+                <div class="lab-canvas-card">
+                    <div class="lab-stage-label">02 DWT Sub-bands</div>
+                    <div class="lab-canvas-wrap"><canvas id="acCvDWT"></canvas></div>
+                </div>
+                <div class="lab-canvas-card">
+                    <div class="lab-stage-label">03 DWT → LL</div>
+                    <div class="lab-canvas-wrap"><canvas id="acCvLL"></canvas></div>
+                </div>
+                <div class="lab-canvas-card">
+                    <div class="lab-stage-label">04 SVD Rekonstruksi</div>
+                    <div class="lab-canvas-wrap"><canvas id="acCvSVD"></canvas></div>
+                </div>
+                <div class="lab-canvas-card">
+                    <div class="lab-stage-label">05 CNN Feature Maps</div>
+                    <div class="lab-canvas-wrap"><canvas id="acCvCNN"></canvas></div>
+                </div>
+                <div class="lab-canvas-card">
+                    <div class="lab-stage-label">06 ViT Patch Attention</div>
+                    <div class="lab-canvas-wrap"><canvas id="acCvViT"></canvas></div>
+                </div>
+                <div class="lab-canvas-card">
+                    <div class="lab-stage-label">07 Fusion Heatmap</div>
+                    <div class="lab-canvas-wrap"><canvas id="acCvHeat"></canvas></div>
+                </div>
+                <div class="lab-canvas-card">
+                    <div class="lab-stage-label">08 Annotated Output</div>
+                    <div class="lab-canvas-wrap"><canvas id="acCvFinal"></canvas></div>
+                </div>
+            </div>
+
+            <div class="lab-grid-2 lab-mt">
+                <div class="lab-info-box">
+                    <span class="lab-info-k">HASIL KLASIFIKASI FINAL (SIMULASI)</span>
+                    <div id="acClassOut" class="lab-placeholder-sm">
+                        Jalankan pipeline untuk melihat hasil ensemble CNN + ViT.
+                    </div>
+                </div>
+                <div class="lab-info-box">
+                    <span class="lab-info-k">METRIK PER TAHAP</span>
+                    <div class="lab-arch-list lab-mt-sm">
+                        <div><b>DWT Energy (LL)</b><span id="acM0">—</span></div>
+                        <div><b>SVD Energy Retained</b><span id="acM1">—</span></div>
+                        <div><b>CNN Feature Activation</b><span id="acM2">—</span></div>
+                        <div><b>ViT Attention Entropy</b><span id="acM3">—</span></div>
+                        <div><b>Rasio Kompresi</b><span id="acM4">—</span></div>
+                        <div><b>Ensemble Confidence</b><span id="acM5">—</span></div>
+                    </div>
+                </div>
+            </div>
+
+            <pre id="acLog" class="lab-log">Pipeline belum dijalankan.</pre>
+        </div>
+    </article>
+
+    <!-- ══════════════════════════════════════════ -->
+    <!-- PERBANDINGAN MODEL                         -->
+    <!-- ══════════════════════════════════════════ -->
+    <article class="panel lab-section">
+        <div class="panel-head">
+            <div>
+                <label>BENCHMARK OVERVIEW</label>
+                <h3>Perbandingan model klasifikasi sawit</h3>
+            </div>
+            <span class="lab-badge">Akurasi · Speed · Kompleksitas</span>
+        </div>
+
+        <div class="lab-tabs" id="cmpTabs">
+            <button class="lab-tab active" data-cmp="accuracy" type="button">Akurasi</button>
+            <button class="lab-tab" data-cmp="speed" type="button">Kecepatan</button>
+            <button class="lab-tab" data-cmp="complexity" type="button">Kompleksitas</button>
+            <button class="lab-tab" data-cmp="radar" type="button">Radar</button>
+        </div>
+
+        <div class="lab-btn-row lab-cmp-controls">
+            <label for="cmpSort">Urutkan</label>
+            <select id="cmpSort" class="lab-select">
+                <option value="desc">Tertinggi ke terendah</option>
+                <option value="asc">Terendah ke tertinggi</option>
+                <option value="alpha">Alfabetis</option>
+            </select>
+
+            <label for="cmpFilter">Filter</label>
+            <select id="cmpFilter" class="lab-select">
+                <option value="all">Semua model</option>
+                <option value="single">Single algorithm</option>
+                <option value="combo">Kombinasi</option>
+                <option value="palmai">Model PalmAI</option>
+            </select>
+
+            <button class="primary lab-btn-sm" type="button" id="cmpRenderBtn">Render</button>
+        </div>
+
+        <canvas id="cmpCanvas" class="lab-algo-canvas"></canvas>
+
+        <div class="lab-grid-4 lab-mt">
+            <div class="lab-stat-tile">
+                <span>Best Accuracy</span>
+                <b id="cmpBestAcc">—</b>
+                <small id="cmpBestAccModel">—</small>
+            </div>
+            <div class="lab-stat-tile">
+                <span>Fastest</span>
+                <b id="cmpFastest">—</b>
+                <small id="cmpFastestModel">—</small>
+            </div>
+            <div class="lab-stat-tile">
+                <span>Best F1-Score</span>
+                <b id="cmpBestF1">—</b>
+                <small id="cmpBestF1Model">—</small>
+            </div>
+            <div class="lab-stat-tile">
+                <span>Most Efficient</span>
+                <b id="cmpEfficient">—</b>
+                <small id="cmpEfficientModel">—</small>
+            </div>
+        </div>
+
+        <div class="lab-table-wrap">
+            <table class="lab-table">
+                <thead>
+                    <tr>
+                        <th>Model</th>
+                        <th>Akurasi</th>
+                        <th>F1-Score</th>
+                        <th>Kecepatan</th>
+                        <th>Kompleksitas</th>
+                        <th>Kategori</th>
+                    </tr>
+                </thead>
+                <tbody id="cmpTableBody"></tbody>
+            </table>
+        </div>
+
+        <p class="helper lab-helper">
+            Catatan: baris <strong>PalmAI (Haar DWT + EfficientNet-B0)</strong> menampilkan hasil uji data test (95.65%).
+            Nilai bertanda ★ dihitung secara heuristik dari citra sawit yang sedang aktif di browser sebagai simulasi.
+        </p>
+    </article>
+
+</section>
+
+<footer>
+    © 2026 PalmAI
+    <span>Built for intelligent palm oil maturity classification.</span>
+</footer>
+
+</main>
+
+<script src="js/app.js"></script>
+</body>
+</html>

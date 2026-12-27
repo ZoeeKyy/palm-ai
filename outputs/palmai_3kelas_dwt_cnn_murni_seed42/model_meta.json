@@ -1,0 +1,11 @@
+{
+  "arch": "haar_dwt_pure_cnn",
+  "classes": [
+    "Belum_Masak",
+    "Masak",
+    "Terlalu_Masak"
+  ],
+  "img_size": 224,
+  "seed": 42,
+  "pretrained": false
+}

@@ -1,0 +1,46 @@
+{
+  "metrics": {
+    "accuracy": 0.9782608695652174,
+    "balanced_accuracy": 0.9782608695652174,
+    "precision_macro": 0.9782608695652174,
+    "precision_weighted": 0.9782608695652174,
+    "recall_macro": 0.9782608695652174,
+    "recall_weighted": 0.9782608695652174,
+    "f1_macro": 0.9782608695652174,
+    "f1_weighted": 0.9782608695652174,
+    "roc_auc_macro": 0.9982671707624449
+  },
+  "report": "               precision    recall  f1-score   support\n\n  Belum_Masak     0.9710    0.9710    0.9710        69\n        Masak     0.9565    0.9565    0.9565        69\nTerlalu_Masak     0.9855    0.9855    0.9855        69\n  bukan_sawit     1.0000    1.0000    1.0000        69\n\n     accuracy                         0.9783       276\n    macro avg     0.9783    0.9783    0.9783       276\n weighted avg     0.9783    0.9783    0.9783       276\n",
+  "confusion_matrix": [
+    [
+      67,
+      2,
+      0,
+      0
+    ],
+    [
+      2,
+      66,
+      1,
+      0
+    ],
+    [
+      0,
+      1,
+      68,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      69
+    ]
+  ],
+  "classes": [
+    "Belum_Masak",
+    "Masak",
+    "Terlalu_Masak",
+    "bukan_sawit"
+  ]
+}

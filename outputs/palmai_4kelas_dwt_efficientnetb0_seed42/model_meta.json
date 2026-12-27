@@ -1,0 +1,21 @@
+{
+  "arch": "haar_dwt_efficientnet_b0_dual_branch",
+  "classes": [
+    "Belum_Masak",
+    "Masak",
+    "Terlalu_Masak",
+    "bukan_sawit"
+  ],
+  "img_size": 224,
+  "mean": [
+    0.485,
+    0.456,
+    0.406
+  ],
+  "std": [
+    0.229,
+    0.224,
+    0.225
+  ],
+  "seed": 42
+}
