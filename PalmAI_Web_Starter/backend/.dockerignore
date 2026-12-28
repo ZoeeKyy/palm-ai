@@ -1,0 +1,14 @@
+__pycache__/
+*.pyc
+*.pyo
+.git/
+.gitignore
+.env
+*.ipynb
+*.drawio
+*.png
+*.html
+*.css
+*.js
+venv/
+.venv/
