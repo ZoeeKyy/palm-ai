@@ -1,4 +1,4 @@
-const API = "http://127.0.0.1:8000";
+const API = "https://palm-ai-production-c89b4bf7.up.railway.app";
 
 const views = document.querySelectorAll(".view");
 const navButtons = document.querySelectorAll(".nav");
