@@ -2215,61 +2215,159 @@ function renderCmpChart() {
         drawPalmRadarChart(cv, models);
     } else {
         const CW = Math.round(cv.getBoundingClientRect().width) || 800;
-        const rowH = 34;
-        const padL = Math.min(230, Math.max(135, Math.round(CW * 0.34)));
-        const padR = 72;
-        const padT = 30;
-        const padB = 22;
-        const CH = padT + models.length * rowH + padB;
-        cv.width = CW;
-        cv.height = CH;
-        const ctx = cv.getContext("2d");
-        ctx.fillStyle = "#050c09";
-        ctx.fillRect(0, 0, CW, CH);
-
+        const dpr = Math.min(window.devicePixelRatio || 1, 2);
+        const isMobile = CW < 560;
         const key = cmpMode === "speed" ? "speed" : cmpMode === "complexity" ? "complexity" : "acc";
         const unit = cmpMode === "accuracy" ? "%" : " pts";
         const maxVal = Math.max(...models.map(m => m[key]), 1);
-        const barMaxW = Math.max(80, CW - padL - padR);
 
         const titles = {
-            accuracy: "Akurasi Model (%) — ★ = simulasi dari citra sawit aktif",
+            accuracy: "Akurasi Model (%)",
             speed: "Kecepatan Inferensi (pts)",
             complexity: "Kompleksitas Model (pts)"
         };
-        ctx.fillStyle = "#8ca694";
-        ctx.font = "11px DM Sans, sans-serif";
-        ctx.textAlign = "left";
-        ctx.fillText(titles[cmpMode] || "", padL, 18);
 
-        models.forEach((m, i) => {
-            const y = padT + i * rowH;
-            const cy = y + rowH / 2;
-            const val = m[key];
-            const barW = (val / maxVal) * barMaxW;
+        const fitText = (ctx, text, maxW) => {
+            if (ctx.measureText(text).width <= maxW) return text;
+            let t = text;
+            while (t.length > 3 && ctx.measureText(t + "…").width > maxW) {
+                t = t.slice(0, -1);
+            }
+            return t + "…";
+        };
 
-            if (i % 2 === 0) {
-                ctx.fillStyle = "rgba(155, 226, 173, 0.03)";
-                ctx.fillRect(0, y, CW, rowH);
+        const roundRect = (ctx, x, y, w, h, r) => {
+            const rr = Math.min(r, h / 2, w / 2);
+            if (w <= 0) return;
+            ctx.beginPath();
+            ctx.moveTo(x + rr, y);
+            ctx.lineTo(x + w - rr, y);
+            ctx.quadraticCurveTo(x + w, y, x + w, y + rr);
+            ctx.lineTo(x + w, y + h - rr);
+            ctx.quadraticCurveTo(x + w, y + h, x + w - rr, y + h);
+            ctx.lineTo(x + rr, y + h);
+            ctx.quadraticCurveTo(x, y + h, x, y + h - rr);
+            ctx.lineTo(x, y + rr);
+            ctx.quadraticCurveTo(x, y, x + rr, y);
+            ctx.closePath();
+            ctx.fill();
+        };
+
+        if (isMobile) {
+            const padX = 12;
+            const padT = cmpMode === "accuracy" ? 42 : 30;
+            const padB = 14;
+            const rowH = 44;
+            const CH = padT + models.length * rowH + padB;
+            cv.width = Math.round(CW * dpr);
+            cv.height = Math.round(CH * dpr);
+            cv.style.height = `${CH}px`;
+            const ctx = cv.getContext("2d");
+            ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+
+            ctx.fillStyle = "#050c09";
+            ctx.fillRect(0, 0, CW, CH);
+
+            ctx.fillStyle = "#cfe5d5";
+            ctx.font = "bold 12px DM Sans, sans-serif";
+            ctx.textAlign = "left";
+            ctx.fillText(titles[cmpMode] || "", padX, 18);
+
+            if (cmpMode === "accuracy") {
+                ctx.fillStyle = "#7c9b86";
+                ctx.font = "10px DM Sans, sans-serif";
+                ctx.fillText("★ = simulasi dari citra sawit aktif", padX, 32);
             }
 
-            ctx.fillStyle = m.color;
-            ctx.font = "bold 10px DM Sans, sans-serif";
-            ctx.textAlign = "right";
-            ctx.fillText(m.displayName, padL - 10, cy + 4);
+            const barMaxW = Math.max(100, CW - padX * 2);
 
-            ctx.fillStyle = "#16291f";
-            ctx.fillRect(padL, cy - 8, barMaxW, 16);
+            models.forEach((m, i) => {
+                const y = padT + i * rowH;
+                const val = m[key];
+                const barW = Math.max(4, (val / maxVal) * barMaxW);
+                const labelVal = `${val.toFixed(1)}${unit}`;
 
-            ctx.fillStyle = m.color;
-            ctx.fillRect(padL, cy - 8, barW, 16);
+                if (i % 2 === 0) {
+                    ctx.fillStyle = "rgba(155, 226, 173, 0.035)";
+                    ctx.fillRect(0, y, CW, rowH);
+                }
 
-            const label = `${val.toFixed(1)}${unit}`;
-            ctx.font = "bold 10px JetBrains Mono, monospace";
-            ctx.fillStyle = barW > 58 ? "#08130f" : m.color;
-            ctx.textAlign = barW > 58 ? "right" : "left";
-            ctx.fillText(label, barW > 58 ? padL + barW - 6 : padL + barW + 6, cy + 4);
-        });
+                // Nilai di kanan atas
+                ctx.font = "bold 11px JetBrains Mono, monospace";
+                ctx.fillStyle = m.color;
+                ctx.textAlign = "right";
+                const valW = ctx.measureText(labelVal).width;
+                ctx.fillText(labelVal, CW - padX, y + 16);
+
+                // Nama model di kiri atas (tidak terpotong)
+                ctx.font = "600 11px DM Sans, sans-serif";
+                ctx.fillStyle = "#e3f2e7";
+                ctx.textAlign = "left";
+                const maxNameW = Math.max(80, barMaxW - valW - 12);
+                ctx.fillText(fitText(ctx, m.displayName, maxNameW), padX, y + 16);
+
+                // Bar penuh di bawah label
+                ctx.fillStyle = "#16291f";
+                roundRect(ctx, padX, y + 24, barMaxW, 11, 5);
+
+                ctx.fillStyle = m.color;
+                roundRect(ctx, padX, y + 24, barW, 11, 5);
+            });
+        } else {
+            const rowH = 34;
+            const padL = Math.min(230, Math.max(150, Math.round(CW * 0.34)));
+            const padR = 68;
+            const padT = 30;
+            const padB = 22;
+            const CH = padT + models.length * rowH + padB;
+            cv.width = Math.round(CW * dpr);
+            cv.height = Math.round(CH * dpr);
+            cv.style.height = `${CH}px`;
+            const ctx = cv.getContext("2d");
+            ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+
+            ctx.fillStyle = "#050c09";
+            ctx.fillRect(0, 0, CW, CH);
+
+            const barMaxW = Math.max(80, CW - padL - padR);
+            const fullTitle = cmpMode === "accuracy"
+                ? "Akurasi Model (%) — ★ = simulasi dari citra sawit aktif"
+                : titles[cmpMode] || "";
+
+            ctx.fillStyle = "#8ca694";
+            ctx.font = "11px DM Sans, sans-serif";
+            ctx.textAlign = "left";
+            ctx.fillText(fitText(ctx, fullTitle, CW - padL - 12), padL, 18);
+
+            models.forEach((m, i) => {
+                const y = padT + i * rowH;
+                const cy = y + rowH / 2;
+                const val = m[key];
+                const barW = Math.max(4, (val / maxVal) * barMaxW);
+
+                if (i % 2 === 0) {
+                    ctx.fillStyle = "rgba(155, 226, 173, 0.03)";
+                    ctx.fillRect(0, y, CW, rowH);
+                }
+
+                ctx.fillStyle = m.color;
+                ctx.font = "bold 10px DM Sans, sans-serif";
+                ctx.textAlign = "right";
+                ctx.fillText(fitText(ctx, m.displayName, padL - 16), padL - 10, cy + 4);
+
+                ctx.fillStyle = "#16291f";
+                roundRect(ctx, padL, cy - 8, barMaxW, 16, 4);
+
+                ctx.fillStyle = m.color;
+                roundRect(ctx, padL, cy - 8, barW, 16, 4);
+
+                const label = `${val.toFixed(1)}${unit}`;
+                ctx.font = "bold 10px JetBrains Mono, monospace";
+                ctx.fillStyle = barW > 58 ? "#08130f" : m.color;
+                ctx.textAlign = barW > 58 ? "right" : "left";
+                ctx.fillText(label, barW > 58 ? padL + barW - 6 : padL + barW + 6, cy + 4);
+            });
+        }
     }
 
     updateCmpMetrics(models);
@@ -2494,3 +2592,10 @@ function renderCmpTable(models) {
     document.getElementById("cmpFilter").addEventListener("change", renderCmpChart);
     document.getElementById("cmpRenderBtn").addEventListener("click", renderCmpChart);
 })();
+let cmpResizeTimer = null;
+window.addEventListener("resize", () => {
+    clearTimeout(cmpResizeTimer);
+    cmpResizeTimer = setTimeout(() => {
+        if (document.getElementById("cmpCanvas")) renderCmpChart();
+    }, 150);
+});
